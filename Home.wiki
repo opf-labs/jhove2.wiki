@@ -1,4 +1,4 @@
-{{http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
+{{http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
 
 =JHOVE2:=
 ==The Next-Generation Architecture for Format-Aware Characterization=
