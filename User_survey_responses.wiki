@@ -1,0 +1,82 @@
+= Free-text responses to JHOVE2 survey =
+
+=== Please tell us about your plans for using JHOVE2, or what resources you might find helpful for adopting it: ===
+* A Debian package would help me a lot. Definitively.  I'm happily using Jhove now on Debian Stable because there is a Debian package [http://packages.debian.org/jhove] that makes it so easy to install ($ apt-get install jhove), even for a Java ignorant like me.
+* A perl API
+* An active discussion forum would be helpful when we're evaluating and implementing it.
+* dspace / fedora integration
+* Easier installation for non-technical users and for Windows.
+* Experimenting with application in a software archive.
+* Forum/blog where questions and problems can be discussed for the benefit of all, and answers will be documented to help others in the future.
+* further video work
+* I hope to use it through a java api.  I also hope it is very functional and stateless api as I would expect it to return what type of document it is or verify that it is using the correct extension without writing to directories or other physical media.  Other metadata will be possibly used but this should be in the form of some type of object that can be inspected.
+* I learn quickly from tutorials video on youTube, demonstrating installation and basic usage.  We want to use to capture technical metadata for putting into the header of JPEG2000 files.
+* I plan to use it in teaching and demonstrating how to assess digital preservation tools as well as what they do.
+* i work in a national archive institution. My job is to check format of files that are ingested in our system.  i use jhove but also mediainfo or mplayer for check multimedia format. i would like to find more documentation and what is actually check in files compared the specifications.
+* I would hope to see good Java Docs (the only way to integrate JHOVE1 into  our applications was to read the source code and work it out from there). As well as some concrete examples. I would also like to see it made available in a Maven2 repository.
+* I'd like a HOWTO for embedding JHOVE validation calls in an application, especially when I already know what file format I'm trying to validate.
+* In general we are planning to integrate JHOVE2 into our process in order to generate technical metadata. Especially, we are interested in two points: 1) validation and 2) a minor but in our mind useful functionality of security check (pdf-document-restrictions).
+* The most helpful resource is good documentation. Additionally a well described set of standard and non-standard application scenarios could be helpful for explaining the value of JHOVE2 to third parties (esp. scientists).
+* Integration for QA wrt preservation planning; comparison of object properties in migration processes for evaluation and validation purposes.
+* Likely to look to integrate JHOVE2 into a Fedora repository - as an identification tool at ingest and possibly in the management of generated objects.
+* More examples and instructions to install it, resources like xslt to output conversion from JHOVE output to PREMIS event ...
+* mostly in mind for validation as part of ingest into repository (SIP->AIP)
+* My plan is to setup an oais-compliant archives repository. I plan to use Jhove2 to check the validity of outsourced digitalized files and to use the output produced to document METS files and in particular PREMIS events stored in the techMD part of this documents.  At a later stage I plan to use Jhove2 to check the integrity of files stored in my repository.  I would find helpful to get a more detailed documentation about the API and concrete examples.
+* Our plans are:  Checking quality of digital objects  Extract technical metadata for METS and PREMIS (as SIP), preferable directly as METS and PREMIS compliant files  Extract event metadata for PREMIS  Integrate JHOVE2 as a validation event in the digitization and OCR workflow  Integrate JHOVE2 as tool for extracting different kind of metadata (MIX, textMD)
+* Potentially, JHOVE2 data will be part of the preservation metadata for all objects. However, as we have many workflows and object types (including metadata only) the point at which it will be invoked will vary. The ability to expand and develop the JHOVE2 knowledgebase will be critical.
+* Q6 - More user friendly installation package!
+* Technical metadata extraction from digital assets. API availability from non-java languages would help adoption.
+* transition from current version 1.4 currently used within our workflow
+* We are developing a cloud-based file repository in which we would like to use JHOVE2 to provide on-demand validation of file types.
+* We are going to use JHOVE2 in our long-term preservation system as relevant part for submitted working papers
+* We are planning on using JHOVE2 to provide format validation of ingested content as well as identification used for migration advice and mime assignment.
+* We currently have to wrap jhove in a web service, it would be good if jhove2 had a cleaner API to make this easier, or came with a reference implementation as a web service.
+* We currently include JHOVE in our ingest process to analyse the files we are taking into our repository.  Stepping up to JHOVE2 will be a logical next step.
+* We need to get technical metadata for our files, to characterize, to record, for statistics and reports, for validation.  We'll certainly be playing with Jhove2 in the initial six months of its release. This will initially be ad-hoc processing of selected assets, but should that be successful (any why wouldn't it be?), we'll add this to our batch processing.  Most useful to our team would be high quality written documentation.  And by this I mean not just a wiki with random notes about whatever came up (which we see a lot of in open source projects), but a systematic attempt to describe the full product.  And, examples.  Examples are hugely useful, lots of examples, demonstrating a variety of command-line options and syntax, with example output.
+* We now use JHOVE, and plan to use JHOVE2, for QC/QA on files produced in small volumes by our in-house program for creating digital images of works of art on paper (on a related note re: the "Other" in question 1, we are a university art museum, but neither an archive nor a library).
+* We plan to integrate JHOVE2 into the ingest process for our archive which currently make use of JHOVE and DROID.  We also like to develop JHOVE2 extension modules on needed formats in our archive such as MOV and AVI.
+* We plan to run it as an ad hoc program on specific items and we hope to include it in our digital preservation ingest functionality.
+* We plan to use jhove2 as part of the quality assurance and formal provenance process for every object ingested into the archive. It would be helpful to have open APIs for tying jhove2 into existing applications.
+* We provide digitization services to libraries, museums and archives.  We will use JHOVE2 for most of our engagements.  We also provide digital imaging consulting to the same client base and will be reviewing JHOVE2 as part of our best practice recommendations.
+* We use it irregularly in digitization products to validate objects and to extract and format metadata embedded in the object.
+* We use Jhove 1 for a digital repository for format id and validation, as well as checksum generation and verification
+* We use JHOVE, DROID and NZ MetaData Tool in one of our preservation ingest applications. When we build a new repository we would like to use the most useful ones for all files that go into our repository.
+* We use jhove for metadata extraction.  We assume we'd replace it with Jhove2.  We have future plans for validation that would presumably be aided with Jhove2.
+* We will be utilizing JHOVE2 in our DSpace repository. We will most likely test JHOVE2 on our development system prior to implementation on our public machine.
+* We will likely migrate to JHOVE2 if it provides clear benefits over JHOVE 1.5 for ingest validation as well as for prevalidation.
+* We will start using JHOVE2 as soon as it is incorporated into FITS.
+* We would like to use jhove2 for the validation of objects we receive from academic units.  What we would like to do is to have jhove part of the normal workflow for transfer of records.  In addition to documentation about jhove it would be helpful to have a case study on how other academic institutions are using it.  A second helpful item would be examples of how other institutions have set up workflows for the processing / ingest of digital objects.    Thanks!
+* We would like to use JHOVE2 in our pre-ingest validation and quality assurance stack. Documentation for plug-in development would be helpful.
+* We would likely find JHOVE2 useful, in combination with other tools, for supplying our customers with an overall inventory of contributed file-types and formats. A hosted web service testbed might be helpful for evaluating its user-friendliness and accuracy prior to adoption, but can understand that this also might create too much of an abstraction from any real usage. Perhaps encouragement and maintenance of a user forum.
+* We would love a complete look-up list of all the properties that the HULs can extract, with even, if possible (!) a quick description of the property.
+* We'd like to integrate Jhove 2 into our archiving system as soon as it is possible to do so and thus make it available to our customer base (mainly national archives and libraries).  The exact timing will depend on customers.
+* We'll use for identification and validation, the same we do with JHOVE. We expect some improvements. For example, we can't identify the different JPEG formats (as we can with DROID). They are always identified as Bytestream (perhaps it is not a problem of the program and it's my fault).  In the future we will integrate JHOVE2 in our production system.
+* We're currently using JHOVE for validation and metadata extraction of ingested objects, and would use JHOVE2 to the extent that it offers advantages in either of these areas. We will continue to use JHOVE for formats that aren't supported by JHOVE2.
+* We're currently using JHOVE in our production workflows and are looking forward to JHOVE2.  After the Sept 2010 release we will evaluate JHOVE2.  If the evaluation is positive, we will put together a deployment plan and transition from JHOVE to JHOVE2.
+* Will be using JHOVE2 to validate master image files for digitization projects and digital content donated to the library.
+* Would utilize JHOVE2 in an academic setting, employed as a teaching tool in a graduate level archives course.
+* You tube video instructions - for installation and for use. Maybe one for programmers too?
+
+=== Please let us know more about why you do not plan to use JHOVE2: ===
+* Don't know enough about it yet to know how we could use it. We are still in the planning stages of implementing an institutional repository.
+* I don't plan on using anything until I can test it in-house and find a good way to integrate it into our existing workflows.
+* I would like to better understand how it works and what it provides
+* It's too hard to integrate JHOVE into our processes and software platforms. Write a Fedora disseminator, or a DSpace plugin, to understand the problem -- and help solve it.
+* JHOVE version 1 does what we need at this point.  By the way, if it's not too late and hasn't already been done in JHOVE2, please have JHOVE2 use the same field names as in the TIFF 6.0 spec.  It's annoying to have to translate between the two.
+* no need to id video formats yet. we know what we have. under the impression jhove is for identifying file types
+* We haven't yet evaluated the benefits of using JHove2 against the migration costs. And we won't until the final version (or the first patch version following it) is released.
+* We will need to evaluate JHOVE2 in the context of the digital preservation system and workflow that is currently under development, and expected to be in production in early 2011.
+
+=== Any additional comments? Please include your email address if you'd like regular updates. Thanks! ===
+* community group to look for potential partners with whom to extend base file format coverage
+* Congratulations for such a superior job. We appreciate it very much. Thank you!
+* I find the latest release 0.6.0 really stable!
+* I hope JHove2 will be able to handle text files (plain, html, xml) as well as images (jpeg, tiff, jpeg2000). Also the choice of format outputs seem important (textMD and MIX being of more importance).   Thanks for your great job.
+* Keep up with the good work and Bravo !
+* Looking forward to it!  More modules!!
+* Thanks for all your efforts. JHOVE is a great piece of work.
+* Thanks!  Looking forward to JHOVE2.
+* The JHOVE tool has been excellent. We appreciate all your efforts.
+* The original Jhove is hugely important to our work.  It's used in a variety of projects for all kinds of purposes.  We're looking forward to Jhove2. We'd like to see the Jhove project work closely with other developments in the general field of format specification (DROID, PRONOM).  Minimally, it would be valuable if the Jhove documentation included some discussion of the ways in which these various initiatives are complimentary or redundant.  This is something we're not very clear on ourselves.
+* We are using it, together with other technical metadata extracting tools (mainly xpdf and Imagemagick) to do quality insurance and technical inventory of the contents of our institutional repository. Let's wait and see!  Thanks!
+* Would be great to see better support for video + audio assets.
