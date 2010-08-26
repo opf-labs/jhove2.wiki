@@ -1,0 +1,242 @@
+----
+{{{
+
+{
+ "JHOVE2CommandLine": {
+  "DateTime": "2010-03-19T03:44:19-07:00"
+ ,"CommandLine": "-d JSON -o c:/usr/mxs/test.json c:/usr/mxs/test.xml"
+ ,"Sources": {
+   "Source": {
+    "scope": "FileSource"
+  ,    "Path": "C:\\usr\\mxs\\test.xml"
+   ,"Size": {
+      "unit": "byte"
+     ,"value": 130
+    }
+   ,"LastModified": "2010-03-09T03:41:09-07:00"
+   ,"SourceName": "test.xml"
+   ,"PresumptiveFormats": {
+     "PresumptiveFormat": {
+      "scope": "FormatIdentification"
+    ,      "NativeIdentifier": "[PUID] fmt/101"
+     ,"JHOVE2Identifier": "[JHOVE2] http://jhove2.org/terms/format/xml"
+     ,"IdentificationProduct": "[JHOVE2] http://jhove2.org/terms/reportable/org/jhove2/module/identify/DROIDIdentifier"
+     ,"Confidence": "PositiveSpecific"
+     }
+    }
+   ,"Modules": {
+     "Module": {
+      "scope": "XmlModule"
+    ,      "SaxParser": {
+       "scope": "SaxParser"
+     ,       "Parser": "org.apache.xerces.parsers.SAXParser"
+      ,"SaxFeatures": {
+        "SaxFeature": "http://xml.org/sax/features/validation = true"
+       ,"SaxFeature": "http://xml.org/sax/features/resolve-dtd-uris = false"
+       ,"SaxFeature": "http://apache.org/xml/features/validation/dynamic = true"
+       ,"SaxFeature": "http://apache.org/xml/features/validation/schema = true"
+       ,"SaxFeature": "http://apache.org/xml/features/validation/schema-full-checking = false"
+       ,"SaxFeature": "http://apache.org/xml/features/honour-all-schemaLocations = false"
+       }
+      ,"SaxProperties": {
+        "SaxProperty": "http://xml.org/sax/properties/lexical-handler = org.jhove2.module.format.xml.SaxParserLexicalHandler"
+       ,"SaxProperty": "http://xml.org/sax/properties/declaration-handler = org.jhove2.module.format.xml.SaxParserDeclHandler"
+       }
+      }
+     ,"XmlDeclaration": {
+       "scope": "XmlDeclaration"
+     ,       "Version": "1.0"
+      ,"Encoding": "UTF-8 [default]"
+      ,"Standalone": "no [default]"
+      }
+     ,"RootElement": {
+       "scope": "RootElement"
+     ,       "Name": "root"
+      ,"Namespace": "[noNamespace]"
+      }
+     ,"DTDs": {
+       "DTD": {
+        "scope": "DTD"
+      ,        "Name": "root"
+       }
+      }
+     ,"NamespaceInformation": {
+       "scope": "NamespaceInformation"
+     ,       "NamespaceCount": 0
+      }
+     ,"CommentInformation": {
+       "scope": "CommentInformation"
+     ,       "Count": 0
+      }
+     ,"ValidationResults": {
+       "scope": "ValidationResults"
+     ,       "ParserWarnings": {
+        "scope": "ValidationResults$ValidationMessageList"
+      ,        "ValidationMessageCount": 0
+       }
+      ,"ParserErrors": {
+        "scope": "ValidationResults$ValidationMessageList"
+      ,        "ValidationMessageCount": 0
+       }
+      ,"FatalParserErrors": {
+        "scope": "ValidationResults$ValidationMessageList"
+      ,        "ValidationMessageCount": 0
+       }
+      }
+     ,"isWellFormed": "true"
+     ,"isValid": "true"
+     ,"Coverage": "Inclusive"
+     ,"Format": {
+       "scope": "Format"
+     ,       "Name": "XML"
+      ,"Identifier": "[JHOVE2] http://jhove2.org/terms/format/xml"
+      ,"AliasIdentifiers": {
+        "AliasIdentifier": "[MIME] application/xml"
+       ,"AliasIdentifier": "[PUID] fmt/101"
+       ,"AliasIdentifier": "[RFC] RFC 3023"
+       ,"AliasIdentifier": "[UTI] public.xml"
+       }
+      ,"AliasNames": {
+        "AliasName": "Extensible Markup Language (XML)"
+       }
+      }
+     ,"Version": "1.9.5"
+     ,"TimerInfo": {
+       "scope": "TimerInfo"
+     ,       "ElapsedTime": "00:00:00.016"
+      }
+     }
+    }
+   ,"TimerInfo": {
+     "scope": "TimerInfo"
+   ,     "ElapsedTime": "00:00:00.656"
+    }
+   }
+  }
+ ,"Framework": {
+   "scope": "JHOVE2"
+ ,   "Installation": {
+    "scope": "Installation"
+  ,    "Architecture": "x86"
+   ,"NumProcessors": 2
+   ,"MaxMemory": {
+      "unit": "byte"
+     ,"value": 66650112
+    }
+   ,"OSName": "Windows XP"
+   ,"OSVersion": "5.1"
+   ,"JREVendor": "Sun Microsystems Inc."
+   ,"JREVersion": "1.6.0_14"
+   ,"JREHome": "C:\\Program Files\\Java\\jdk1.6.0_14\\lib\\jre"
+   ,"JVMVendor": "Sun Microsystems Inc."
+   ,"JVMVersion": "14.0-b16"
+   ,"JVMName": "Java HotSpot(TM) Client VM"
+   ,"ClassVersion": "50.0"
+   ,"Classpath": "C:\\usr\\mxs\\prj\\jproto\\jhove2\\trunk\\target\\classes;C:\\usr\\mxs\\prj\\jproto\\jhove2\\trunk\\config;C:\\Documents and Settings\\mstrong\\.m2\\repository\\commons-logging\\commons-logging-api\\1.1\\commons-logging-api-1.1.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\commons-logging\\commons-logging\\1.1.1\\commons-logging-1.1.1.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\org\\springframework\\spring-context\\2.5.6\\spring-context-2.5.6.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\aopalliance\\aopalliance\\1.0\\aopalliance-1.0.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\org\\springframework\\spring-beans\\2.5.6\\spring-beans-2.5.6.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\org\\springframework\\spring-core\\2.5.6\\spring-core-2.5.6.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\log4j\\log4j\\1.2.14\\log4j-1.2.14.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\jdom\\jdom\\1.0\\jdom-1.0.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\soap\\soap\\2.3.1\\soap-2.3.1.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\xerces\\xercesImpl\\2.9.1\\xercesImpl-2.9.1.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\xml-apis\\xml-apis\\1.3.04\\xml-apis-1.3.04.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\xml-resolver\\xml-resolver\\1.2\\xml-resolver-1.2.jar;C:\\Documents and Settings\\mstrong\\.m2\\repository\\net\\sf\\jargs\\1.0\\jargs-1.0.jar;C:\\usr\\mxs\\prj\\jproto\\jhove2\\trunk\\config\\droid"
+   ,"LibraryPath": "C:\\Program Files\\Java\\jdk1.6.0_14\\lib\\jre\\bin;.;C:\\WINDOWS\\Sun\\Java\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\Program Files\\ATI Technologies\\ATI.ACE\\;C:\\Program Files\\Windows Imaging\\;C:\\Program Files\\QuickTime\\QTSystem\\;C:\\Program Files\\Java\\jdk1.6.0_14\\bin;C:\\Program Files\\Java\\jdk1.6.0_14\\lib\\tools.jar;C:\\apps\\apache\\apache-maven-2.2.1\\bin;c:\\apps\\cygwin\\bin;C:\\apps\\tfd178;C:\\Program Files\\SSH Communications Security\\SSH Secure Shell"
+   }
+  ,"Invocation": {
+    "scope": "Invocation"
+  ,    "UserName": "mstrong"
+   ,"WorkingDirectory": "C:\\usr\\mxs\\prj\\jproto\\jhove2\\trunk"
+   ,"TempDirectory": "C:\\DOCUME~1\\mstrong\\LOCALS~1\\Temp\\"
+   ,"TempPrefix": "jhove2-tmp"
+   ,"DeleteTempFiles": "true"
+   ,"FailFastLimit": 0
+   ,"CalcDigests": "false"
+   ,"BufferSize": {
+      "unit": "byte"
+     ,"value": 131072
+    }
+   ,"BufferType": "Direct"
+   }
+  ,"Commands": {
+    "Command": {
+     "scope": "IdentifierCommand"
+   ,     "Version": "1.9.5"
+    ,"TimerInfo": {
+      "scope": "TimerInfo"
+    ,      "ElapsedTime": "00:00:00.609"
+     }
+    }
+   ,"Command": {
+     "scope": "DispatcherCommand"
+   ,     "Version": "1.9.5"
+    ,"TimerInfo": {
+      "scope": "TimerInfo"
+    ,      "ElapsedTime": "00:00:00.047"
+     }
+    }
+   ,"Command": {
+     "scope": "DigesterCommand"
+   ,     "Version": "1.9.5"
+    ,"TimerInfo": {
+      "scope": "TimerInfo"
+    ,      "ElapsedTime": "00:00:00.001"
+     }
+    }
+   ,"Command": {
+     "scope": "AggrefierCommand"
+   ,     "Version": "1.9.5"
+    ,"TimerInfo": {
+      "scope": "TimerInfo"
+    ,      "ElapsedTime": "00:00:00.001"
+     }
+    }
+   }
+  ,"Modules": {
+    "Module": {
+     "scope": "JSONDisplayer"
+   ,     "FilePathname": "c:/usr/mxs/test.json"
+    ,"CharacterEncoding": "UTF-8"
+    ,"ShowIdentifiers": "false"
+    ,"ShouldIndent": "true"
+    ,"Version": "1.9.5"
+    ,"TimerInfo": {
+      "scope": "TimerInfo"
+    ,      "ElapsedTime": "00:00:00.062"
+     }
+    }
+   ,"Module": {
+     "scope": "IdentifierModule"
+   ,     "Version": "1.9.5"
+    ,"TimerInfo": {
+      "scope": "TimerInfo"
+    ,      "ElapsedTime": "00:00:00.594"
+     }
+    }
+   ,"Module": {
+     "scope": "DROIDIdentifier"
+   ,     "ConfigurationFile": "/C:/usr/mxs/prj/jproto/jhove2/trunk/config/droid/DROID_config.xml"
+    ,"SignatureFile": "/C:/usr/mxs/prj/jproto/jhove2/trunk/config/droid/DROID_SignatureFile_V20.xml"
+    ,"Version": "1.9.5"
+    ,"TimerInfo": {
+      "scope": "TimerInfo"
+    ,      "ElapsedTime": "00:00:00.594"
+     }
+    }
+   }
+  ,"SourceCounter": {
+    "scope": "SourceCounter"
+  ,    "NumSources": 1
+   ,"NumFileSources": 1
+   }
+  ,"MemoryUsage": {
+     "unit": "byte"
+    ,"value": 4272464
+   }
+  ,"Version": "1.9.5"
+  ,"TimerInfo": {
+    "scope": "TimerInfo"
+  ,    "ElapsedTime": "00:00:00.656"
+   }
+  }
+ ,"Version": "1.9.5"
+ ,"TimerInfo": {
+   "scope": "TimerInfo"
+ ,   "ElapsedTime": "00:00:01.750"
+  }
+ }
+}
+
+}}}
