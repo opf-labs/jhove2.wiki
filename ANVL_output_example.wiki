@@ -1,0 +1,182 @@
+----
+{{{
+ JHOVE2CommandLine:
+ DateTime: 2010-02-56T05:06:56-08:00
+ CommandLine: test.xml -o test.xml.txt
+ Sources:
+  Source {FileSource}:
+   Path: /home/mstrong/jhove2-1.9.5/test.xml
+   Size (byte): 130
+   LastModified: 2010-02-18T04:10:18-08:00
+   isExtant: true
+   isReadable: true
+   SourceName: test.xml
+   PresumptiveFormats:
+    PresumptiveFormat {FormatIdentification}:
+     NativeIdentifier: [PUID] fmt/101
+     JHOVE2Identifier: [JHOVE2] http://jhove2.org/terms/format/xml
+     IdentificationProduct: [JHOVE2] http://jhove2.org/terms/reportable/org/jhove2/module/identify/DROIDIdentifier
+     Confidence: PositiveSpecific
+     ReportableName: FormatIdentification
+   Modules:
+    Module {XmlModule}:
+     SaxParser:
+      Parser: org.apache.xerces.parsers.SAXParser
+      SaxFeatures:
+       SaxFeature: http://xml.org/sax/features/validation = true
+       SaxFeature: http://xml.org/sax/features/resolve-dtd-uris = false
+       SaxFeature: http://apache.org/xml/features/validation/dynamic = true
+       SaxFeature: http://apache.org/xml/features/validation/schema = true
+       SaxFeature: http://apache.org/xml/features/validation/schema-full-checking = false
+       SaxFeature: http://apache.org/xml/features/honour-all-schemaLocations = false
+      SaxProperties:
+       SaxProperty: http://xml.org/sax/properties/lexical-handler = org.jhove2.module.format.xml.SaxParserLexicalHandler
+       SaxProperty: http://xml.org/sax/properties/declaration-handler = org.jhove2.module.format.xml.SaxParserDeclHandler
+      ReportableName: SaxParser
+     XmlDeclaration:
+      Version: 1.0
+      Encoding: UTF-8 [default]
+      Standalone: no [default]
+      ReportableName: XmlDeclaration
+     RootElement:
+      Name: root
+      Namespace: [noNamespace]
+      ReportableName: RootElement
+     DTDs:
+      DTD:
+       Name: root
+       ReportableName: DTD
+     NamespaceInformation:
+      NamespaceCount: 0
+      ReportableName: NamespaceInformation
+     CommentInformation:
+      Count: 0
+      ReportableName: CommentInformation
+     ValidationResults:
+      ParserWarnings {ValidationResults$ValidationMessageList}:
+       ValidationMessageCount: 0
+       ReportableName: ValidationMessageList
+      ParserErrors {ValidationResults$ValidationMessageList}:
+       ValidationMessageCount: 0
+       ReportableName: ValidationMessageList
+      FatalParserErrors {ValidationResults$ValidationMessageList}:
+       ValidationMessageCount: 0
+       ReportableName: ValidationMessageList
+      ReportableName: ValidationResults
+     isWellFormed: true
+     isValid: true
+     Coverage: Inclusive
+     Format:
+      Name: XML
+      Identifier: [JHOVE2] http://jhove2.org/terms/format/xml
+      AliasIdentifiers:
+       AliasIdentifier: [MIME] application/xml
+       AliasIdentifier: [PUID] fmt/101
+       AliasIdentifier: [RFC] RFC 3023
+       AliasIdentifier: [UTI] public.xml
+      AliasNames:
+       AliasName: Extensible Markup Language (XML)
+      ReportableName: Format
+     Version: 1.9.5
+     TimerInfo:
+      ElapsedTime: 00:00:00.027
+      ReportableName: TimerInfo
+     ReportableName: XmlModule
+   TimerInfo:
+    ElapsedTime: 00:00:02.745
+    ReportableName: TimerInfo
+   ReportableName: FileSource
+ Framework {JHOVE2}:
+  Installation:
+   Architecture: sparc
+   NumProcessors: 8
+   MaxMemory (byte): 957743104
+   OSName: SunOS
+   OSVersion: 5.10
+   JREVendor: Sun Microsystems Inc.
+   JREVersion: 1.6.0_14
+   JREHome: /cdlcommon/products/jdk1.6.0_14/jre
+   JVMVendor: Sun Microsystems Inc.
+   JVMVersion: 14.0-b16
+   JVMName: Java HotSpot(TM) Server VM
+   ClassVersion: 50.0
+   Classpath: /home/mstrong/jhove2-1.9.5/lib/jhove2-1.9.5.jar:/home/mstrong/jhove2-1.9.5/lib/aopalliance-1.0.jar:/home/mstrong/jhove2-1.9.5/lib/commons-logging-1.1.1.jar:/home/mstrong/jhove2-1.9.5/lib/commons-logging-api-1.1.jar:/home/mstrong/jhove2-1.9.5/lib/jdom-1.0.jar:/home/mstrong/jhove2-1.9.5/lib/junit-4.4.jar:/home/mstrong/jhove2-1.9.5/lib/log4j-1.2.14.jar:/home/mstrong/jhove2-1.9.5/lib/jargs-1.0.jar:/home/mstrong/jhove2-1.9.5/lib/spring-beans-2.5.6.jar:/home/mstrong/jhove2-1.9.5/lib/spring-context-2.5.6.jar:/home/mstrong/jhove2-1.9.5/lib/spring-core-2.5.6.jar:/home/mstrong/jhove2-1.9.5/lib/spring-test-2.5.6.jar:/home/mstrong/jhove2-1.9.5/lib/soap-2.3.1.jar:/home/mstrong/jhove2-1.9.5/lib/xercesImpl-2.9.1.jar:/home/mstrong/jhove2-1.9.5/lib/xml-apis-1.3.04.jar:/home/mstrong/jhove2-1.9.5/lib/xml-resolver-1.2.jar:/home/mstrong/jhove2-1.9.5/config:/home/mstrong/jhove2-1.9.5/config/droid
+   LibraryPath: /cdlcommon/products/jdk1.6.0_14/jre/lib/sparc/server:/cdlcommon/products/jdk1.6.0_14/jre/lib/sparc:/cdlcommon/products/jdk1.6.0_14/jre/../lib/sparc:/usr/jdk/packages/lib/sparc:/lib:/usr/lib
+   ReportableName: Installation
+  Invocation:
+   UserName: mstrong
+   WorkingDirectory: /home/mstrong/jhove2-1.9.5
+   TempDirectory: /var/tmp/
+   TempPrefix: jhove2-tmp
+   DeleteTempFiles: true
+   FailFastLimit: 0
+   CalcDigests: false
+   BufferSize (byte): 131072
+   BufferType: Direct
+   ReportableName: Invocation
+  Commands:
+   Command {IdentifierCommand}:
+    Version: 1.9.5
+    TimerInfo:
+     ElapsedTime: 00:00:02.574
+     ReportableName: TimerInfo
+    ReportableName: IdentifierCommand
+   Command {DispatcherCommand}:
+    Version: 1.9.5
+    TimerInfo:
+     ElapsedTime: 00:00:00.170
+     ReportableName: TimerInfo
+    ReportableName: DispatcherCommand
+   Command {DigesterCommand}:
+    Version: 1.9.5
+    TimerInfo:
+     ElapsedTime: 00:00:00.001
+     ReportableName: TimerInfo
+    ReportableName: DigesterCommand
+   Command {AggrefierCommand}:
+    Version: 1.9.5
+    TimerInfo:
+     ElapsedTime: 00:00:00.001
+     ReportableName: TimerInfo
+    ReportableName: AggrefierCommand
+  Modules:
+   Module {TextDisplayer}:
+    FilePathname: test.xml.txt
+    ShowIdentifiers: false
+    ShouldIndent: true
+    Version: 1.9.5
+    TimerInfo:
+     ElapsedTime: 00:00:00.151
+     ReportableName: TimerInfo
+    ReportableName: TextDisplayer
+   Module {IdentifierModule}:
+    Version: 1.9.5
+    TimerInfo:
+     ElapsedTime: 00:00:02.519
+     ReportableName: TimerInfo
+    ReportableName: IdentifierModule
+   Module {DROIDIdentifier}:
+    ConfigurationFile: /home/mstrong/jhove2-1.9.5/config/droid/DROID_config.xml
+    SignatureFile: /home/mstrong/jhove2-1.9.5/config/droid/DROID_SignatureFile_V20.xml
+    Version: 1.9.5
+    TimerInfo:
+     ElapsedTime: 00:00:02.518
+     ReportableName: TimerInfo
+    ReportableName: DROIDIdentifier
+  SourceCounter:
+   NumSources: 1
+   NumFileSources: 1
+   ReportableName: SourceCounter
+  MemoryUsage (byte): 36590936
+  Version: 1.9.5
+  TimerInfo:
+   ElapsedTime: 00:00:02.745
+   ReportableName: TimerInfo
+  ReportableName: JHOVE2
+ Version: 1.9.5
+ TimerInfo:
+  ElapsedTime: 00:00:05.521
+  ReportableName: TimerInfo
+ ReportableName: JHOVE2CommandLine
+
+}}}
