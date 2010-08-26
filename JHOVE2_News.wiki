@@ -11,7 +11,7 @@
 |=Month |=Progress |
 | December | Refactoring of the core APIs and adding function to the XML module. |
 | November | Revised processing model for simplified module configuration. Prototype XML module. |
-| October | 2009 Fall [[http://bitbucket.org/jhove2/main/wiki/JHOVE2+Workshop%2C+October+7%2C+2009|Workshop]], October 7, 2009 (following [[http://www.cdlib.org/services/uc3/iPres/|iPRES 2009]]), Mission Bay Conference Center, San Francisco. Addition of [[http://www.tessella.com/|Tesella]] to the JHOVE2 [[http://bitbucket.org/jhove2/main/wiki/Project+Participants|Advisory Board]]. |
+| October | 2009 Fall [[http://bitbucket.org/jhove2/main/wiki/JHOVE2+Workshop%2C+October+7%2C+2009|Workshop]], October 7, 2009 (following [[http://www.cdlib.org/services/uc3/iPres/|iPRES 2009]]), Mission Bay Conference Center, San Francisco. Addition of [[http://www.tessella.com/|Tesella]] to the JHOVE2 [[http://bitbucket.org/jhove2/main/wiki/Project_Participants|Advisory Board]]. |
 | August | Prototype (v. 0.5.2) available to general public for review and comment. Integration of DROID into the identification module. |
 | July | Prototype code (v. 0.5.2) packaged and distributed to advisory board for review and comment. Support for aggregate source unit identification based on configurable filenaming patterns. |
 | June | Add support for Zip source units. Zip'ed files are processed analogously to file system files; Zip'ed directories are processed analogously to file system directories. |
