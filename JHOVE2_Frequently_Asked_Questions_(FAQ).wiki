@@ -1,4 +1,4 @@
-{{http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
+{{http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
 ----
 <<toc 4>>
 
@@ -34,7 +34,7 @@ JHOVE2 is an [[http://www.opensource.org/docs/osd|open source]] project. All sof
 
 ----
 === What is the Project Schedule? ===
-The two year project is divided into three main phases. The first phase, which began in May 2008, was a six-month period of stakeholder engagement, needs assessment, and design. This phase led to the development of a set of appropriate [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2UseCases.doc|use cases]] and [[Functional requirements]].
+The two year project is divided into three main phases. The first phase, which began in May 2008, was a six-month period of stakeholder engagement, needs assessment, and design. This phase led to the development of a set of appropriate [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|use cases]] and [[Functional requirements]].
 
 The second phase, which began in December 2008, is a six month period of rapid prototyping and refactoring of the core JHOVE2 API and architectural framework.
 
@@ -86,7 +86,7 @@ JHOVE2 is written in [[http://java.sun.com/|Java]] Standard Edition ([[http://ja
 === Where Can I Learn More About JHOVE2? ===
 This public wiki provides additional information about all aspects of the JHOVE2 project and application.
 
-A good overview of the JHOVE2 is provided by the paper presented by project team members at the 2008 iPRES Conference at the British Library in October 2008. This [[http://bitbucket.org/slabrams/jhove2/wiki/documents/Abrams_a70_pdf.pdf|paper]] is available in PDF form; the PowerPoint presentation [[http://bitbucket.org/slabrams/jhove2/wiki/documents/iPRES-2008-JHOVE2.ppt|slides]] are also available. A number of other [[Public Presentations|presentations]] about JHOVE2 are also available.
+A good overview of the JHOVE2 is provided by the paper presented by project team members at the 2008 iPRES Conference at the British Library in October 2008. This [[http://bitbucket.org/jhove2/main/wiki/documents/Abrams_a70_pdf.pdf|paper]] is available in PDF form; the PowerPoint presentation [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2.ppt|slides]] are also available. A number of other [[Public Presentations|presentations]] about JHOVE2 are also available.
 
 General information about the JHOVE2 project is distributed via the "JHOVE2-Announcement-L" mailing list. Technical discussion about JHOVE2 takes place via the "JHOVE2-Techtalk-L" list. Subscription information for these lists is available [[Mailing lists|here]].
 
