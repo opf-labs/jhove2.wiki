@@ -1,0 +1,60 @@
+= User survey questions =
+
+1) Please characterize your institution:
+* National library/archives
+* Academic library/archives
+* Public library/archives
+* Academic research center or unit outside of the library
+* Non-profit organization (not university-based)
+* For-profit organization
+* Other
+
+2) Do you have plans to use JHOVE2?
+* Yes
+* No
+
+3) (If Yes to Question 2) How quickly do you plan to begin using JHOVE2 after its release in Sept 2010?
+* 0-6 months
+* 7-12 months
+* 13-18 months
+* 19-24 months
+* More than 2 years
+* Not sure
+
+4) (If Yes to Question 2) Please characterize your initial use of JHOVE2:
+* Experiment/evaluate
+* Begin development with JHOVE2
+* Use in production systems
+* Not sure
+* Other (please detail in question 7)
+
+5) (If Yes to Question 2) Please characterize how you will use JHOVE2 (select as many as apply):
+* Ad hoc use
+* Integral part of process for all digital objects we create
+* Integral part of quality assurance process for all digital objects we receive from outside
+* Integral part of validation process for all digital objects we ingest into our repository
+* Not sure
+* Other (please detail in question 7)
+
+6) (If Yes to Question 2) What resources would be most helpful in adopting and using JHOVE2 in your environment (check all that apply)?
+* Written documentation
+* Reference implementation
+* Webinar
+* Face-to-face training session / tutorial
+* Conference presentation
+* Implementation fair
+* Other (please detail in question 7)
+
+7) (If Yes to Question 2) Please tell us about your plans for using JHOVE2, or what resources you might find helpful for adopting it: (optional)
+
+8) (If No to Question 2) We would benefit from knowing why you do not plan to use JHOVE2. Please select the statement that best reflects your reason:
+* Was unaware of the JHOVE2 project
+* Haven't planned that far ahead
+* Will wait to test final version before deciding
+* JHOVE2 will not include file formats I need  (please give us more information in question 9)
+* JHOVE2 will not include functionality I need  (please give us more information in question 9)
+* Other
+
+9) (If No to Question 2) Please let us know more about why you do not plan to use JHOVE2: (optional)
+
+10) Additional Comments? 
