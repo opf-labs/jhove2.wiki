@@ -1,0 +1,475 @@
+----
+{{{
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<j2:jhove2 xmlns:j2="http://jhove2.org/xsd/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<j2:feature name="JHOVE2CommandLine" fid="http://jhove2.org/terms/reportable/org/jhove2/app/JHOVE2CommandLine" fidns="JHOVE2">
+		<j2:features>
+			<j2:feature name="DateTime" fid="http://jhove2.org/terms/property/org/jhove2/core/app/Application/DateTime" fidns="JHOVE2">
+				<j2:value>2010-03-32T03:48:32-07:00</j2:value>
+			</j2:feature>
+			<j2:feature name="CommandLine" fid="http://jhove2.org/terms/property/org/jhove2/core/app/Application/CommandLine" fidns="JHOVE2">
+				<j2:value>-d XML -o c:/usr/mxs/test.out.xml c:/usr/mxs/test.xml</j2:value>
+			</j2:feature>
+			<j2:feature name="Sources" fid="http://jhove2.org/terms/property/org/jhove2/core/app/Application/Sources" fidns="JHOVE2">
+				<j2:features>
+					<j2:feature name="Source" fid="http://jhove2.org/terms/property/org/jhove2/core/app/Application/Sources/Source" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/source/FileSource" ftidns="JHOVE2">
+						<j2:features>
+							<j2:feature name="Path" fid="http://jhove2.org/terms/property/org/jhove2/core/source/FileSource/Path" fidns="JHOVE2">
+								<j2:value>C:\usr\mxs\test.xml</j2:value>
+							</j2:feature>
+							<j2:feature name="Size" fid="http://jhove2.org/terms/property/org/jhove2/core/source/FileSource/Size" fidns="JHOVE2" funit="byte">
+								<j2:value>130</j2:value>
+							</j2:feature>
+							<j2:feature name="LastModified" fid="http://jhove2.org/terms/property/org/jhove2/core/source/FileSource/LastModified" fidns="JHOVE2">
+								<j2:value>2010-03-09T03:41:09-07:00</j2:value>
+							</j2:feature>
+							<j2:feature name="SourceName" fid="http://jhove2.org/terms/property/org/jhove2/core/source/NamedSource/SourceName" fidns="JHOVE2">
+								<j2:value>test.xml</j2:value>
+							</j2:feature>
+							<j2:feature name="PresumptiveFormats" fid="http://jhove2.org/terms/property/org/jhove2/core/source/Source/PresumptiveFormats" fidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="PresumptiveFormat" fid="http://jhove2.org/terms/property/org/jhove2/core/source/Source/PresumptiveFormats/PresumptiveFormat" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/format/FormatIdentification" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="NativeIdentifier" fid="http://jhove2.org/terms/property/org/jhove2/core/format/FormatIdentification/NativeIdentifier" fidns="JHOVE2">
+												<j2:value>[PUID] fmt/101</j2:value>
+											</j2:feature>
+											<j2:feature name="JHOVE2Identifier" fid="http://jhove2.org/terms/property/org/jhove2/core/format/FormatIdentification/JHOVE2Identifier" fidns="JHOVE2">
+												<j2:value>[JHOVE2] http://jhove2.org/terms/format/xml</j2:value>
+											</j2:feature>
+											<j2:feature name="IdentificationProduct" fid="http://jhove2.org/terms/property/org/jhove2/core/format/FormatIdentification/IdentificationProduct" fidns="JHOVE2">
+												<j2:value>[JHOVE2] http://jhove2.org/terms/reportable/org/jhove2/module/identify/DROIDIdentifier</j2:value>
+											</j2:feature>
+											<j2:feature name="Confidence" fid="http://jhove2.org/terms/property/org/jhove2/core/format/FormatIdentification/Confidence" fidns="JHOVE2">
+												<j2:value>PositiveSpecific</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+							<j2:feature name="Modules" fid="http://jhove2.org/terms/property/org/jhove2/core/source/Source/Modules" fidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="Module" fid="http://jhove2.org/terms/property/org/jhove2/core/source/Source/Modules/Module" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/XmlModule" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="SaxParser" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/SaxParser" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/SaxParser" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="Parser" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/Parser" fidns="JHOVE2">
+														<j2:value>org.apache.xerces.parsers.SAXParser</j2:value>
+													</j2:feature>
+													<j2:feature name="SaxFeatures" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxFeatures" fidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="SaxFeature" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxFeatures/SaxFeature" fidns="JHOVE2">
+																<j2:value>http://xml.org/sax/features/validation = true</j2:value>
+															</j2:feature>
+															<j2:feature name="SaxFeature" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxFeatures/SaxFeature" fidns="JHOVE2">
+																<j2:value>http://xml.org/sax/features/resolve-dtd-uris = false</j2:value>
+															</j2:feature>
+															<j2:feature name="SaxFeature" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxFeatures/SaxFeature" fidns="JHOVE2">
+																<j2:value>http://apache.org/xml/features/validation/dynamic = true</j2:value>
+															</j2:feature>
+															<j2:feature name="SaxFeature" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxFeatures/SaxFeature" fidns="JHOVE2">
+																<j2:value>http://apache.org/xml/features/validation/schema = true</j2:value>
+															</j2:feature>
+															<j2:feature name="SaxFeature" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxFeatures/SaxFeature" fidns="JHOVE2">
+																<j2:value>http://apache.org/xml/features/validation/schema-full-checking = false</j2:value>
+															</j2:feature>
+															<j2:feature name="SaxFeature" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxFeatures/SaxFeature" fidns="JHOVE2">
+																<j2:value>http://apache.org/xml/features/honour-all-schemaLocations = false</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+													<j2:feature name="SaxProperties" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxProperties" fidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="SaxProperty" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxProperties/SaxProperty" fidns="JHOVE2">
+																<j2:value>http://xml.org/sax/properties/lexical-handler = org.jhove2.module.format.xml.SaxParserLexicalHandler</j2:value>
+															</j2:feature>
+															<j2:feature name="SaxProperty" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/SaxParser/SaxProperties/SaxProperty" fidns="JHOVE2">
+																<j2:value>http://xml.org/sax/properties/declaration-handler = org.jhove2.module.format.xml.SaxParserDeclHandler</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="XmlDeclaration" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/XmlDeclaration" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/XmlDeclaration" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlDeclaration/Version" fidns="JHOVE2">
+														<j2:value>1.0</j2:value>
+													</j2:feature>
+													<j2:feature name="Encoding" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlDeclaration/Encoding" fidns="JHOVE2">
+														<j2:value>UTF-8 [default]</j2:value>
+													</j2:feature>
+													<j2:feature name="Standalone" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlDeclaration/Standalone" fidns="JHOVE2">
+														<j2:value>no [default]</j2:value>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="RootElement" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/RootElement" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/RootElement" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="Name" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/RootElement/Name" fidns="JHOVE2">
+														<j2:value>root</j2:value>
+													</j2:feature>
+													<j2:feature name="Namespace" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/RootElement/Namespace" fidns="JHOVE2">
+														<j2:value>[noNamespace]</j2:value>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="DTDs" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/DTDs" fidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="DTD" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/DTDs/DTD" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/DTD" ftidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="Name" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/DTD/Name" fidns="JHOVE2">
+																<j2:value>root</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="NamespaceInformation" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/NamespaceInformation" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/NamespaceInformation" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="NamespaceCount" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/NamespaceInformation/NamespaceCount" fidns="JHOVE2">
+														<j2:value>0</j2:value>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="CommentInformation" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/CommentInformation" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/CommentInformation" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="Count" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/CommentInformation/Count" fidns="JHOVE2">
+														<j2:value>0</j2:value>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="ValidationResults" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/ValidationResults" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/ValidationResults" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="ParserWarnings" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/ValidationResults/ParserWarnings" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/ValidationResults$ValidationMessageList" ftidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="ValidationMessageCount" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/ValidationResults$ValidationMessageList/ValidationMessageCount" fidns="JHOVE2">
+																<j2:value>0</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+													<j2:feature name="ParserErrors" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/ValidationResults/ParserErrors" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/ValidationResults$ValidationMessageList" ftidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="ValidationMessageCount" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/ValidationResults$ValidationMessageList/ValidationMessageCount" fidns="JHOVE2">
+																<j2:value>0</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+													<j2:feature name="FatalParserErrors" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/ValidationResults/FatalParserErrors" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/xml/ValidationResults$ValidationMessageList" ftidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="ValidationMessageCount" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/ValidationResults$ValidationMessageList/ValidationMessageCount" fidns="JHOVE2">
+																<j2:value>0</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="isWellFormed" fid="http://jhove2.org/terms/property/org/jhove2/module/format/xml/XmlModule/isWellFormed" fidns="JHOVE2">
+												<j2:value>true</j2:value>
+											</j2:feature>
+											<j2:feature name="isValid" fid="http://jhove2.org/terms/property/org/jhove2/module/format/Validator/isValid" fidns="JHOVE2">
+												<j2:value>true</j2:value>
+											</j2:feature>
+											<j2:feature name="Coverage" fid="http://jhove2.org/terms/property/org/jhove2/module/format/Validator/Coverage" fidns="JHOVE2">
+												<j2:value>Inclusive</j2:value>
+											</j2:feature>
+											<j2:feature name="Format" fid="http://jhove2.org/terms/property/org/jhove2/module/format/FormatModule/Format" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/format/Format" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="Name" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/Name" fidns="JHOVE2">
+														<j2:value>XML</j2:value>
+													</j2:feature>
+													<j2:feature name="Identifier" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/Identifier" fidns="JHOVE2">
+														<j2:value>[JHOVE2] http://jhove2.org/terms/format/xml</j2:value>
+													</j2:feature>
+													<j2:feature name="AliasIdentifiers" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/AliasIdentifiers" fidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="AliasIdentifier" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/AliasIdentifiers/AliasIdentifier" fidns="JHOVE2">
+																<j2:value>[MIME] application/xml</j2:value>
+															</j2:feature>
+															<j2:feature name="AliasIdentifier" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/AliasIdentifiers/AliasIdentifier" fidns="JHOVE2">
+																<j2:value>[PUID] fmt/101</j2:value>
+															</j2:feature>
+															<j2:feature name="AliasIdentifier" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/AliasIdentifiers/AliasIdentifier" fidns="JHOVE2">
+																<j2:value>[RFC] RFC 3023</j2:value>
+															</j2:feature>
+															<j2:feature name="AliasIdentifier" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/AliasIdentifiers/AliasIdentifier" fidns="JHOVE2">
+																<j2:value>[UTI] public.xml</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+													<j2:feature name="AliasNames" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/AliasNames" fidns="JHOVE2">
+														<j2:features>
+															<j2:feature name="AliasName" fid="http://jhove2.org/terms/property/org/jhove2/core/format/Format/AliasNames/AliasName" fidns="JHOVE2">
+																<j2:value>Extensible Markup Language (XML)</j2:value>
+															</j2:feature>
+														</j2:features>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+											<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+												<j2:value>1.9.5</j2:value>
+											</j2:feature>
+											<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+												<j2:features>
+													<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+														<j2:value>00:00:00.016</j2:value>
+													</j2:feature>
+												</j2:features>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+							<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/core/source/Source/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+										<j2:value>00:00:00.657</j2:value>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+						</j2:features>
+					</j2:feature>
+				</j2:features>
+			</j2:feature>
+			<j2:feature name="Framework" fid="http://jhove2.org/terms/property/org/jhove2/core/app/Application/Framework" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/JHOVE2" ftidns="JHOVE2">
+				<j2:features>
+					<j2:feature name="Installation" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Installation" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/Installation" ftidns="JHOVE2">
+						<j2:features>
+							<j2:feature name="Architecture" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/Architecture" fidns="JHOVE2">
+								<j2:value>x86</j2:value>
+							</j2:feature>
+							<j2:feature name="NumProcessors" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/NumProcessors" fidns="JHOVE2">
+								<j2:value>2</j2:value>
+							</j2:feature>
+							<j2:feature name="MaxMemory" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/MaxMemory" fidns="JHOVE2" funit="byte">
+								<j2:value>66650112</j2:value>
+							</j2:feature>
+							<j2:feature name="OSName" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/OSName" fidns="JHOVE2">
+								<j2:value>Windows XP</j2:value>
+							</j2:feature>
+							<j2:feature name="OSVersion" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/OSVersion" fidns="JHOVE2">
+								<j2:value>5.1</j2:value>
+							</j2:feature>
+							<j2:feature name="JREVendor" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/JREVendor" fidns="JHOVE2">
+								<j2:value>Sun Microsystems Inc.</j2:value>
+							</j2:feature>
+							<j2:feature name="JREVersion" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/JREVersion" fidns="JHOVE2">
+								<j2:value>1.6.0_14</j2:value>
+							</j2:feature>
+							<j2:feature name="JREHome" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/JREHome" fidns="JHOVE2">
+								<j2:value>C:\Program Files\Java\jdk1.6.0_14\lib\jre</j2:value>
+							</j2:feature>
+							<j2:feature name="JVMVendor" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/JVMVendor" fidns="JHOVE2">
+								<j2:value>Sun Microsystems Inc.</j2:value>
+							</j2:feature>
+							<j2:feature name="JVMVersion" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/JVMVersion" fidns="JHOVE2">
+								<j2:value>14.0-b16</j2:value>
+							</j2:feature>
+							<j2:feature name="JVMName" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/JVMName" fidns="JHOVE2">
+								<j2:value>Java HotSpot(TM) Client VM</j2:value>
+							</j2:feature>
+							<j2:feature name="ClassVersion" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/ClassVersion" fidns="JHOVE2">
+								<j2:value>50.0</j2:value>
+							</j2:feature>
+							<j2:feature name="Classpath" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/Classpath" fidns="JHOVE2">
+								<j2:value>C:\usr\mxs\prj\jproto\jhove2\trunk\target\classes;C:\usr\mxs\prj\jproto\jhove2\trunk\config;C:\Documents and Settings\mstrong\.m2\repository\commons-logging\commons-logging-api\1.1\commons-logging-api-1.1.jar;C:\Documents and Settings\mstrong\.m2\repository\commons-logging\commons-logging\1.1.1\commons-logging-1.1.1.jar;C:\Documents and Settings\mstrong\.m2\repository\org\springframework\spring-context\2.5.6\spring-context-2.5.6.jar;C:\Documents and Settings\mstrong\.m2\repository\aopalliance\aopalliance\1.0\aopalliance-1.0.jar;C:\Documents and Settings\mstrong\.m2\repository\org\springframework\spring-beans\2.5.6\spring-beans-2.5.6.jar;C:\Documents and Settings\mstrong\.m2\repository\org\springframework\spring-core\2.5.6\spring-core-2.5.6.jar;C:\Documents and Settings\mstrong\.m2\repository\log4j\log4j\1.2.14\log4j-1.2.14.jar;C:\Documents and Settings\mstrong\.m2\repository\jdom\jdom\1.0\jdom-1.0.jar;C:\Documents and Settings\mstrong\.m2\repository\soap\soap\2.3.1\soap-2.3.1.jar;C:\Documents and Settings\mstrong\.m2\repository\xerces\xercesImpl\2.9.1\xercesImpl-2.9.1.jar;C:\Documents and Settings\mstrong\.m2\repository\xml-apis\xml-apis\1.3.04\xml-apis-1.3.04.jar;C:\Documents and Settings\mstrong\.m2\repository\xml-resolver\xml-resolver\1.2\xml-resolver-1.2.jar;C:\Documents and Settings\mstrong\.m2\repository\net\sf\jargs\1.0\jargs-1.0.jar;C:\usr\mxs\prj\jproto\jhove2\trunk\config\droid</j2:value>
+							</j2:feature>
+							<j2:feature name="LibraryPath" fid="http://jhove2.org/terms/property/org/jhove2/core/Installation/LibraryPath" fidns="JHOVE2">
+								<j2:value>C:\Program Files\Java\jdk1.6.0_14\lib\jre\bin;.;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\Program Files\ATI Technologies\ATI.ACE\;C:\Program Files\Windows Imaging\;C:\Program Files\QuickTime\QTSystem\;C:\Program Files\Java\jdk1.6.0_14\bin;C:\Program Files\Java\jdk1.6.0_14\lib\tools.jar;C:\apps\apache\apache-maven-2.2.1\bin;c:\apps\cygwin\bin;C:\apps\tfd178;C:\Program Files\SSH Communications Security\SSH Secure Shell</j2:value>
+							</j2:feature>
+						</j2:features>
+					</j2:feature>
+					<j2:feature name="Invocation" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Invocation" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/Invocation" ftidns="JHOVE2">
+						<j2:features>
+							<j2:feature name="UserName" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/UserName" fidns="JHOVE2">
+								<j2:value>mstrong</j2:value>
+							</j2:feature>
+							<j2:feature name="WorkingDirectory" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/WorkingDirectory" fidns="JHOVE2">
+								<j2:value>C:\usr\mxs\prj\jproto\jhove2\trunk</j2:value>
+							</j2:feature>
+							<j2:feature name="TempDirectory" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/TempDirectory" fidns="JHOVE2">
+								<j2:value>C:\DOCUME~1\mstrong\LOCALS~1\Temp\</j2:value>
+							</j2:feature>
+							<j2:feature name="TempPrefix" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/TempPrefix" fidns="JHOVE2">
+								<j2:value>jhove2-tmp</j2:value>
+							</j2:feature>
+							<j2:feature name="DeleteTempFiles" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/DeleteTempFiles" fidns="JHOVE2">
+								<j2:value>true</j2:value>
+							</j2:feature>
+							<j2:feature name="FailFastLimit" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/FailFastLimit" fidns="JHOVE2">
+								<j2:value>0</j2:value>
+							</j2:feature>
+							<j2:feature name="CalcDigests" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/CalcDigests" fidns="JHOVE2">
+								<j2:value>false</j2:value>
+							</j2:feature>
+							<j2:feature name="BufferSize" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/BufferSize" fidns="JHOVE2" funit="byte">
+								<j2:value>131072</j2:value>
+							</j2:feature>
+							<j2:feature name="BufferType" fid="http://jhove2.org/terms/property/org/jhove2/core/Invocation/BufferType" fidns="JHOVE2">
+								<j2:value>Direct</j2:value>
+							</j2:feature>
+						</j2:features>
+					</j2:feature>
+					<j2:feature name="Commands" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Commands" fidns="JHOVE2">
+						<j2:features>
+							<j2:feature name="Command" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Commands/Command" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/identify/IdentifierCommand" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+										<j2:value>1.9.5</j2:value>
+									</j2:feature>
+									<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+												<j2:value>00:00:00.594</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+							<j2:feature name="Command" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Commands/Command" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/format/DispatcherCommand" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+										<j2:value>1.9.5</j2:value>
+									</j2:feature>
+									<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+												<j2:value>00:00:00.063</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+							<j2:feature name="Command" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Commands/Command" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/digest/DigesterCommand" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+										<j2:value>1.9.5</j2:value>
+									</j2:feature>
+									<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+												<j2:value>00:00:00.001</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+							<j2:feature name="Command" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Commands/Command" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/aggrefy/AggrefierCommand" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+										<j2:value>1.9.5</j2:value>
+									</j2:feature>
+									<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+												<j2:value>00:00:00.001</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+						</j2:features>
+					</j2:feature>
+					<j2:feature name="Modules" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Modules" fidns="JHOVE2">
+						<j2:features>
+							<j2:feature name="Module" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Modules/Module" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/display/XMLDisplayer" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="FilePathname" fid="http://jhove2.org/terms/property/org/jhove2/module/display/Displayer/FilePathname" fidns="JHOVE2">
+										<j2:value>c:/usr/mxs/test.out.xml</j2:value>
+									</j2:feature>
+									<j2:feature name="CharacterEncoding" fid="http://jhove2.org/terms/property/org/jhove2/module/display/Displayer/CharacterEncoding" fidns="JHOVE2">
+										<j2:value>UTF-8</j2:value>
+									</j2:feature>
+									<j2:feature name="ShowIdentifiers" fid="http://jhove2.org/terms/property/org/jhove2/module/display/Displayer/ShowIdentifiers" fidns="JHOVE2">
+										<j2:value>false</j2:value>
+									</j2:feature>
+									<j2:feature name="ShouldIndent" fid="http://jhove2.org/terms/property/org/jhove2/module/display/Displayer/ShouldIndent" fidns="JHOVE2">
+										<j2:value>false</j2:value>
+									</j2:feature>
+									<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+										<j2:value>1.9.5</j2:value>
+									</j2:feature>
+									<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+												<j2:value>00:00:00.062</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+							<j2:feature name="Module" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Modules/Module" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/identify/IdentifierModule" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+										<j2:value>1.9.5</j2:value>
+									</j2:feature>
+									<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+												<j2:value>00:00:00.562</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+							<j2:feature name="Module" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/Modules/Module" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/module/identify/DROIDIdentifier" ftidns="JHOVE2">
+								<j2:features>
+									<j2:feature name="ConfigurationFile" fid="http://jhove2.org/terms/property/org/jhove2/module/identify/DROIDIdentifier/ConfigurationFile" fidns="JHOVE2">
+										<j2:value>/C:/usr/mxs/prj/jproto/jhove2/trunk/config/droid/DROID_config.xml</j2:value>
+									</j2:feature>
+									<j2:feature name="SignatureFile" fid="http://jhove2.org/terms/property/org/jhove2/module/identify/DROIDIdentifier/SignatureFile" fidns="JHOVE2">
+										<j2:value>/C:/usr/mxs/prj/jproto/jhove2/trunk/config/droid/DROID_SignatureFile_V20.xml</j2:value>
+									</j2:feature>
+									<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+										<j2:value>1.9.5</j2:value>
+									</j2:feature>
+									<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+										<j2:features>
+											<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+												<j2:value>00:00:00.562</j2:value>
+											</j2:feature>
+										</j2:features>
+									</j2:feature>
+								</j2:features>
+							</j2:feature>
+						</j2:features>
+					</j2:feature>
+					<j2:feature name="SourceCounter" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/SourceCounter" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/source/SourceCounter" ftidns="JHOVE2">
+						<j2:features>
+							<j2:feature name="NumSources" fid="http://jhove2.org/terms/property/org/jhove2/core/source/SourceCounter/NumSources" fidns="JHOVE2">
+								<j2:value>1</j2:value>
+							</j2:feature>
+							<j2:feature name="NumFileSources" fid="http://jhove2.org/terms/property/org/jhove2/core/source/SourceCounter/NumFileSources" fidns="JHOVE2">
+								<j2:value>1</j2:value>
+							</j2:feature>
+						</j2:features>
+					</j2:feature>
+					<j2:feature name="MemoryUsage" fid="http://jhove2.org/terms/property/org/jhove2/core/JHOVE2/MemoryUsage" fidns="JHOVE2" funit="byte">
+						<j2:value>4554000</j2:value>
+					</j2:feature>
+					<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+						<j2:value>1.9.5</j2:value>
+					</j2:feature>
+					<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+						<j2:features>
+							<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+								<j2:value>00:00:00.657</j2:value>
+							</j2:feature>
+						</j2:features>
+					</j2:feature>
+				</j2:features>
+			</j2:feature>
+			<j2:feature name="Version" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/Version" fidns="JHOVE2">
+				<j2:value>1.9.5</j2:value>
+			</j2:feature>
+			<j2:feature name="TimerInfo" fid="http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo" fidns="JHOVE2" ftid="http://jhove2.org/terms/reportable/org/jhove2/core/TimerInfo" ftidns="JHOVE2">
+				<j2:features>
+					<j2:feature name="ElapsedTime" fid="http://jhove2.org/terms/property/org/jhove2/core/TimerInfo/ElapsedTime" fidns="JHOVE2">
+						<j2:value>00:00:01.750</j2:value>
+					</j2:feature>
+				</j2:features>
+			</j2:feature>
+		</j2:features>
+	</j2:feature>
+</j2:jhove2>
+
+}}}
