@@ -1,0 +1,313 @@
+<ReportableObject objectType="org.jhove2.reflection_demo.groceries.GroceryBag">
+    <Features>
+        <Feature>
+            <FeatureDescription featureId="org.jhove2.reflection_demo.groceries.GroceryBag.contents"
+                featureDisplayName="contents"
+                featureType="java.util.ArrayList&lt;org.jhove2.reflection_demo.groceries.IGroceryStorePurchasable&gt;"
+                featureArity="List"/>
+            <FeatureValue>
+                <ReportableObject
+                    objectType="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf">
+                    <Features>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.slices"
+                                featureDisplayName="slices"
+                                featureType="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice[]"
+                                featureArity="Array"/>
+                            <FeatureValue>
+                                <ReportableObject
+                                    objectType="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice">
+                                    <Features>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.weightInOunces"
+                                                featureDisplayName="weightInOunces"
+                                                featureType="double" featureArity="Scalar"
+                                                featureDocumentation="Slice weight, given in ounces [IAB_BREAD_SPECIFCATION], Section 1, Paragraph 3, page 26"/>
+                                            <FeatureValue> 2.0 </FeatureValue>
+                                        </Feature>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.isEndPiece"
+                                                featureDisplayName="isEndPiece"
+                                                featureType="boolean" featureArity="Scalar"
+                                                featureDocumentation="Indicates if slice is an end piece. An end-piece is defined as any piece, at least one of whose faces has the same texture as its edges [IAB_BREAD_SPECIFCATION], Section 2, Paragraph 2, page 37"/>
+                                            <FeatureValue> true </FeatureValue>
+                                        </Feature>
+                                    </Features>
+                                </ReportableObject>
+                                <ReportableObject
+                                    objectType="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice">
+                                    <Features>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.weightInOunces"
+                                                featureDisplayName="weightInOunces"
+                                                featureType="double" featureArity="Scalar"
+                                                featureDocumentation="Slice weight, given in ounces [IAB_BREAD_SPECIFCATION], Section 1, Paragraph 3, page 26"/>
+                                            <FeatureValue> 0.75 </FeatureValue>
+                                        </Feature>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.isEndPiece"
+                                                featureDisplayName="isEndPiece"
+                                                featureType="boolean" featureArity="Scalar"
+                                                featureDocumentation="Indicates if slice is an end piece. An end-piece is defined as any piece, at least one of whose faces has the same texture as its edges [IAB_BREAD_SPECIFCATION], Section 2, Paragraph 2, page 37"/>
+                                            <FeatureValue> false </FeatureValue>
+                                        </Feature>
+                                    </Features>
+                                </ReportableObject>
+                                <ReportableObject
+                                    objectType="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice">
+                                    <Features>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.weightInOunces"
+                                                featureDisplayName="weightInOunces"
+                                                featureType="double" featureArity="Scalar"
+                                                featureDocumentation="Slice weight, given in ounces [IAB_BREAD_SPECIFCATION], Section 1, Paragraph 3, page 26"/>
+                                            <FeatureValue> 1.25 </FeatureValue>
+                                        </Feature>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.isEndPiece"
+                                                featureDisplayName="isEndPiece"
+                                                featureType="boolean" featureArity="Scalar"
+                                                featureDocumentation="Indicates if slice is an end piece. An end-piece is defined as any piece, at least one of whose faces has the same texture as its edges [IAB_BREAD_SPECIFCATION], Section 2, Paragraph 2, page 37"/>
+                                            <FeatureValue> false </FeatureValue>
+                                        </Feature>
+                                    </Features>
+                                </ReportableObject>
+                                <ReportableObject
+                                    objectType="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice">
+                                    <Features>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.weightInOunces"
+                                                featureDisplayName="weightInOunces"
+                                                featureType="double" featureArity="Scalar"
+                                                featureDocumentation="Slice weight, given in ounces [IAB_BREAD_SPECIFCATION], Section 1, Paragraph 3, page 26"/>
+                                            <FeatureValue> 1.5 </FeatureValue>
+                                        </Feature>
+                                        <Feature>
+                                            <FeatureDescription
+                                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice.isEndPiece"
+                                                featureDisplayName="isEndPiece"
+                                                featureType="boolean" featureArity="Scalar"
+                                                featureDocumentation="Indicates if slice is an end piece. An end-piece is defined as any piece, at least one of whose faces has the same texture as its edges [IAB_BREAD_SPECIFCATION], Section 2, Paragraph 2, page 37"/>
+                                            <FeatureValue> true </FeatureValue>
+                                        </Feature>
+                                    </Features>
+                                </ReportableObject>
+                            </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.flavor"
+                                featureDisplayName="flavor"
+                                featureType="org.jhove2.reflection_demo.groceries.food.bread.Flavorable.Flavors"
+                                featureArity="Scalar"/>
+                            <FeatureValue> WholeWheat </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.declaredLoafWeightInOunces"
+                                featureDisplayName="declaredLoafWeightInOunces" featureType="double"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 8.0 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.sellByDate"
+                                featureDisplayName="sellByDate" featureType="java.util.Date"
+                                featureArity="Scalar"/>
+                            <FeatureValue> Wed Mar 04 14:16:52 EST 2009 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.ingredients"
+                                featureDisplayName="ingredients"
+                                featureType="java.util.ArrayList&lt;java.lang.String&gt;"
+                                featureArity="List"/>
+                            <FeatureValue> flour,yeast,salt,oil </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.inspectedBy"
+                                featureDisplayName="inspectedBy" featureType="java.lang.String"
+                                featureArity="Scalar"/>
+                            <FeatureValue> Number 3 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.sliceCount"
+                                featureDisplayName="sliceCount" featureType="int"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 4 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.endPieceCount"
+                                featureDisplayName="endPieceCount" featureType="int"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 2 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.avgSliceWeightInOunces"
+                                featureDisplayName="avgSliceWeightInOunces" featureType="double"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 1.375 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.maxSliceWeightInOunces"
+                                featureDisplayName="maxSliceWeightInOunces" featureType="double"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 2.0 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.minSliceWeightInOunces"
+                                featureDisplayName="minSliceWeightInOunces" featureType="double"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 0.75 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.actualLoafWeightInOunces"
+                                featureDisplayName="actualLoafWeightInOunces" featureType="double"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 5.5 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.arrayOfSlices"
+                                featureDisplayName="arrayOfSlices"
+                                featureType="java.util.ArrayList&lt;org.jhove2.reflection_demo.groceries.food.bread.BreadSlice&gt;"
+                                featureArity="List"/>
+                            <FeatureValue> null </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.bread.BreadLoaf.sampleSlice"
+                                featureDisplayName="sampleSlice"
+                                featureType="org.jhove2.reflection_demo.groceries.food.bread.BreadSlice"
+                                featureArity="Scalar"/>
+                            <FeatureValue> null </FeatureValue>
+                        </Feature>
+                    </Features>
+                </ReportableObject>
+                <ReportableObject
+                    objectType="org.jhove2.reflection_demo.groceries.food.sandwichfillings.Jelly">
+                    <Features>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.sandwichfillings.Jelly.flavor"
+                                featureDisplayName="flavor" featureType="java.lang.String"
+                                featureArity="Scalar"/>
+                            <FeatureValue> grape </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.sandwichfillings.Jelly.consistency"
+                                featureDisplayName="consistency"
+                                featureType="org.jhove2.reflection_demo.groceries.food.sandwichfillings.Jelly.Consistency"
+                                featureArity="Scalar"/>
+                            <FeatureValue> clear </FeatureValue>
+                        </Feature>
+                    </Features>
+                </ReportableObject>
+                <ReportableObject
+                    objectType="org.jhove2.reflection_demo.groceries.food.sandwichfillings.PeanutButter">
+                    <Features>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.food.sandwichfillings.PeanutButter.consistency"
+                                featureDisplayName="consistency"
+                                featureType="org.jhove2.reflection_demo.groceries.food.sandwichfillings.PeanutButter.Consistency"
+                                featureArity="Scalar"/>
+                            <FeatureValue> crunchy </FeatureValue>
+                        </Feature>
+                    </Features>
+                </ReportableObject>
+                <ReportableObject
+                    objectType="org.jhove2.reflection_demo.groceries.sundries.JunkFood">
+                    <Features>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.JunkFood.type"
+                                featureDisplayName="type"
+                                featureType="org.jhove2.reflection_demo.groceries.sundries.JunkFood.JunkType"
+                                featureArity="Scalar"/>
+                            <FeatureValue> Chips </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.JunkFood.brand"
+                                featureDisplayName="brand" featureType="java.lang.String"
+                                featureArity="Scalar"/>
+                            <FeatureValue> Lays </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.JunkFood.weight"
+                                featureDisplayName="weight" featureType="double"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 8.2 </FeatureValue>
+                        </Feature>
+                    </Features>
+                </ReportableObject>
+                <ReportableObject
+                    objectType="org.jhove2.reflection_demo.groceries.sundries.LowFatJunkFood">
+                    <Features>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.LowFatJunkFood.containsSaturatedFat"
+                                featureDisplayName="containsSaturatedFat" featureType="boolean"
+                                featureArity="Scalar"/>
+                            <FeatureValue> true </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.LowFatJunkFood.caloriesPerOunce"
+                                featureDisplayName="caloriesPerOunce" featureType="int"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 350 </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.LowFatJunkFood.type"
+                                featureDisplayName="type"
+                                featureType="org.jhove2.reflection_demo.groceries.sundries.JunkFood.JunkType"
+                                featureArity="Scalar"/>
+                            <FeatureValue> Pastry </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.LowFatJunkFood.brand"
+                                featureDisplayName="brand" featureType="java.lang.String"
+                                featureArity="Scalar"/>
+                            <FeatureValue> Hostess </FeatureValue>
+                        </Feature>
+                        <Feature>
+                            <FeatureDescription
+                                featureId="org.jhove2.reflection_demo.groceries.sundries.LowFatJunkFood.weight"
+                                featureDisplayName="weight" featureType="double"
+                                featureArity="Scalar"/>
+                            <FeatureValue> 4.8 </FeatureValue>
+                        </Feature>
+                    </Features>
+                </ReportableObject>
+            </FeatureValue>
+        </Feature>
+        <Feature>
+            <FeatureDescription
+                featureId="org.jhove2.reflection_demo.groceries.GroceryBag.itemCount"
+                featureDisplayName="itemCount" featureType="int" featureArity="Scalar"
+                featureDocumentation="Total number of items in cart. Includes both reportable and non-reportable items SPECIFICATION REFERENCE NOT AVAILABLE"/>
+            <FeatureValue> 6 </FeatureValue>
+        </Feature>
+    </Features>
+</ReportableObject>
