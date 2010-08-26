@@ -1,7 +1,7 @@
 === JHOVE2 Bibliography ===
 ----
 
-Abrams, Stephen, "[[http://bitbucket.org/slabrams/jhove2/wiki/documents/PASIG-SF-2008-Characterization.ppt|Preservation Characterization]]," Preservation and Archiving Special Interest Group (PASIG) Spring Meeting, San Francisco, May 27-29, 2008.
+Abrams, Stephen, "[[http://bitbucket.org/jhove2/main/wiki/documents/PASIG-SF-2008-Characterization.ppt|Preservation Characterization]]," Preservation and Archiving Special Interest Group (PASIG) Spring Meeting, San Francisco, May 27-29, 2008.
 
 Blanchi, Christophe, and Jason Petrone, [[http://www.cnri.reston.va.us/software/repository/repo-whitepaper.pdf|//An Architecture for Digital Object Typing//]], Corporation for National Research Initiatives, 2001.
 
