@@ -1,0 +1,46 @@
+----
+
+==JHOVE2 Project Partners==
+
+|=Institution |=Individual |=Role |
+| **California Digital Library** | Stephen Abrams | Lead Architect |
+| | Patricia Cruse | Responsible Manager |
+| | Marisa Strong | Developer |
+| | Perry Willett | Project Manager |
+| | John Kunze | Preservation Analyst |
+| | | |
+| **Portico** | Evan Owen | Responsible Manager |
+| | Sheila Morrissey | Developer |
+| | John Meyer | Developer |
+| | | |
+| **Stanford University** | Tom Cramer | Responsible Manager |
+| | Richard Anderson | Developer |
+| | Hannah Frost | Preservation Consultant |
+| | | |
+| **Library of Congress** | Justin Littman | Program Officer |
+| | | |
+| **With valuable help from** | Keith Johnson | |
+| | Nancy Hoebelheinrich | |
+| | Walter Henry | |
+
+
+
+{{https://confluence.ucop.edu/download/attachments/2098010/JHOVE2_team_sm.jpg|The team at the Library of Congress in January, 2010}}
+The team at the Library of Congress in January, 2010. From left: Justin Littman, Richard Anderson, Sheila Morrissey, Tom Cramer, Marisa Strong, Evan Owens, Stephen Abrams, Perry Willett, Hannah Frost.
+
+==Project Advisory Board==
+
+The project has recruited a distinguished advisory board with representatives from:
+* Deutsche Nationalbibliothek (DNB)
+* Ex Libris
+* Florida Center for Library Automation (FCLA)
+* Harvard / GDFR
+* Koninklijke Bibliotheek (KB)
+* MIT / DSpace
+* National Archives (TNA)
+* National Archives and Records Administration (NARA)
+* National Library of Australia (NLA)
+* National Library of New Zealand (NLNZ)
+* Rutgers University / Fedora Commons
+* Tessella
+* UniversitÃ¤t zu KÃ¶ln  / Planets project
