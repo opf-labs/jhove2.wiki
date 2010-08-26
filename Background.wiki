@@ -1,0 +1,7 @@
+=== JHOVE2 Background ===
+* Original JHOVE website
+** [[http://hul.harvard.edu/jhove|Harvard]]
+** [[https://sourceforge.net/projects/jhove/|Sourceforge]]
+* Library of Congress NDIIPP Request for Expression of Interest [[http://bitbucket.org/slabrams/jhove2/wiki/documents/NDIIPP_RFEI_2006_TA01_final.doc|RFEI]] for new projects
+* Harvard/Portico/Stanford JHOVE2 [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-Project-Proposal-Harvard.doc|proposal]] (now superseded by...)
+* CDL/Portico/Stanford JHOVE2 [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-Project-Proposal.doc|proposal]]
