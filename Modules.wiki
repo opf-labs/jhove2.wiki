@@ -7,7 +7,7 @@
 
 === [[http://www.unicode.org/|UTF-8]] Module ===
 * [[http://www.unicode.org/versions/Unicode5.2.0/ch03.pdf|UTF-8 conformance]] 
-* [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-UTF-8-module-specs-v1-9-5.doc|Specification]] (v. 1.9.5, 2010-03-09)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF-8-module-specs-v1-9-5.doc|Specification]] (v. 1.9.5, 2010-03-09)
 
 ===[[http://www.w3.org/XML/|XML]] Module===
-* [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-XML-module-specs-v04.doc|Specification]] (v. 0.4, 2010-02-21)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-XML-module-specs-v04.doc|Specification]] (v. 0.4, 2010-02-21)
