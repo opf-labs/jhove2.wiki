@@ -1,0 +1,67 @@
+----
+==JHOVE2 2009 Fall [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-2009-fall-workshop.pdf|Workshop]]==
+
+===Wednesday morning,  October 7, 2009 -- 9:00am-1:00pm (09:00-13:00) PDT===
+
+===Mission Bay Conference Center [ [[http://www.cdlib.org/services/uc3/iPres/|link]] ],===
+
+====University of California at San Francisco, Mission Bay Campus====
+
+====Fisher Banquet Room East====
+
+The JHOVE2 project team is organizing a free public half-day workshop held in conjunction with the [[http://www.cdlib.org/services/uc3/iPres/|2009 iPRES Conference]] at the San Francisco Mission Bay Conference Center.
+
+Although the workshop is free, registration is required  and participation is limited to 70 people. (Please note that registration is now closed.)
+
+The JHOVE2 project, a collaborative effort of the California Digital  Library (CDL), Portico, and Stanford University, is a two year initiative  funded by the Library of Congress as part of its National Information Infrastructure Preservation Program (NDIIPP) to develop a next-generation  application and framework for format-aware characterization. The project seeks to build on the success of the original JHOVE characterization tool by addressing known limitations and  offering significant new function. These enhancements include:
+* Streamlined APIs
+** Increased modularization
+** Common module design patterns
+* Object, rather than file, focused characterization
+** Support for arbitrarily-nested container formats and formats instantiated across multiple files
+* Signature-based identification
+* Rules-based assessment
+** Support for determinations of _acceptability_ in addition to validation _conformity_
+* User configuration of modules, characterization  strategies, and formatted results
+* Performance improvements
+
+The JHOVE2 workshop will be held on the Wednesday  morning following the conclusion of the iPRES conference. Members of the project team will present on:
+* The role of characterization in digital curation and  preservation workflows
+* An overview of the JHOVE2 project
+* Demonstration of the prototype JHOVE2  framework
+* Architectural review of the JHOVE2 application and Java  APIs
+* Integration of JHOVE2 technology into existing or  planned systems and services
+* Third-party development of conformant JHOVE2  modules
+
+Although the workshop is free, registration is required  and participation is limited to 70 people. (Please note that registration is now closed.)
+
+Fisher Banquet Room East
+Mission Bay Conference Center at UC San Francisco (www.ahl-missionbay.com)
+1675 Owens  Street
+San Francisco, CA 94143-3008
+USA
+
+===Agenda===
+
+* 8:00 Continental breakfast
+* 8:30 Welcome and introductions
+* 8:35 Review agenda and outcomes
+* 8:40 Characterization
+* 8:55 JHOVE2 project
+* 9:15 Demonstration
+* 9:40 Tea/coffee break
+* 10:00 Integration
+* 10:45 Module development
+* 11:30 Questions/discussion
+* 12:30 Lunch
+
+Presentation materials are available in [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-2009-fall-workshop.ppt|PPT]] (825 KB) and [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-2009-fall-workshop.pdf|PDF]] (830 KB)
+
+===Related Events===
+Other related events coordinated with iPRES and the JHOVE2 workshop include an open meeting of the International Internet  Preservation Consortium (IIPC, October 7), an open meeting of the International  DOI Foundation (IDF, October 7), PREMIS Implementation Fair (October 7), and a  meeting of the Sun Preservation and Archiving Special Interest Group (PASIG,  October 7-9).
+* iPRES 2009. [[http://www.cdlib.org/services/uc3/iPres/|Moving Into The Mainstream, Enabling Our Digital Future]]
+* IIPC Open Meeting: [[http://netpreserve.org/events/ActiveSolutions.php|Active Solutions for Preserving Internet Content]]
+* PREMIS [[http://www.loc.gov/standards/premis/premis-implementation-fair2009.html|Implementation Fair]]
+* [[http://www.sun-pasig.ning.com/|Sun PASIG]]
+
+This announcement in PDF [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-2009-fall-workshop.pdf|form]].
