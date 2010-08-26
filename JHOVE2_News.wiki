@@ -1,0 +1,34 @@
+----
+= JHOVE2 News =
+
+==2010==
+|=Month |=Progress |
+| March \\ | [[http://bitbucket.org/slabrams/jhove2/downloads/|Prototype code]] (v. 0.6.0) available to general public for review and comment. \\ |
+| February \\ | Completion of XML module. Support for reportable property units of measure and internationalization of messages. \\ |
+| January \\ | Continued refactoring of core APIs for complete flexibility of module configuration.. \\ |
+
+==2009==
+|=Month |=Progress |
+| December | Refactoring of the core APIs and adding function to the XML module. |
+| November | Revised processing model for simplified module configuration. Prototype XML module. |
+| October | 2009 Fall [[http://bitbucket.org/slabrams/jhove2/wiki/JHOVE2+Workshop%2C+October+7%2C+2009|Workshop]], October 7, 2009 (following [[http://www.cdlib.org/services/uc3/iPres/|iPRES 2009]]), Mission Bay Conference Center, San Francisco. Addition of [[http://www.tessella.com/|Tesella]] to the JHOVE2 [[http://bitbucket.org/slabrams/jhove2/wiki/Project+Participants|Advisory Board]]. |
+| August | Prototype (v. 0.5.2) available to general public for review and comment. Integration of DROID into the identification module. |
+| July | Prototype code (v. 0.5.2) packaged and distributed to advisory board for review and comment. Support for aggregate source unit identification based on configurable filenaming patterns. |
+| June | Add support for Zip source units. Zip'ed files are processed analogously to file system files; Zip'ed directories are processed analogously to file system directories. |
+| May | Use Spring for prototype module invocation. Digester module supports Adler-32, CRC-32, MD2, MD5, SHA-1, SHA-256, SHA-384, and SHA-512 digest algorithms. Displayer modules for JSON, Text (name/value pairs), and XML. |
+| April | Use of Maven for prototype build process. Prototype reflection-based displayer module supporting JSON, Text (name/value pairs), and XML output. |
+| March | Refactoring of prototype code for the core JHOVE2 framework, APIs, and UTF-8 and message digesting modules. Background investigation of the ESRI Shapefile format and Java reflection. |
+| February | Initial prototyping of the core JHOVE2 framework, APIs, and UTF-8 module. Experimentation with Java internationalization. |
+| January | Release of stable working [[Functional_requirements|Functional Requirements]]. |
+
+==2008==
+|=Month |=Progress |
+| December | Establishment of a shared source code control system. Selection of Java 6 JDK, Eclipse, Maven, and Hudson as the principle development platforms. |
+| November | [[Public_Presentations|Project Presentations]] with North American stakeholders at the 2008 DLF Fall Forum, Providence, RI, discussing user needs and functional requirements. Announcement of the JHOVE2-Announce-L and JHOVE2-Techtalk-L [[Mailing_lists|Mailing Lists]]. Revision of provisional [[Functional_requirements|Functional Requirements]]. |
+| October | [[Public_Presentations|Project Presentations]] at the 2008 iPRES conference, British Library, London, and a public meeting with European stakeholders discussing user needs and functional requirements. |
+| September | Background investigation on assessment methodologies. |
+| August | Recruitment of the JHOVE2 [[Project Participants|Advisory Boards]]. |
+| July | Investigation of rules expression languages and engines and their applicability to JHOVE2 assessment. |
+| June | Development of [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2UseCases.doc|use cases]] and provisional [[Functional requirements|Functional Requirements]] |
+| May | Background investigation into JHOVE1 sizing/performance benchmarks, other characterization tools (e.g. DROID, file-like utilities), the DSpace and Planets characterization frameworks, Java component frameworks (e.g. Spring, OSGi), and distribution platforms (etc.SourceForge, GoogleCode, etc.). |
+| April | Formation of the JHOVE2 [[Project Participants|project team]]. Contract negotiation with LC/NDIIPP. Preliminary discussion of project adminstrative and developmental processes, uses case, and functional requirements. |
