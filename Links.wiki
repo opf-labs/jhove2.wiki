@@ -1,0 +1,27 @@
+== JHOVE2: Links to Related Resources ==
+----
+
+===Assessment Methodology===
+
+* Library of Congress format [[http://www.digitalpreservation.gov/formats/intro/format_eval_rel.shtml|evaluation factors]]
+* National Library of Australia [[https://wiki.nla.gov.au/display/APSR/AONS+II+Documentation|AONS II]]
+* OCLC [[http://www.dlib.org/dlib/november04/stanescu/11stanescu.html|INFORM]] methodology
+* Stanford University [[http://www.dlib.org/dlib/december05/johnson/12johnson.html|automated preservation assessment]]
+
+===Characterization/Validation tools and frameworks===
+* DSpace [[http://wiki.dspace.org/confluence/display/DSPACE/BitstreamFormat+Renovation|BitstreamFormat Renovation project]]
+* [[http://www.gdal.org/|GDAL]] (Geospatial Data Abstraction Library) / OGR [[http://www.gdal.org/ogr/|Simple Feature Library]]
+* Harvard/JSTOR ([[http://hul.harvard.edu/jhove/|Harvard]]), ([[https://sourceforge.net/projects/jhove|SourceForge]])
+* National Archives (UK) [[http://sourceforge.net/apps/mediawiki/droid/index.php?title=Main_Page|DROID]]
+* National Library of New Zealand [[http://meta-extractor.sourceforge.net/|Metadata Extractor]]
+* Planets [[http://www.planets-project.eu/docs/presentations/SAC2008_Becker_genericXML.pdf|Extensible Characterisation Languages]] (XCEL/XCDL)
+
+===Design Patterns===
+* Martin Fowler, [[http://www.martinfowler.com/articles/writingPatterns.html|Writing Software Patterns]]
+
+===Rules Expression Languages and Engines===
+* [[http://ruleml.org/|The Rule Markup Initiative]]
+
+===Versioning===
+* British Library of Political and Economic Science, [[http://www.lse.ac.uk/library/vif/Framework/index.html|Version Identification Framework]]
+* David Orchard, ed., [[http://www.w3.org/2001/tag/doc/versioning|(Editorial Draft) Extending and Versioning Languages: Terminology]], W3C, Draft TAG Finding, November 13, 2007.
