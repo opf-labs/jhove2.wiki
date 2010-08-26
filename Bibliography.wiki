@@ -1,0 +1,26 @@
+=== JHOVE2 Bibliography ===
+----
+
+Abrams, Stephen, "[[http://bitbucket.org/slabrams/jhove2/wiki/documents/PASIG-SF-2008-Characterization.ppt|Preservation Characterization]]," Preservation and Archiving Special Interest Group (PASIG) Spring Meeting, San Francisco, May 27-29, 2008.
+
+Blanchi, Christophe, and Jason Petrone, [[http://www.cnri.reston.va.us/software/repository/repo-whitepaper.pdf|//An Architecture for Digital Object Typing//]], Corporation for National Research Initiatives, 2001.
+
+Brown, Adrian , "[[http://www.ijdc.net/index.php/ijdc/article/view/37|Developing Practical Approaches to Active Preservation]]," //International Journal of Digital Curation// 2.1 (2007) pp 3-11.
+
+Hartle, Michael, Arsene Botchak, Daniel Schumann, and Max Mühlhäuser, "[[http://www.bl.uk/ipres2008/presentations_day2/46_Hartle.pdf|A Logic-based approach to the formal specification of data formats]]," //iPRES 2008: The Fifth International Conference on Preservation of Digital Objects//, British Library, London, September 29-30, 2008.
+
+Heydegger, Volker, Johanna Neumann, Jan Schnasse, and Manfred Thaller, [[http://www.planets-project.eu/docs/reports/Planets_PC2-D1D2_BasicDesign-Final.pdf|//Planets: Basic design for the extensible characterisation languages// ]], Planets project IST-2006-033789, deliverables PC/2-D1 and PC/2-D2, October 31, 2006.
+
+Littman, Justin, "[[http://www.dlib.org/dlib/may06/littman/05littman.html|A Technical Approach and Distributed Model for Validation of Digital Objects]]," //D-Lib Magazine// 12.5 (May 2006).
+
+Pearson, David, and Colin Webb, "[[http://www.ijdc.net/index.php/ijdc/article/view/76|Defining File Format Obsolescence: a Risky Journey]]," //International Journal of Digital Curation// 2008 (3:1) pp89-106.
+
+Pearson, David, and Matthew Walker, [[http://www.apsr.edu.au/aons2/report.pdf|//Report of the Format Notification and Obsolescence Service//]], National Library of Australia, November 2007.
+
+[[http://www.planets-project.eu/docs/reports/Planets_PA4-D1_ReportOnToolAndServiceApproach-Final_Public.pdf|//Report on tool and service approach//]], Planets project, IST-2006-033789, deliverable PA/4-D1, February 28, 2007.
+
+Stone, Larry, "[[http://pubs.or08.ecs.soton.ac.uk/127/1/BSF-or08.pdf|BitstreamFormat Renovation: DSpace Gets Real Technical Metadata]]," Open Repositories '08, Southampton, April 1-4, 2008.
+
+Sytec Resources, [[http://meta-extractor.sourceforge.net/meta-extractor-software-architecture-v3.pdf|//Metadata Extraction Tool: Software Architecture//]], National Library of New Zealand, June 17, 2003.
+
+Sytec Resources, //Metadata Extraction: Solution Architecture//, National Library of New Zealand, June 18, 2003. 
