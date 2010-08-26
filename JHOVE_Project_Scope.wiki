@@ -1,4 +1,4 @@
-{{http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
+{{http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
 ----
 JHOVE has proven to be a successful tool for format-specific digital object identification, validation, and characterization, and has been integrated into the workflows of most major international preservation institutions and programs. Using an extensible plug-in architecture, JHOVE provides support for a variety of digital formats commonly used to represent audio, image, and textual content.
 
