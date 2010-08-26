@@ -1,35 +1,46 @@
-== Welcome ==
+{{http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+=JHOVE2:=
+==The Next-Generation Architecture for Format-Aware Characterization=
 
-=== Wiki features ===
+===About JHOVE2===
 
-This wiki uses the [[http://www.wikicreole.org/|Creole]] syntax, and is fully compatible with the 1.0 specification.
+The original [[http://hul.harvard.edu/jhove/|JHOVE]] characterization framework is widely used by international digital library programs and preservation repositories. During the course
+of its extensive use over the past four years, however, a number of limitations imposed by idiosyncrasies of design and implementation have been identified. With funding from the [[http://www.loc.gov/|Library of Congress]] under its National Digital Information Infrastructure and Preservation Program ([[http://www.digitalpreservation.gov/|NDIIPP]]), the [[http://www.cdlib.org/|California Digital Library]], [[http://www.portico.org/|Portico]], and [[http://library.stanford.edu/depts/dlss/index.htm|Stanford University]] are collaborating on a two year project to develop and deploy a next-generation architecture providing enhanced performance, streamlined APIs, and significant new features. The JHOVE2 project generalizes the concept of format characterization to include identification, validation, feature extraction, and policy-based assessment. The target of this characterization is not a simple digital file, but a (potentially) complex digital object that may be instantiated in multiple files.
 
-The wiki itself is actually a hg repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+===For more information, see:===
+* JHOVE2 [[JHOVE2 Frequently Asked Questions (FAQ)|FAQ]]
+* Project [[JHOVE Project Scope|objectives and scope]]
+* [[Project Participants]] and Advisory Board
+* [[Public Presentations]] on JHOVE2
+* Project [[Background]]
+* [[Glossary]] of JHOVE2 terms and concepts
+* [[User survey]] results
 
-Go ahead and try:
+===JHOVE2 news===
+* [[JHOVE2 News]]
 
-{{{
-$ hg clone http://bitbucket.org/jhove2/mainwiki/
-}}}
+===JHOVE2 download===
+* [[JHOVE2-0.6.0_Download|Download]] (latest release) v 0.6.0 (2010-03-17)
 
-Wiki pages are normal files, with the .wiki extension. You can edit them locally, as well as creating new ones.
+===JHOVE2 documentation===
+* [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2UseCases.doc|Use cases]]
+* [[Functional requirements|Functional Requirements]]
+* [[Architecture]]
+* [[Modules]]
+* [[Background Papers]]
 
-=== Syntax highlighting ===
+===JHOVE2 community===
+* [[Mailing lists]]
+** [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-ANNOUNCE-L|JHOVE2-Announce-L]]:  Public announcements of general interest 
+** [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-TECHTALK-L|JHOVE2-Techtalk-L]]: Technical discussion, error reports, and suggestions 
+* [[Community Activities]] (3rd-party module development, etc.)
 
-You can also highlight snippets of text, we use the excellent [[http://www.pygments.org/|Pygments]] library.
+===JHOVE2 events===
+* 2010 Fall Workshop, September 19, 2010 (before [[http://www.ifs.tuwien.ac.at/dp/ipres2010/index.html|iPRES 2010]]), Vienna, Austria. More details coming soon!
+* 2009 Fall [[JHOVE2 Workshop, October 7, 2009|Workshop]], October 7, 2009 (following [[http://www.cdlib.org/services/uc3/iPres/|iPRES 2009]]), Mission Bay Conference Center, San Francisco
 
-Here's an example of some Python code:
+===Related information===
+* [[Bibliography]]
+* [[Links]] to other resources
 
-{{{
-#!python
-
-def wiki_rocks(text):
-	formatter = lambda t: "funky"+t
-	return formatter(text)
-}}}
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [[http://pygments.org/docs/lexers/|the vast library of Pygment lexers]], we accept the 'short name' or the 'mimetype' of anything in there.
-
-Have fun!
