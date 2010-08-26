@@ -1,0 +1,24 @@
+=== JHOVE2 Mailing Lists ===
+----
+The project team has established two public mailing lists to foster communication with the JHOVE2 community.
+
+* **jhove2-announce-l** is intended for general announcements.
+* **jhove2-techtalk-l** is intended for more in-depth discussion of technical topics, bug reports, feature requests, etc.
+
+To subscribe, please email to [[mailto:listserv@ucop.edu]] with an empty subject line and the message:
+
+{{{
+SUB JHOVE2-ANNOUNCE-L <your-name>
+}}}
+
+or
+
+{{{
+SUB JHOVE2-TECHTALK-L <your-name>
+}}}
+
+Once you reply to the confirmation email you'll be subscribed.
+
+List archives are available at:
+* [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-ANNOUNCE-L]]
+* [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-TECHTALK-L]]
