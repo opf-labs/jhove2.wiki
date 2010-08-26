@@ -53,7 +53,7 @@ Here is an [[XML output example]] using the -d XML option.
 ===Features===
 
 * Format identification, validation, feature extraction, and assessment.
-* Appropriate recursive processing of directories, file sets, clumps, and container files (see the [[architectural overview|Architecture]] for the definition of file sets and clumps).
+* Appropriate recursive processing of directories, file sets, clumps, and container files (see the [[Architecture|architectural overview]] for the definition of file sets and clumps).
 * High performance buffered I/O using the Java NIO package.
 * Integration with [[http://sourceforge.net/projects/droid/|DROID]] for file identification.
 * Message digesting for the following algorithms: Adler-32, CRC-32, MD2, MD5, SHA-1, SHA-256, SHA-384, SHA-512
