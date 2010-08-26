@@ -1,0 +1,2 @@
+=== JHOVE2 Community Development Projects ===
+* Development of a [[http://www.unidata.ucar.edu/software/netcdf/|NetCDF]] module for JHOVE2 is underway by the [[http://www.awi.de/|Alfred Wegener Institute for Polar and Marine Research]], Bremerhaven, Germany.
