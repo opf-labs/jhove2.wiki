@@ -1,0 +1,113 @@
+----
+{{{
+Reportable: Name: UTF8Module
+            Identifier: [JHOVE2] http://jhove2.org/terms/reportable/org/jhove2/module/format/utf8/UTF8Module
+            Package: org.jhove2.module.format.utf8
+ From: Class UTF8Module
+  Property: Name: NumCharacters
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/NumCharacters
+            Scope: long
+            Description: Number of UTF-8 characters.
+  Property: Name: NumLines
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/NumLines
+            Scope: long
+            Description: Number of lines.  A line is terminated by a CR, CRLF, LF, or End-of-File (EOF).
+  Property: Name: EOLMarkers
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/EOLMarkers
+            Scope: Set<Unicode$EOL>
+            Description: Set of unique End-of-Line (EOL) markers.
+  Property: Name: CodeBlocks
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/CodeBlocks
+            Scope: Set<CodeBlock>
+            Description: Set of unique Unicode code blocks.
+  Property: Name: C0Characters
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/C0Characters
+            Scope: Set<C0Control>
+            Description: Set of unique non-line-ending C0 control characters.  Thus, CR and LF are not included in this set.
+  Property: Name: C1Characters
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/C1Characters
+            Scope: Set<C1Control>
+            Description: Set of unique C1 control characters.
+  Property: Name: NumNonCharacters
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/NumNonCharacters
+            Scope: long
+            Description: Number of UTF-8 non-characters.
+   Message: Name: ByteOrderMark
+            Identifier: [JHOVE2] http://jhove2.org/terms/message/org/jhove2/module/format/utf8/UTF8Module/ByteOrderMark
+            Scope: Message
+            Description: Byte Order Mark (BOM) message.
+  Property: Name: InvalidCharacters
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/utf8/UTF8Module/InvalidCharacters
+            Scope: List<UTF8Character>
+            Description: Invalid UTF-8 characters.
+   Message: Name: FailFast
+            Identifier: [JHOVE2] http://jhove2.org/terms/message/org/jhove2/module/format/utf8/UTF8Module/FailFast
+            Scope: Message
+            Description: Fail fast message.
+ From: Interface Validator
+  Property: Name: isValid
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/Validator/isValid
+            Scope: Validator$Validity
+            Description: Validation status.
+  Property: Name: Coverage
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/Validator/Coverage
+            Scope: Validator$Coverage
+            Description: Format module validation coverage.
+ From: Class BaseFormatModule
+   Message: Name: ModuleNotFoundMessage
+            Identifier: [JHOVE2] http://jhove2.org/terms/message/org/jhove2/module/format/BaseFormatModule/ModuleNotFoundMessage
+            Scope: Message
+            Description: Format Module Not Found Error Message
+   Message: Name: ModuleNotFormatModuleMessage
+            Identifier: [JHOVE2] http://jhove2.org/terms/message/org/jhove2/module/format/BaseFormatModule/ModuleNotFormatModuleMessage
+            Scope: Message
+            Description: Module returned is not Format Module Error Message
+ From: Interface FormatModule
+  Property: Name: Format
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/FormatModule/Format
+            Scope: Format
+            Description: Format module format.
+  Property: Name: Profiles
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/format/FormatModule/Profiles
+            Scope: List<FormatProfile>
+            Description: Format module format profiles.
+ From: Interface Module
+  Property: Name: Version
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/Version
+            Scope: String
+            Description: Module version identifier.
+  Property: Name: ReleaseDate
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/ReleaseDate
+            Scope: String
+            Description: Module release date.
+  Property: Name: RightsStatement
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/RightsStatement
+            Scope: String
+            Description: Module rights statement.
+  Property: Name: Developers
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/Developers
+            Scope: List<Agent>
+            Description: Module developers.
+  Property: Name: Scope
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/Scope
+            Scope: Module$Scope
+            Description: Module scope: generic or specific (to a source unit.
+  Property: Name: WrappedProduct
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/WrappedProduct
+            Scope: WrappedProduct
+            Description: External product wrapped by the module.
+  Property: Name: Note
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/Note
+            Scope: String
+            Description: Module informative note.
+  Property: Name: TimerInfo
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/module/Module/TimerInfo
+            Scope: TimerInfo
+            Description: Timer info for this module.
+ From: Class AbstractReportable
+  Property: Name: ReportableName
+            Identifier: [JHOVE2] http://jhove2.org/terms/property/org/jhove2/core/reportable/AbstractReportable/ReportableName
+            Scope: String
+            Description: Reportable name
+
+}}}
