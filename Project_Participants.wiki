@@ -25,7 +25,7 @@
 
 
 
-{{https://confluence.ucop.edu/download/attachments/2098010/JHOVE2_team_sm.jpg|The team at the Library of Congress in January, 2010}}
+{{http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2_team_sm.jpg|The team at the Library of Congress in January, 2010}}
 The team at the Library of Congress in January, 2010. From left: Justin Littman, Richard Anderson, Sheila Morrissey, Tom Cramer, Marisa Strong, Evan Owens, Stephen Abrams, Perry Willett, Hannah Frost.
 
 ==Project Advisory Board==
