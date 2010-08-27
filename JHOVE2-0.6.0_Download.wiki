@@ -60,8 +60,8 @@ Here is an [[XML output example]] using the -d XML option.
 * Results formatted as text (name/value pairs), JSON, and XML
 * Use of the [[http://static.springsource.org/spring/docs/2.5.x/reference/beans.html|Spring Framework v2.5.6]] Inversion-of-Control (IOC) container for flexible application and module configuration using dependency injection.
 * Complete modules:
-** [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-UTF-8-module-specs-v1-9-5.doc|UTF-8 module]]
-** [[http://bitbucket.org/slabrams/jhove2/wiki/documents/JHOVE2-XML-module-specs-v04.doc|XML module]]
+** [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF-8-module-specs-v1-9-5.doc|UTF-8 module]]
+** [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-XML-module-specs-v04.doc|XML module]]
 * A partially functional Zip module.
 * A minimally functional Shapefile module.
 
