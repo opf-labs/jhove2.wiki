@@ -75,4 +75,4 @@ file, but a (potentially) complex digital object that may be instantiated in mul
 
 Presentation by Stephen Abrams, Evan Owens, and Tom Cramer at a Birds-of-Feather session at the [[http://www.diglib.org/forums/fall2007/|DLF Fall Forum]], Philadelphia, November 5-7, 2007.
 
-* Download presentation slides as [[http://confluence.ucop.edu/download/attachments/2097998/jhove2-dlf-2007-philadelphia-bof.ppt?version=1|PPT]] (127 KB)
+* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/jhove2-dlf-2007-philadelphia-bof.ppt|PPT]] (127 KB)
