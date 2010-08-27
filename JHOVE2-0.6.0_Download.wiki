@@ -3,8 +3,8 @@
 
 The following downloads are available:
 * **Beta prototype** (v. 0.6.0, 2010-03-17)
-** [[http://bitbucket.org/slabrams/jhove2/downloads/jhove2-0.6.0.tar.gz|jhove2-0.6.0.tar.gz]] (4.3 MB; md5: 1abe731bddbbbe3030acc0a9923325da)
-**  [[http://bitbucket.org/slabrams/jhove2/downloads/jhove2-0.6.0.zip|jhove2-0.6.0.zip]] (5.4 MB; md5: e848ce2df9e3684a961100caba6f884c)
+** [[http://bitbucket.org/jhove2/main/downloads/jhove2-0.6.0.tar.gz|jhove2-0.6.0.tar.gz]] (4.3 MB; md5: 1abe731bddbbbe3030acc0a9923325da)
+**  [[http://bitbucket.org/jhove2/main/downloads/jhove2-0.6.0.zipjhove2-0.6.0.zip|jhove2-0.6.0.zip]] (5.4 MB; md5: e848ce2df9e3684a961100caba6f884c)
 
 The updated JHOVE2 architecture reflected in this prototype is described in the [[Architecture|architectural overview]].
 
