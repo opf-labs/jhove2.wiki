@@ -31,7 +31,7 @@ Using these scripts JHOVE2 can be invoked with the following syntax:
                     [-o file] file ...
 }}}
 
-|| Arg || Function ||
+| =Arg | =Function |
 | -i | Show the unique formal identifiers for all reportable properties in results. |
 | -k | Calculate message digests. |
 | -b //size// | I/O buffer size (default=131072) |
@@ -55,7 +55,8 @@ will generate results similar to [[Sample_Results_v0_5_2|this]].
 * Message digesting for the following algorithms: Adler-32, CRC-32, MD2, MD5, SHA-1, SHA-256, SHA-384, SHA-512
 * Results formatted as JSON, text (name/value pairs), and XML
 * Use of the [[http://www.springsource.com/|Spring]] Inversion-of-Control container for flexible module configuration.
-* A complete UTF-8 module* A minimally functional Shapefile module.
+* A complete UTF-8 module
+* A minimally functional Shapefile module.
 
 ===Caveats===
 
@@ -72,4 +73,4 @@ Please note the following limitations and caveats regarding the alpha prototype 
 The JHOVE2 project team is now working on additional format modules. These will be added to the public distribution as they become available.
 
 ===Communication===
-Please direct any comments or suggestions to the "JHOVE2-TechTalk-L" [[Mailing Lists| mailing lists]] for community discussion. 
+Please direct any comments or suggestions to the "JHOVE2-TechTalk-L" [[Mailing lists| mailing lists]] for community discussion. 
