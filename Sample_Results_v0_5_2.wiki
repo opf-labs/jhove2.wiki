@@ -1,0 +1,1562 @@
+----
+{{{
+$ ./jhove2.sh test
+JHOVE2CommandLine:
+ UserName: slabrams
+ DateTime: 2009-08-53T01:14:53-0700
+ CommandLine: test
+ WorkingDirectory: /home/slabrams/jhove2
+ Framework:
+  JHOVE2:
+   BufferSize: 131072
+   BufferType: Direct
+   CalcDigests: false
+   FailFastLimit: 0
+   ShowIdentifiers: false
+   TempDirectory: /tmp
+   Source:
+    DirectorySource:
+     Path: /home/slabrams/jhove2/test
+     Modules:
+      Module:
+       IdentifierModule:
+        PresumptiveFormats:
+         PresumptiveFormat:
+          FormatIdentification:
+           Confidence: PositiveSpecific
+           PresumptiveFormat:
+            Format:
+             Name: Directory
+             Identifier: [JHOVE2] info:jhove2/format/directory
+        WrappedProduct:
+         DROID:
+          Name: DROID
+          Version: 4.0
+        Name: IdentifierModule
+        Version: 1.0.0
+        ElapsedTime: 00:00:00.001
+      Module:
+       DirectoryModule:
+        Format:
+         Format:
+          Name: Directory
+          Identifier: [JHOVE2] info:jhove2/format/directory
+        Name: DirectoryModule
+        Version: 1.0.0
+        ElapsedTime: 00:00:00.088
+     NumChildSources: 6
+     ChildSources:
+      ChildSource:
+       FileSource:
+        Path: /home/slabrams/jhove2/test/ill-formed.txt
+        Size: 13
+        LastModified: 2009-04-07T03:32:07-0700
+        Name: ill-formed.txt
+        Modules:
+         Module:
+          IdentifierModule:
+           PresumptiveFormats:
+            PresumptiveFormat:
+             FormatIdentification:
+              IdentificationProcess:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Confidence: PositiveGeneric
+              PresumptiveFormat:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+           WrappedProduct:
+            DROID:
+             Name: DROID
+             Version: 4.0
+           Name: IdentifierModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.007
+         Module:
+          UTF8Module:
+           NumCharacters: 6
+           NumLines: 1
+           CodeBlocks:
+            CodeBlock: Latin-1 Supplement
+            CodeBlock: Latin Extended-A
+            CodeBlock: Greek and Coptic
+            CodeBlock: Cyrillic
+            CodeBlock: Hebrew
+            CodeBlock: Arabic Presentation Forms-B
+           ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+           InvalidCharacters:
+            InvalidCharacter:
+             UTF8Character:
+              CodePoint: 200
+              Size: 2
+              CodeBlock: Latin-1 Supplement
+              isC0Control: false
+              isC1Control: false
+              isByteOrderMark: false
+              isNonCharacter: false
+              InvalidByteValues:
+               InvalidByteValue: [ERROR/OBJECT] Invalid 2nd byte value at offset 5: 8
+           isValid: false
+           Format:
+            Format:
+             Name: UTF-8
+             Identifier: [JHOVE2] info:jhove2/format/utf-8
+             AliasIdentifiers:
+              AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+              AliasIdentifier: [RFC] RFC 3629
+             AliasNames:
+              AliasName: UCS Transformation Format, 8 bit
+              AliasName: Unicode Transformation Format, 8 bit
+           Profiles:
+            Profile:
+             ASCIIProfile:
+              NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Latin-1 Supplement,Latin Extended-A,Greek and Coptic,Cyrillic,Hebrew,Arabic Presentation Forms-B
+              isValid: false
+              Format:
+               Format:
+                Name: ASCII
+                Identifier: [JHOVE2] info:jhove2/format/ascii
+                AliasIdentifiers:
+                 AliasIdentifier: [ANSI] ANSI X3.4-1968
+                 AliasIdentifier: [ECMA] ECMA-6
+                 AliasIdentifier: [ISO] ISO/IEC 646:1991
+                 AliasIdentifier: [ITU] ITU-T T.50
+                 AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                 AliasIdentifier: [RFC] RFC 1345
+              Name: ASCIIProfile
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           Name: UTF8Module
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.005
+        ElapsedTime: 00:00:00.028
+      ChildSource:
+       FileSource:
+        Path: /home/slabrams/jhove2/test/one-line-with-eol.txt
+        Size: 27
+        LastModified: 2009-05-04T02:00:04-0700
+        Name: one-line-with-eol.txt
+        Modules:
+         Module:
+          IdentifierModule:
+           PresumptiveFormats:
+            PresumptiveFormat:
+             FormatIdentification:
+              IdentificationProcess:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Confidence: PositiveGeneric
+              PresumptiveFormat:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+           WrappedProduct:
+            DROID:
+             Name: DROID
+             Version: 4.0
+           Name: IdentifierModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.001
+         Module:
+          UTF8Module:
+           NumCharacters: 27
+           NumLines: 1
+           EOLCharacters:
+            EOLCharacter: CRLF
+           CodeBlocks:
+            CodeBlock: Basic Latin
+           isValid: true
+           Format:
+            Format:
+             Name: UTF-8
+             Identifier: [JHOVE2] info:jhove2/format/utf-8
+             AliasIdentifiers:
+              AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+              AliasIdentifier: [RFC] RFC 3629
+             AliasNames:
+              AliasName: UCS Transformation Format, 8 bit
+              AliasName: Unicode Transformation Format, 8 bit
+           Profiles:
+            Profile:
+             ASCIIProfile:
+              isValid: true
+              Format:
+               Format:
+                Name: ASCII
+                Identifier: [JHOVE2] info:jhove2/format/ascii
+                AliasIdentifiers:
+                 AliasIdentifier: [ANSI] ANSI X3.4-1968
+                 AliasIdentifier: [ECMA] ECMA-6
+                 AliasIdentifier: [ISO] ISO/IEC 646:1991
+                 AliasIdentifier: [ITU] ITU-T T.50
+                 AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                 AliasIdentifier: [RFC] RFC 1345
+              Name: ASCIIProfile
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           Name: UTF8Module
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.001
+        ElapsedTime: 00:00:00.002
+      ChildSource:
+       DirectorySource:
+        Path: /home/slabrams/jhove2/test/Test-folder
+        Modules:
+         Module:
+          IdentifierModule:
+           PresumptiveFormats:
+            PresumptiveFormat:
+             FormatIdentification:
+              Confidence: PositiveSpecific
+              PresumptiveFormat:
+               Format:
+                Name: Directory
+                Identifier: [JHOVE2] info:jhove2/format/directory
+           WrappedProduct:
+            DROID:
+             Name: DROID
+             Version: 4.0
+           Name: IdentifierModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.001
+         Module:
+          DirectoryModule:
+           Format:
+            Format:
+             Name: Directory
+             Identifier: [JHOVE2] info:jhove2/format/directory
+           Name: DirectoryModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.024
+        NumChildSources: 3
+        ChildSources:
+         ChildSource:
+          FileSource:
+           Path: /home/slabrams/jhove2/test/Test-folder/ill-formed-russian-with-cr.txt
+           Size: 168
+           LastModified: 2009-03-19T08:25:19-0700
+           Name: ill-formed-russian-with-cr.txt
+           Modules:
+            Module:
+             IdentifierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 IdentificationProcess:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Confidence: PositiveGeneric
+                 PresumptiveFormat:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+              WrappedProduct:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Name: IdentifierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             UTF8Module:
+              NumCharacters: 92
+              NumLines: 3
+              EOLCharacters:
+               EOLCharacter: CR
+              CodeBlocks:
+               CodeBlock: Basic Latin
+               CodeBlock: Cyrillic
+              InvalidCharacters:
+               InvalidCharacter:
+                UTF8Character:
+                 CodePoint: -1
+                 Size: 0
+                 isC0Control: false
+                 isC1Control: false
+                 isByteOrderMark: false
+                 isNonCharacter: false
+                 InvalidByteValues:
+                  InvalidByteValue: [ERROR/OBJECT] Invalid first byte value at offset 40: 255
+                 CodePointOutOfRange: [ERROR/OBJECT] Code point out of range at offset 39: -1
+               InvalidCharacter:
+                UTF8Character:
+                 CodePoint: -1
+                 Size: 0
+                 isC0Control: false
+                 isC1Control: false
+                 isByteOrderMark: false
+                 isNonCharacter: false
+                 InvalidByteValues:
+                  InvalidByteValue: [ERROR/OBJECT] Invalid first byte value at offset 41: 191
+                 CodePointOutOfRange: [ERROR/OBJECT] Code point out of range at offset 40: -1
+               InvalidCharacter:
+                UTF8Character:
+                 CodePoint: 1087
+                 Size: 2
+                 CodeBlock: Cyrillic
+                 isC0Control: false
+                 isC1Control: false
+                 isByteOrderMark: false
+                 isNonCharacter: false
+                 InvalidByteValues:
+                  InvalidByteValue: [ERROR/OBJECT] Invalid 2nd byte value at offset 63: 255
+               InvalidCharacter:
+                UTF8Character:
+                 CodePoint: 1144
+                 Size: 2
+                 CodeBlock: Cyrillic
+                 isC0Control: false
+                 isC1Control: false
+                 isByteOrderMark: false
+                 isNonCharacter: false
+                 InvalidByteValues:
+                  InvalidByteValue: [ERROR/OBJECT] Invalid 2nd byte value at offset 141: 56
+              isValid: false
+              Format:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+              Profiles:
+               Profile:
+                ASCIIProfile:
+                 NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Cyrillic
+                 isValid: false
+                 Format:
+                  Format:
+                   Name: ASCII
+                   Identifier: [JHOVE2] info:jhove2/format/ascii
+                   AliasIdentifiers:
+                    AliasIdentifier: [ANSI] ANSI X3.4-1968
+                    AliasIdentifier: [ECMA] ECMA-6
+                    AliasIdentifier: [ISO] ISO/IEC 646:1991
+                    AliasIdentifier: [ITU] ITU-T T.50
+                    AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                    AliasIdentifier: [RFC] RFC 1345
+                 Name: ASCIIProfile
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              Name: UTF8Module
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.008
+           ElapsedTime: 00:00:00.009
+         ChildSource:
+          FileSource:
+           Path: /home/slabrams/jhove2/test/Test-folder/french.txt
+           Size: 146
+           LastModified: 2009-04-18T03:37:18-0700
+           Name: french.txt
+           Modules:
+            Module:
+             IdentifierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 IdentificationProcess:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Confidence: PositiveGeneric
+                 PresumptiveFormat:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+              WrappedProduct:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Name: IdentifierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             UTF8Module:
+              NumCharacters: 144
+              NumLines: 5
+              EOLCharacters:
+               EOLCharacter: CRLF
+              CodeBlocks:
+               CodeBlock: Basic Latin
+               CodeBlock: General Punctuation
+              isValid: true
+              Format:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+              Profiles:
+               Profile:
+                ASCIIProfile:
+                 NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: General Punctuation
+                 isValid: false
+                 Format:
+                  Format:
+                   Name: ASCII
+                   Identifier: [JHOVE2] info:jhove2/format/ascii
+                   AliasIdentifiers:
+                    AliasIdentifier: [ANSI] ANSI X3.4-1968
+                    AliasIdentifier: [ECMA] ECMA-6
+                    AliasIdentifier: [ISO] ISO/IEC 646:1991
+                    AliasIdentifier: [ITU] ITU-T T.50
+                    AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                    AliasIdentifier: [RFC] RFC 1345
+                 Name: ASCIIProfile
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              Name: UTF8Module
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.004
+           ElapsedTime: 00:00:00.005
+         ChildSource:
+          FileSource:
+           Path: /home/slabrams/jhove2/test/Test-folder/non-latin1.txt
+           Size: 118
+           LastModified: 2009-02-38T02:14:38-0800
+           Name: non-latin1.txt
+           Modules:
+            Module:
+             IdentifierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 IdentificationProcess:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Confidence: PositiveGeneric
+                 PresumptiveFormat:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+              WrappedProduct:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Name: IdentifierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             UTF8Module:
+              NumCharacters: 86
+              NumLines: 8
+              EOLCharacters:
+               EOLCharacter: CR
+               EOLCharacter: CRLF
+              CodeBlocks:
+               CodeBlock: Basic Latin
+               CodeBlock: Latin-1 Supplement
+               CodeBlock: Latin Extended-A
+               CodeBlock: Greek and Coptic
+               CodeBlock: Cyrillic
+               CodeBlock: Hebrew
+               CodeBlock: Arabic
+               CodeBlock: Arrows
+               CodeBlock: Miscellaneous Symbols
+               CodeBlock: Arabic Presentation Forms-B
+              ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+              isValid: true
+              Format:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+              Profiles:
+               Profile:
+                ASCIIProfile:
+                 NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Latin-1 Supplement,Latin Extended-A,Greek and Coptic,Cyrillic,Hebrew,Arabic,Arrows,Miscellaneous Symbols,Arabic Presentation Forms-B
+                 isValid: false
+                 Format:
+                  Format:
+                   Name: ASCII
+                   Identifier: [JHOVE2] info:jhove2/format/ascii
+                   AliasIdentifiers:
+                    AliasIdentifier: [ANSI] ANSI X3.4-1968
+                    AliasIdentifier: [ECMA] ECMA-6
+                    AliasIdentifier: [ISO] ISO/IEC 646:1991
+                    AliasIdentifier: [ITU] ITU-T T.50
+                    AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                    AliasIdentifier: [RFC] RFC 1345
+                 Name: ASCIIProfile
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              Name: UTF8Module
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.009
+           ElapsedTime: 00:00:00.010
+        ElapsedTime: 00:00:00.027
+        Name: Test-folder
+      ChildSource:
+       FileSource:
+        Path: /home/slabrams/jhove2/test/one-line-without-eol.txt
+        Size: 29
+        LastModified: 2009-04-03T03:37:03-0700
+        Name: one-line-without-eol.txt
+        Modules:
+         Module:
+          IdentifierModule:
+           PresumptiveFormats:
+            PresumptiveFormat:
+             FormatIdentification:
+              IdentificationProcess:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Confidence: PositiveGeneric
+              PresumptiveFormat:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+           WrappedProduct:
+            DROID:
+             Name: DROID
+             Version: 4.0
+           Name: IdentifierModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.001
+         Module:
+          UTF8Module:
+           NumCharacters: 29
+           NumLines: 1
+           CodeBlocks:
+            CodeBlock: Basic Latin
+           isValid: true
+           Format:
+            Format:
+             Name: UTF-8
+             Identifier: [JHOVE2] info:jhove2/format/utf-8
+             AliasIdentifiers:
+              AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+              AliasIdentifier: [RFC] RFC 3629
+             AliasNames:
+              AliasName: UCS Transformation Format, 8 bit
+              AliasName: Unicode Transformation Format, 8 bit
+           Profiles:
+            Profile:
+             ASCIIProfile:
+              isValid: true
+              Format:
+               Format:
+                Name: ASCII
+                Identifier: [JHOVE2] info:jhove2/format/ascii
+                AliasIdentifiers:
+                 AliasIdentifier: [ANSI] ANSI X3.4-1968
+                 AliasIdentifier: [ECMA] ECMA-6
+                 AliasIdentifier: [ISO] ISO/IEC 646:1991
+                 AliasIdentifier: [ITU] ITU-T T.50
+                 AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                 AliasIdentifier: [RFC] RFC 1345
+              Name: ASCIIProfile
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           Name: UTF8Module
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.001
+        ElapsedTime: 00:00:00.001
+      ChildSource:
+       DirectorySource:
+        Path: /home/slabrams/jhove2/test/shp
+        Modules:
+         Module:
+          IdentifierModule:
+           PresumptiveFormats:
+            PresumptiveFormat:
+             FormatIdentification:
+              Confidence: PositiveSpecific
+              PresumptiveFormat:
+               Format:
+                Name: Directory
+                Identifier: [JHOVE2] info:jhove2/format/directory
+           WrappedProduct:
+            DROID:
+             Name: DROID
+             Version: 4.0
+           Name: IdentifierModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.001
+         Module:
+          DirectoryModule:
+           Format:
+            Format:
+             Name: Directory
+             Identifier: [JHOVE2] info:jhove2/format/directory
+           Name: DirectoryModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.003
+        NumChildSources: 2
+        ChildSources:
+         ChildSource:
+          FileSource:
+           Path: /home/slabrams/jhove2/test/shp/something-else.txt
+           Size: 19
+           LastModified: 2009-07-28T10:43:28-0700
+           Name: something-else.txt
+           Modules:
+            Module:
+             IdentifierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 IdentificationProcess:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Confidence: PositiveGeneric
+                 PresumptiveFormat:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+              WrappedProduct:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Name: IdentifierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             UTF8Module:
+              NumCharacters: 17
+              NumLines: 1
+              EOLCharacters:
+               EOLCharacter: CRLF
+              CodeBlocks:
+               CodeBlock: Basic Latin
+               CodeBlock: Arabic Presentation Forms-B
+              ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+              isValid: true
+              Format:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+              Profiles:
+               Profile:
+                ASCIIProfile:
+                 NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Arabic Presentation Forms-B
+                 isValid: false
+                 Format:
+                  Format:
+                   Name: ASCII
+                   Identifier: [JHOVE2] info:jhove2/format/ascii
+                   AliasIdentifiers:
+                    AliasIdentifier: [ANSI] ANSI X3.4-1968
+                    AliasIdentifier: [ECMA] ECMA-6
+                    AliasIdentifier: [ISO] ISO/IEC 646:1991
+                    AliasIdentifier: [ITU] ITU-T T.50
+                    AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                    AliasIdentifier: [RFC] RFC 1345
+                 Name: ASCIIProfile
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              Name: UTF8Module
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           ElapsedTime: 00:00:00.001
+         ChildSource:
+          ClumpSource:
+           Modules:
+            Module:
+             AggrefierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 Confidence: PositiveSpecific
+                 PresumptiveFormat:
+                  Format:
+                   Name: Shapefile
+                   Identifier: [JHOVE2] info:jhove2/format/shapefile
+              Name: AggrefierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             ShapefileModule:
+              Prefix: abc
+              isValid: true
+              Format:
+               Format:
+                Name: Shapefile
+                Identifier: [JHOVE2] info:jhove2/format/shapefile
+              Name: ShapefileModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           NumChildSources: 3
+           ChildSources:
+            ChildSource:
+             FileSource:
+              Path: /home/slabrams/jhove2/test/shp/abc.dbf
+              Size: 10
+              LastModified: 2009-07-16T04:59:16-0700
+              Name: abc.dbf
+              Modules:
+               Module:
+                IdentifierModule:
+                 PresumptiveFormats:
+                  PresumptiveFormat:
+                   FormatIdentification:
+                    IdentificationProcess:
+                     DROID:
+                      Name: DROID
+                      Version: 4.0
+                    Confidence: PositiveGeneric
+                    PresumptiveFormat:
+                     Format:
+                      Name: UTF-8
+                      Identifier: [JHOVE2] info:jhove2/format/utf-8
+                      AliasIdentifiers:
+                       AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                       AliasIdentifier: [RFC] RFC 3629
+                      AliasNames:
+                       AliasName: UCS Transformation Format, 8 bit
+                       AliasName: Unicode Transformation Format, 8 bit
+                 WrappedProduct:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Name: IdentifierModule
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+               Module:
+                UTF8Module:
+                 NumCharacters: 8
+                 NumLines: 1
+                 EOLCharacters:
+                  EOLCharacter: CRLF
+                 CodeBlocks:
+                  CodeBlock: Basic Latin
+                  CodeBlock: Arabic Presentation Forms-B
+                 ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+                 isValid: true
+                 Format:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+                 Profiles:
+                  Profile:
+                   ASCIIProfile:
+                    NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Arabic Presentation Forms-B
+                    isValid: false
+                    Format:
+                     Format:
+                      Name: ASCII
+                      Identifier: [JHOVE2] info:jhove2/format/ascii
+                      AliasIdentifiers:
+                       AliasIdentifier: [ANSI] ANSI X3.4-1968
+                       AliasIdentifier: [ECMA] ECMA-6
+                       AliasIdentifier: [ISO] ISO/IEC 646:1991
+                       AliasIdentifier: [ITU] ITU-T T.50
+                       AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                       AliasIdentifier: [RFC] RFC 1345
+                    Name: ASCIIProfile
+                    Version: 1.0.0
+                    ElapsedTime: 00:00:00.001
+                 Name: UTF8Module
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              ElapsedTime: 00:00:00.001
+            ChildSource:
+             FileSource:
+              Path: /home/slabrams/jhove2/test/shp/abc.shp
+              Size: 9
+              LastModified: 2009-07-51T04:58:51-0700
+              Name: abc.shp
+              Modules:
+               Module:
+                IdentifierModule:
+                 PresumptiveFormats:
+                  PresumptiveFormat:
+                   FormatIdentification:
+                    IdentificationProcess:
+                     DROID:
+                      Name: DROID
+                      Version: 4.0
+                    Confidence: PositiveGeneric
+                    PresumptiveFormat:
+                     Format:
+                      Name: UTF-8
+                      Identifier: [JHOVE2] info:jhove2/format/utf-8
+                      AliasIdentifiers:
+                       AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                       AliasIdentifier: [RFC] RFC 3629
+                      AliasNames:
+                       AliasName: UCS Transformation Format, 8 bit
+                       AliasName: Unicode Transformation Format, 8 bit
+                 WrappedProduct:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Name: IdentifierModule
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+               Module:
+                UTF8Module:
+                 NumCharacters: 7
+                 NumLines: 1
+                 EOLCharacters:
+                  EOLCharacter: CRLF
+                 CodeBlocks:
+                  CodeBlock: Basic Latin
+                  CodeBlock: Arabic Presentation Forms-B
+                 ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+                 isValid: true
+                 Format:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+                 Profiles:
+                  Profile:
+                   ASCIIProfile:
+                    NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Arabic Presentation Forms-B
+                    isValid: false
+                    Format:
+                     Format:
+                      Name: ASCII
+                      Identifier: [JHOVE2] info:jhove2/format/ascii
+                      AliasIdentifiers:
+                       AliasIdentifier: [ANSI] ANSI X3.4-1968
+                       AliasIdentifier: [ECMA] ECMA-6
+                       AliasIdentifier: [ISO] ISO/IEC 646:1991
+                       AliasIdentifier: [ITU] ITU-T T.50
+                       AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                       AliasIdentifier: [RFC] RFC 1345
+                    Name: ASCIIProfile
+                    Version: 1.0.0
+                    ElapsedTime: 00:00:00.001
+                 Name: UTF8Module
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              ElapsedTime: 00:00:00.002
+            ChildSource:
+             FileSource:
+              Path: /home/slabrams/jhove2/test/shp/abc.shx
+              Size: 10
+              LastModified: 2009-07-01T04:59:01-0700
+              Name: abc.shx
+              Modules:
+               Module:
+                IdentifierModule:
+                 PresumptiveFormats:
+                  PresumptiveFormat:
+                   FormatIdentification:
+                    IdentificationProcess:
+                     DROID:
+                      Name: DROID
+                      Version: 4.0
+                    Confidence: PositiveGeneric
+                    PresumptiveFormat:
+                     Format:
+                      Name: UTF-8
+                      Identifier: [JHOVE2] info:jhove2/format/utf-8
+                      AliasIdentifiers:
+                       AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                       AliasIdentifier: [RFC] RFC 3629
+                      AliasNames:
+                       AliasName: UCS Transformation Format, 8 bit
+                       AliasName: Unicode Transformation Format, 8 bit
+                 WrappedProduct:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Name: IdentifierModule
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+               Module:
+                UTF8Module:
+                 NumCharacters: 8
+                 NumLines: 1
+                 EOLCharacters:
+                  EOLCharacter: CRLF
+                 CodeBlocks:
+                  CodeBlock: Basic Latin
+                  CodeBlock: Arabic Presentation Forms-B
+                 ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+                 isValid: true
+                 Format:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+                 Profiles:
+                  Profile:
+                   ASCIIProfile:
+                    NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Arabic Presentation Forms-B
+                    isValid: false
+                    Format:
+                     Format:
+                      Name: ASCII
+                      Identifier: [JHOVE2] info:jhove2/format/ascii
+                      AliasIdentifiers:
+                       AliasIdentifier: [ANSI] ANSI X3.4-1968
+                       AliasIdentifier: [ECMA] ECMA-6
+                       AliasIdentifier: [ISO] ISO/IEC 646:1991
+                       AliasIdentifier: [ITU] ITU-T T.50
+                       AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                       AliasIdentifier: [RFC] RFC 1345
+                    Name: ASCIIProfile
+                    Version: 1.0.0
+                    ElapsedTime: 00:00:00.001
+                 Name: UTF8Module
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              ElapsedTime: 00:00:00.001
+           ElapsedTime: 00:00:00.001
+        ElapsedTime: 00:00:00.007
+        Name: shp
+      ChildSource:
+       FileSource:
+        Path: /home/slabrams/jhove2/test/two-files-w-directory.zip
+        Size: 1133
+        LastModified: 2009-06-07T01:10:07-0700
+        Name: two-files-w-directory.zip
+        Modules:
+         Module:
+          IdentifierModule:
+           PresumptiveFormats:
+            PresumptiveFormat:
+             FormatIdentification:
+              IdentificationProcess:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Confidence: PositiveGeneric
+              PresumptiveFormat:
+               Format:
+                Name: Zip
+                Identifier: [JHOVE2] info:jhove2/format/zip
+           WrappedProduct:
+            DROID:
+             Name: DROID
+             Version: 4.0
+           Name: IdentifierModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.001
+         Module:
+          ZipModule:
+           Format:
+            Format:
+             Name: Zip
+             Identifier: [JHOVE2] info:jhove2/format/zip
+           Name: ZipModule
+           Version: 1.0.0
+           ElapsedTime: 00:00:00.019
+        NumChildSources: 3
+        ChildSources:
+         ChildSource:
+          ZipFileSource:
+           Path: ill-formed.txt
+           Size: 13
+           LastModified: 2009-04-08T03:32:08-0700
+           CRC32MessageDigest: [CRC-32] acae05ab
+           Name: ill-formed.txt
+           Modules:
+            Module:
+             IdentifierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 IdentificationProcess:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Confidence: PositiveGeneric
+                 PresumptiveFormat:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+              WrappedProduct:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Name: IdentifierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             UTF8Module:
+              NumCharacters: 6
+              NumLines: 1
+              CodeBlocks:
+               CodeBlock: Latin-1 Supplement
+               CodeBlock: Latin Extended-A
+               CodeBlock: Greek and Coptic
+               CodeBlock: Cyrillic
+               CodeBlock: Hebrew
+               CodeBlock: Arabic Presentation Forms-B
+              ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+              InvalidCharacters:
+               InvalidCharacter:
+                UTF8Character:
+                 CodePoint: 200
+                 Size: 2
+                 CodeBlock: Latin-1 Supplement
+                 isC0Control: false
+                 isC1Control: false
+                 isByteOrderMark: false
+                 isNonCharacter: false
+                 InvalidByteValues:
+                  InvalidByteValue: [ERROR/OBJECT] Invalid 2nd byte value at offset 5: 8
+              isValid: false
+              Format:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+              Profiles:
+               Profile:
+                ASCIIProfile:
+                 NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Latin-1 Supplement,Latin Extended-A,Greek and Coptic,Cyrillic,Hebrew,Arabic Presentation Forms-B
+                 isValid: false
+                 Format:
+                  Format:
+                   Name: ASCII
+                   Identifier: [JHOVE2] info:jhove2/format/ascii
+                   AliasIdentifiers:
+                    AliasIdentifier: [ANSI] ANSI X3.4-1968
+                    AliasIdentifier: [ECMA] ECMA-6
+                    AliasIdentifier: [ISO] ISO/IEC 646:1991
+                    AliasIdentifier: [ITU] ITU-T T.50
+                    AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                    AliasIdentifier: [RFC] RFC 1345
+                 Name: ASCIIProfile
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              Name: UTF8Module
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           ElapsedTime: 00:00:00.001
+         ChildSource:
+          ZipFileSource:
+           Path: one-line-with-eol.txt
+           Size: 27
+           LastModified: 2009-05-06T02:00:06-0700
+           CRC32MessageDigest: [CRC-32] 0f0cccff
+           Name: one-line-with-eol.txt
+           Modules:
+            Module:
+             IdentifierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 IdentificationProcess:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Confidence: PositiveGeneric
+                 PresumptiveFormat:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+              WrappedProduct:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Name: IdentifierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             UTF8Module:
+              NumCharacters: 27
+              NumLines: 1
+              EOLCharacters:
+               EOLCharacter: CRLF
+              CodeBlocks:
+               CodeBlock: Basic Latin
+              isValid: true
+              Format:
+               Format:
+                Name: UTF-8
+                Identifier: [JHOVE2] info:jhove2/format/utf-8
+                AliasIdentifiers:
+                 AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                 AliasIdentifier: [RFC] RFC 3629
+                AliasNames:
+                 AliasName: UCS Transformation Format, 8 bit
+                 AliasName: Unicode Transformation Format, 8 bit
+              Profiles:
+               Profile:
+                ASCIIProfile:
+                 isValid: true
+                 Format:
+                  Format:
+                   Name: ASCII
+                   Identifier: [JHOVE2] info:jhove2/format/ascii
+                   AliasIdentifiers:
+                    AliasIdentifier: [ANSI] ANSI X3.4-1968
+                    AliasIdentifier: [ECMA] ECMA-6
+                    AliasIdentifier: [ISO] ISO/IEC 646:1991
+                    AliasIdentifier: [ITU] ITU-T T.50
+                    AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                    AliasIdentifier: [RFC] RFC 1345
+                 Name: ASCIIProfile
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              Name: UTF8Module
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           ElapsedTime: 00:00:00.002
+         ChildSource:
+          ZipDirectorySource:
+           Path: Test-folder
+           LastModified: 2009-04-48T02:50:48-0700
+           Modules:
+            Module:
+             IdentifierModule:
+              PresumptiveFormats:
+               PresumptiveFormat:
+                FormatIdentification:
+                 Confidence: PositiveSpecific
+                 PresumptiveFormat:
+                  Format:
+                   Name: Directory
+                   Identifier: [JHOVE2] info:jhove2/format/directory
+              WrappedProduct:
+               DROID:
+                Name: DROID
+                Version: 4.0
+              Name: IdentifierModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+            Module:
+             DirectoryModule:
+              Format:
+               Format:
+                Name: Directory
+                Identifier: [JHOVE2] info:jhove2/format/directory
+              Name: DirectoryModule
+              Version: 1.0.0
+              ElapsedTime: 00:00:00.001
+           NumChildSources: 3
+           ChildSources:
+            ChildSource:
+             ZipFileSource:
+              Path: Test-folder/french.txt
+              Size: 146
+              LastModified: 2009-04-20T03:37:20-0700
+              CRC32MessageDigest: [CRC-32] 645be318
+              Name: french.txt
+              Modules:
+               Module:
+                IdentifierModule:
+                 PresumptiveFormats:
+                  PresumptiveFormat:
+                   FormatIdentification:
+                    IdentificationProcess:
+                     DROID:
+                      Name: DROID
+                      Version: 4.0
+                    Confidence: PositiveGeneric
+                    PresumptiveFormat:
+                     Format:
+                      Name: UTF-8
+                      Identifier: [JHOVE2] info:jhove2/format/utf-8
+                      AliasIdentifiers:
+                       AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                       AliasIdentifier: [RFC] RFC 3629
+                      AliasNames:
+                       AliasName: UCS Transformation Format, 8 bit
+                       AliasName: Unicode Transformation Format, 8 bit
+                 WrappedProduct:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Name: IdentifierModule
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+               Module:
+                UTF8Module:
+                 NumCharacters: 144
+                 NumLines: 5
+                 EOLCharacters:
+                  EOLCharacter: CRLF
+                 CodeBlocks:
+                  CodeBlock: Basic Latin
+                  CodeBlock: General Punctuation
+                 isValid: true
+                 Format:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+                 Profiles:
+                  Profile:
+                   ASCIIProfile:
+                    NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: General Punctuation
+                    isValid: false
+                    Format:
+                     Format:
+                      Name: ASCII
+                      Identifier: [JHOVE2] info:jhove2/format/ascii
+                      AliasIdentifiers:
+                       AliasIdentifier: [ANSI] ANSI X3.4-1968
+                       AliasIdentifier: [ECMA] ECMA-6
+                       AliasIdentifier: [ISO] ISO/IEC 646:1991
+                       AliasIdentifier: [ITU] ITU-T T.50
+                       AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                       AliasIdentifier: [RFC] RFC 1345
+                    Name: ASCIIProfile
+                    Version: 1.0.0
+                    ElapsedTime: 00:00:00.001
+                 Name: UTF8Module
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              ElapsedTime: 00:00:00.001
+            ChildSource:
+             ZipFileSource:
+              Path: Test-folder/ill-formed-russian-with-cr.txt
+              Size: 168
+              LastModified: 2009-03-20T08:25:20-0700
+              CRC32MessageDigest: [CRC-32] 5f28ed54
+              Name: ill-formed-russian-with-cr.txt
+              Modules:
+               Module:
+                IdentifierModule:
+                 PresumptiveFormats:
+                  PresumptiveFormat:
+                   FormatIdentification:
+                    IdentificationProcess:
+                     DROID:
+                      Name: DROID
+                      Version: 4.0
+                    Confidence: PositiveGeneric
+                    PresumptiveFormat:
+                     Format:
+                      Name: UTF-8
+                      Identifier: [JHOVE2] info:jhove2/format/utf-8
+                      AliasIdentifiers:
+                       AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                       AliasIdentifier: [RFC] RFC 3629
+                      AliasNames:
+                       AliasName: UCS Transformation Format, 8 bit
+                       AliasName: Unicode Transformation Format, 8 bit
+                 WrappedProduct:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Name: IdentifierModule
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+               Module:
+                UTF8Module:
+                 NumCharacters: 92
+                 NumLines: 3
+                 EOLCharacters:
+                  EOLCharacter: CR
+                 CodeBlocks:
+                  CodeBlock: Basic Latin
+                  CodeBlock: Cyrillic
+                 InvalidCharacters:
+                  InvalidCharacter:
+                   UTF8Character:
+                    CodePoint: -1
+                    Size: 0
+                    isC0Control: false
+                    isC1Control: false
+                    isByteOrderMark: false
+                    isNonCharacter: false
+                    InvalidByteValues:
+                     InvalidByteValue: [ERROR/OBJECT] Invalid first byte value at offset 40: 255
+                    CodePointOutOfRange: [ERROR/OBJECT] Code point out of range at offset 39: -1
+                  InvalidCharacter:
+                   UTF8Character:
+                    CodePoint: -1
+                    Size: 0
+                    isC0Control: false
+                    isC1Control: false
+                    isByteOrderMark: false
+                    isNonCharacter: false
+                    InvalidByteValues:
+                     InvalidByteValue: [ERROR/OBJECT] Invalid first byte value at offset 41: 191
+                    CodePointOutOfRange: [ERROR/OBJECT] Code point out of range at offset 40: -1
+                  InvalidCharacter:
+                   UTF8Character:
+                    CodePoint: 1087
+                    Size: 2
+                    CodeBlock: Cyrillic
+                    isC0Control: false
+                    isC1Control: false
+                    isByteOrderMark: false
+                    isNonCharacter: false
+                    InvalidByteValues:
+                     InvalidByteValue: [ERROR/OBJECT] Invalid 2nd byte value at offset 63: 255
+                  InvalidCharacter:
+                   UTF8Character:
+                    CodePoint: 1144
+                    Size: 2
+                    CodeBlock: Cyrillic
+                    isC0Control: false
+                    isC1Control: false
+                    isByteOrderMark: false
+                    isNonCharacter: false
+                    InvalidByteValues:
+                     InvalidByteValue: [ERROR/OBJECT] Invalid 2nd byte value at offset 141: 56
+                 isValid: false
+                 Format:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+                 Profiles:
+                  Profile:
+                   ASCIIProfile:
+                    NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Cyrillic
+                    isValid: false
+                    Format:
+                     Format:
+                      Name: ASCII
+                      Identifier: [JHOVE2] info:jhove2/format/ascii
+                      AliasIdentifiers:
+                       AliasIdentifier: [ANSI] ANSI X3.4-1968
+                       AliasIdentifier: [ECMA] ECMA-6
+                       AliasIdentifier: [ISO] ISO/IEC 646:1991
+                       AliasIdentifier: [ITU] ITU-T T.50
+                       AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                       AliasIdentifier: [RFC] RFC 1345
+                    Name: ASCIIProfile
+                    Version: 1.0.0
+                    ElapsedTime: 00:00:00.001
+                 Name: UTF8Module
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              ElapsedTime: 00:00:00.001
+            ChildSource:
+             ZipFileSource:
+              Path: Test-folder/non-latin1.txt
+              Size: 118
+              LastModified: 2009-02-40T03:14:40-0800
+              CRC32MessageDigest: [CRC-32] 3e30df37
+              Name: non-latin1.txt
+              Modules:
+               Module:
+                IdentifierModule:
+                 PresumptiveFormats:
+                  PresumptiveFormat:
+                   FormatIdentification:
+                    IdentificationProcess:
+                     DROID:
+                      Name: DROID
+                      Version: 4.0
+                    Confidence: PositiveGeneric
+                    PresumptiveFormat:
+                     Format:
+                      Name: UTF-8
+                      Identifier: [JHOVE2] info:jhove2/format/utf-8
+                      AliasIdentifiers:
+                       AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                       AliasIdentifier: [RFC] RFC 3629
+                      AliasNames:
+                       AliasName: UCS Transformation Format, 8 bit
+                       AliasName: Unicode Transformation Format, 8 bit
+                 WrappedProduct:
+                  DROID:
+                   Name: DROID
+                   Version: 4.0
+                 Name: IdentifierModule
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+               Module:
+                UTF8Module:
+                 NumCharacters: 86
+                 NumLines: 8
+                 EOLCharacters:
+                  EOLCharacter: CR
+                  EOLCharacter: CRLF
+                 CodeBlocks:
+                  CodeBlock: Basic Latin
+                  CodeBlock: Latin-1 Supplement
+                  CodeBlock: Latin Extended-A
+                  CodeBlock: Greek and Coptic
+                  CodeBlock: Cyrillic
+                  CodeBlock: Hebrew
+                  CodeBlock: Arabic
+                  CodeBlock: Arrows
+                  CodeBlock: Miscellaneous Symbols
+                  CodeBlock: Arabic Presentation Forms-B
+                 ByteOrderMark: [INFO/OBJECT] Byte Order Mark (BOM) at byte offset: 0
+                 isValid: true
+                 Format:
+                  Format:
+                   Name: UTF-8
+                   Identifier: [JHOVE2] info:jhove2/format/utf-8
+                   AliasIdentifiers:
+                    AliasIdentifier: [MIME] text/plain; charset="UTF-8"
+                    AliasIdentifier: [RFC] RFC 3629
+                   AliasNames:
+                    AliasName: UCS Transformation Format, 8 bit
+                    AliasName: Unicode Transformation Format, 8 bit
+                 Profiles:
+                  Profile:
+                   ASCIIProfile:
+                    NonBasicLatinCodeBlocks: [ERROR/OBJECT] Non-Basic Latin coded blocks: Latin-1 Supplement,Latin Extended-A,Greek and Coptic,Cyrillic,Hebrew,Arabic,Arrows,Miscellaneous Symbols,Arabic Presentation Forms-B
+                    isValid: false
+                    Format:
+                     Format:
+                      Name: ASCII
+                      Identifier: [JHOVE2] info:jhove2/format/ascii
+                      AliasIdentifiers:
+                       AliasIdentifier: [ANSI] ANSI X3.4-1968
+                       AliasIdentifier: [ECMA] ECMA-6
+                       AliasIdentifier: [ISO] ISO/IEC 646:1991
+                       AliasIdentifier: [ITU] ITU-T T.50
+                       AliasIdentifier: [MIME] text/plain; charset="US-ASCII"
+                       AliasIdentifier: [RFC] RFC 1345
+                    Name: ASCIIProfile
+                    Version: 1.0.0
+                    ElapsedTime: 00:00:00.001
+                 Name: UTF8Module
+                 Version: 1.0.0
+                 ElapsedTime: 00:00:00.001
+              ElapsedTime: 00:00:00.002
+           ElapsedTime: 00:00:00.001
+           Name: Test-folder
+        ElapsedTime: 00:00:00.023
+     ElapsedTime: 00:00:00.095
+     Name: test
+   Installation:
+    Installation:
+     Architecture: i386
+     NumProcessors: 2
+     MaxMemory: 500891648
+     OSName: Linux
+     OSVersion: 2.6.28-11-generic
+     JREVendor: Sun Microsystems Inc.
+     JREVersion: 1.6.0_14
+     JREHome: /usr/lib/jvm/java-6-sun-1.6.0.14/jre
+     JVMVendor: Sun Microsystems Inc.
+     JVMVersion: 14.0-b16
+     JVMName: Java HotSpot(TM) Server VM
+     ClassVersion: 50.0
+     Classpath: /home/slabrams/jhove2/lib/jhove2-0.5.2.jar:/home/slabrams/jhove2/lib/spring-core-2.5.3.jar:/home/slabrams/jhove2/lib/spring-beans-2.5.3.jar:/home/slabrams/jhove2/lib/spring-context-2.5.3.jar:/home/slabrams/jhove2/lib/commons-logging-api-1.1.jar:/home/slabrams/jhove2/lib/commons-logging-1.1.1.jar:/home/slabrams/jhove2/lib/log4j-1.2.14.jar:/home/slabrams/jhove2/src/main/resources
+     LibraryPath: /usr/lib/jvm/java-6-sun-1.6.0.14/jre/lib/i386/server:/usr/lib/jvm/java-6-sun-1.6.0.14/jre/lib/i386:/usr/lib/jvm/java-6-sun-1.6.0.14/jre/../lib/i386:/usr/java/packages/lib/i386:/lib:/usr/lib
+   Characterizer:
+    CharacterizerModule:
+     Name: CharacterizerModule
+     Version: 1.0.0
+     ElapsedTime: 00:00:00.109
+   Dispatcher:
+    DispatcherModule:
+     Name: DispatcherModule
+     Version: 1.0.0
+     ElapsedTime: 00:00:00.062
+   Displayer:
+    TextDisplayer:
+     Name: TextDisplayer
+     Version: 1.0.0
+     ElapsedTime: 00:00:00.504
+   NumSources: 20
+   NumDirectorySources: 4
+   NumFileSources: 16
+   MemoryUsage: 13407368
+   Name: JHOVE2
+   Version: 0.5.2
+   ElapsedTime: 00:00:00.629
+ Name: JHOVE2CommandLine
+ Version: 0.5.2
+ ElapsedTime: 00:00:00.631
+
+}}}
