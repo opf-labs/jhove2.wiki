@@ -5,6 +5,7 @@
 |=Institution |=Individual |=Role |
 | **California Digital Library** | Stephen Abrams | Lead Architect |
 | | Patricia Cruse | Responsible Manager |
+| | Isaac Rabinovitch | Technical Writer |
 | | Marisa Strong | Developer |
 | | Perry Willett | Project Manager |
 | | John Kunze | Preservation Analyst |
