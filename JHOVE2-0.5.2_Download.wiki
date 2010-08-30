@@ -31,7 +31,7 @@ Using these scripts JHOVE2 can be invoked with the following syntax:
                     [-o file] file ...
 }}}
 
-| =Arg | =Function |
+|=Arg |=Function |
 | -i | Show the unique formal identifiers for all reportable properties in results. |
 | -k | Calculate message digests. |
 | -b //size// | I/O buffer size (default=131072) |
