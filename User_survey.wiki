@@ -18,7 +18,7 @@ Individual questions:
 
 Graph 1 breaks out the institutional profile of our users. Almost half are from academic libraries or archives. The for-profit and non-profit organizations represent only a small fraction of responses, but actually represent a great many more actual users. For instance, when a commercial repository service implements JHOVE2 into their service, all of their clients become users.
 ----
-{{https://bytebucket.org/jhove2/main/wiki/imagesimages/jhove2survey02.png}}
+{{https://bytebucket.org/jhove2/main/wiki/images/jhove2survey02.png}}
 
 Graph 2 shows that the overwhelming majority of respondents plans to use JHOVE2. 
 ----
