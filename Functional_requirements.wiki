@@ -1,14 +1,10 @@
 ----
 === JHOVE2 Functional Requirements ===
 
- [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-functional-requirements-v1_4.pdf|Functional requirements]], v. 1.4, 2009-09-18 (PDF, 371 KB)
+[[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-functional-requirements-v1_4.pdf|Functional requirements]], v. 1.4, 2009-09-18 (PDF, 371 KB)
 
 **Previous versions:**
-
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-functional-requirements-v1_3.pdf|Functional requirements]], v. 1.3 (2009-01-26 (PDF 95 KB)
-
 * Functional requirements, v. 1.2 (//not issued//)
-
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-functional-requirements-v1_1.pdf|Functional requirements]], v. 1.1, 2008-11-05 (PDF, 438 KB)
-
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-functional-requirements-v1.pdf|Functional requirements]], v. 1.0, 2008-08-29 (PDF, 477 KB)

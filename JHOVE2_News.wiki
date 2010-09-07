@@ -3,7 +3,7 @@
 
 ==2010==
 |=Month |=Progress |
-| March \\ | [[http://bitbucket.org/jhove2/main/downloads/|Prototype code]] (v. 0.6.0) available to general public for review and comment. \\ |
+| March \\ | [[JHOVE2-0.6.0_Download|Prototype code]] (v. 0.6.0) available to general public for review and comment. \\ |
 | February \\ | Completion of XML module. Support for reportable property units of measure and internationalization of messages. \\ |
 | January \\ | Continued refactoring of core APIs for complete flexibility of module configuration.. \\ |
 
