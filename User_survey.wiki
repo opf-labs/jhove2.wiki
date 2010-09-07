@@ -22,23 +22,23 @@ Graph 1 breaks out the institutional profile of our users. Almost half are from 
 
 Graph 2 shows that the overwhelming majority of respondents plans to use JHOVE2. 
 ----
-{{https://bytebucket.org/jhove2/main/wiki/imagesimages/jhove2survey03.png}}
+{{https://bytebucket.org/jhove2/main/wiki/images/jhove2survey03.png}}
 
 Graph 3 shows that of those who plan to use JHOVE2, most of them plan to use it within the first year of release, with over 60% planning to implement it within the first 6 months.
 ----
-{{https://bytebucket.org/jhove2/main/wiki/imagesimages/jhove2survey04.png}}
+{{https://bytebucket.org/jhove2/main/wiki/images/jhove2survey04.png}}
 
 Graph 4 shows that most of those planning to use JHOVE2 will do so in production systems.
 ----
-{{https://bytebucket.org/jhove2/main/wiki/imagesimages/jhove2survey05.png}}
+{{https://bytebucket.org/jhove2/main/wiki/images/jhove2survey05.png}}
 
 Graph 5 shows that the respondents planning to use JHOVE2 will use it as an integral part of their workflow. Although the responses are evenly split among 3 answers, the unifying factor is that the vast majority plans to use it as an integral part of their workflow.
 ----
-{{https://bytebucket.org/jhove2/main/wiki/imagesimages/jhove2survey06.png}}
+{{https://bytebucket.org/jhove2/main/wiki/images/jhove2survey06.png}}
 
 Graph 6 shows that the resources that users would prefer. The top three are written documentation, a reference implementation and webinars. This will help in prioritizing our efforts in providing support.
 ----
-{{https://bytebucket.org/jhove2/main/wiki/imagesimages/jhove2survey08.png}}
+{{https://bytebucket.org/jhove2/main/wiki/images/jhove2survey08.png}}
 
 Finally, graph 8 details reasons why respondents answered that they did not plan to implement JHOVE2. Most of those responding "no" either hadn't planned far enough ahead, or were unaware of the project. One goal of the survey was to publicize progress of the JHOVE2 project. Very few of the respondents said they would not use JHOVE2 because it did not include particular file formats, and no respondents said that JHOVE2 will lack specific functionality they needed.  
 ----
