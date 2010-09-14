@@ -36,7 +36,7 @@ Perry Willett, Hannah Frost.
 ==Project Advisory Board==
 
 The project has recruited a distinguished advisory board with representatives from:
-* Bibliothèque nationale de France (BnF)
+* BibliothÃ¨que nationale de France (BnF)
 * Deutsche Nationalbibliothek (DNB)
 * Ex Libris
 * Florida Center for Library Automation (FCLA)
@@ -49,4 +49,4 @@ The project has recruited a distinguished advisory board with representatives fr
 * National Library of New Zealand (NLNZ)
 * Rutgers University / Fedora Commons
 * Tessella
-* Universität zu Köln  / Planets project
+* UniversitÃ¤t zu KÃ¶ln  / Planets project
