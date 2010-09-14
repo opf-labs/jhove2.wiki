@@ -4,7 +4,7 @@
 === Assessment Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Assessment-Module-Spec-v02.doc|Specification]] (v. 2.0.0, 2010-09-13)
 
-=== [[http://www.unidata.ucar.edu/software/netcdf/|NetCDF]]==
+=== [[http://www.unidata.ucar.edu/software/netcdf/|NetCDF]] Module ===
 * Third-party development underway by the [[http://www.awi.de/|Alfred Wegener Institute for Polar and Marine Research]], Bremerhaven, Germany.
 
 === [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf|Shapefile]] Module ===
@@ -15,5 +15,5 @@
 * [[http://www.unicode.org/versions/Unicode5.2.0/ch03.pdf|UTF-8 conformance]] 
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF-8-module-specs-v1-9-5.doc|Specification]] (v. 1.9.5, 2010-03-09)
 
-===[[http://www.w3.org/XML/|XML]] Module===
+=== [[http://www.w3.org/XML/|XML]] Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-XML-module-specs-v04.doc|Specification]] (v. 0.4, 2010-02-21)
