@@ -14,10 +14,10 @@
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Shapefile-Module-Spec-v02.doc|Specification]] (v. 2.0.0, 2010-09-13)
 
 === [[http://www.unicode.org/versions/Unicode5.2.0/ch03.pdf|UTF-8]] Module ===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF-8-module-specs-v2_0_0.pdf|Specification]] (v. 2.0.0, 2010-09-10)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF8-Module-2_0_0.pdf|Specification]] (v. 2.0.0, 2010-09-10)
 
 === WAVE Module ===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-WAVE-module-spec-2_0_0.pdf|Specification]] (v. 2.0.0 draft, 2010-09-10)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-WAVE-module-specs-2_0_0.pdf|Specification]] (v. 2.0.0 draft, 2010-09-10)
 
 === [[http://www.w3.org/XML/|XML]] Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-XML-module-specs-v04.doc|Specification]] (v. 0.4, 2010-02-21)
