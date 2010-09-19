@@ -25,7 +25,7 @@ of its extensive use over the past four years, however, a number of limitations 
 * [[JHOVE2-0.5.2_Download|Download]] v0.5.2 (2009-08-14)
 
 ===JHOVE2 documentation===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide.pdf]]
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide.pdf|User's guide]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]]
 * [[Functional requirements|Functional Requirements]]
 * [[Architecture]]
