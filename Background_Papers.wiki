@@ -5,3 +5,7 @@ Attached to this page is a MS Word document [[http://bitbucket.org/jhove2/main/w
 Embedded in the MS Word document is an XML file (output created by running one of the demonstration methods). If you cannot activate the link in the Word document, or if you are viewing the PDF version, you can see the XML file [[http://bitbucket.org/jhove2/main/wiki/documents/GroceryBagRepInfo.xml|here]].
 
 Sample code is attached [[http://bitbucket.org/jhove2/main/wiki/documents/reflection-annotations-demo.zip|here]].
+
+
+===Notes regarding Design of JHOVE2 Transformations for METS & PREMIS==
+Attached to this page is a MS Word document  giving an overview of the construction of the JHOVE2-to-METS transformatin that is included in the JHOVE2 distribution.  
