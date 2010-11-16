@@ -1,0 +1,4 @@
+===Notes regarding Design of JHOVE2 Transformations for METS & PREMIS===
+Attached to this page is a MS Word document This document gives an overview of the XSL stylesheets included in the JHOVE2 distribution which perform a JHOVE2 XML to METS transform.
+
+This document also gives guidance on extending the transform to use PREMIS in METS.
