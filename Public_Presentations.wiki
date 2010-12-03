@@ -1,11 +1,24 @@
 ----
+==November 2010==
+
+==="JHOVE2: Taking Technical Metadata Further"===
+Presentation by Hannah Frost to the Association of Moving Image Archivists and the International Association of Sound and Audiovisual Archives, Philadelphia, November 5, 2010.
+
+* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/Frost-JHOVE2-AMIA-IASA-2010.pdf|PDF]] (707 Kb)
+
+==="Next Generation Characterization: An Update on the JHOVE2 Project"===
+Presentation by the JHOVE2 project team at the Digital Library Federation Fall 2010 Forum, Palo Alto, November 3, 2010.
+
+* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/DLF-2010-JHOVE2-workshop_final.pdf|PDF]] (1.2 Mb)
+
+
 ==July 2010==
 
 ==="Next Generation Characterization: An Update on the JHOVE2 Project"===
 
 Presentation by the JHOVE2 project team to the NDIIPP Partner Meeting, Arlington, July 20-22, 2010.
 
-* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/NDIIPP-2010-JHOVE2.pdf|PDF]] (1.7 MB)
+* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/NDIIPP-2010-JHOVE2.pdf|PDF]] (1.7 Mb)
 
 ----
 ==October 2009==
@@ -16,21 +29,21 @@ Public workshop on JHOVE2 by Stephen Abrams, Richard Anderson, Hannah Frost, and
 
 The workshop was held in conjunction with the [[http://www.cdlib.org/services/uc3/iPres/|iPRES 2009]] conference.
 
-* Download workshop presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-2009-fall-workshop.ppt|PPT]] (825 KB) or [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-2009-fall-workshop.pdf|PDF]] (830 KB)
+* Download workshop presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-2009-fall-workshop.ppt|PPT]] (825 Kb) or [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-2009-fall-workshop.pdf|PDF]] (830 Kb)
 
 ===JHOVE2 lightning talk===
 
 Lightning talk (6 minutes) by Stephen Abrams on the JHOVE2 project at the [[http://www.cdlib.org/services/uc3/iPres/|iPRES 2009]] conference, San Francisco, October 5-6, 2009.
 
 * See the [[http://www.cdlib.org/services/uc3/iPres/video.html?file=ipres/Abrams2&title=Stephen%20Abrams%3A%20JHOVE2|video]],
-* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2009-JHOVE2-lightning.ppt|PPT]] (74 KB) or [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2009-JHOVE2-lightning.pdf|PDF]] (417 KB)
+* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2009-JHOVE2-lightning.ppt|PPT]] (74 Kb) or [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2009-JHOVE2-lightning.pdf|PDF]] (417 Kb)
 
 
 ===Assessing Digital Objects with JHOVE2===
 
 Poster by Hannah Frost at the [[http://www.cdlib.org/iPres/|iPRES 2009]] conference, San Francisco, October 5-6, 2009.
 
-* Download poster as [[http://bitbucket.org/jhove2/main/wiki/documents/final_assessment_poster_iPRES2009-small.ppt|PPT]] (316 KB)
+* Download poster as [[http://bitbucket.org/jhove2/main/wiki/documents/final_assessment_poster_iPRES2009-small.ppt|PPT]] (316 Kb)
 
 ----
 ==November 2008==
@@ -39,7 +52,7 @@ Poster by Hannah Frost at the [[http://www.cdlib.org/iPres/|iPRES 2009]] confere
 
 Presentation by Stephen Abrams, Sheila Morrissey, and Tom Cramer at a public meeting of North American stakeholders to discuss JHOVE2 functional requirements at a Birds-of-a-Feather (BOF) session at the [[http://www.diglib.org/forums/fall2008/|DLF Fall Forum]], Providence, November 12-14, 2008.
 
-* Download presentation [[http://bitbucket.org/jhove2/main/wiki/documents/DLF-2008-Providence-JHOVE2-BOF.ppt|slides]] as PPT (102 KB)
+* Download presentation [[http://bitbucket.org/jhove2/main/wiki/documents/DLF-2008-Providence-JHOVE2-BOF.ppt|slides]] as PPT (102 Kb)
 
 === JHOVE2 Press Release: "JHOVE2 Project Underway"===
 
