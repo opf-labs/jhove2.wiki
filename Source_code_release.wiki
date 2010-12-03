@@ -1,4 +1,4 @@
 == JHOVE2: Source Code Releases ==
 
 * The latest source code release is available under the "Source" tab [[http://bitbucket.org/jhove2/main/src]]
-* The repository can be cloned via the “hg clone http://bitbucket.org/jhove2/main” command. For more information on cloning a repository, see the [[http://confluence.atlassian.com/display/BITBUCKET/Cloning+a+Bitbucket+Repository|Bitbucket documentation wiki]].
+* The repository can be cloned via the **hg clone http://bitbucket.org/jhove2/main** command. For more information on cloning a repository, see the [[http://confluence.atlassian.com/display/BITBUCKET/Cloning+a+Bitbucket+Repository|Bitbucket documentation wiki]].
