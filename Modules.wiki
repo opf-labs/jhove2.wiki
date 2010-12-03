@@ -10,6 +10,10 @@
 === [[http://www.unidata.ucar.edu/software/netcdf/|NetCDF]] Module ===
 * Third-party development underway by the [[http://www.awi.de/|Alfred Wegener Institute for Polar and Marine Research]], Bremerhaven, Germany.
 
+=== SGML Module ===
+* [[http://bitbucket.org/jhove2/main/wiki/documents/SGML Module Specification.docx|Specification]] (v. 2.0.0 final, 2010-12-03)
+
+
 === [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf|Shapefile]] Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Shapefile-Module-Spec-v02.doc|Specification]] (v. 2.0.0, 2010-09-13)
 
