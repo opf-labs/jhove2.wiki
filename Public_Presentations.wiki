@@ -69,7 +69,7 @@ Presentation by Stephen Abrams, Sheila Morrissey, Evan Owens, Tom Cramer, and Ke
 
 This meeting was generously sponsored by the Koninklijke Bibliotheek and the British Library.
 
-* Download presentation [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2-invitational-meeting.ppt|slides]] as PPT (209 KB)
+* Download presentation [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2-invitational-meeting.ppt|slides]] as PPT (209 Kb)
 
 ==="'What? So what?': The next-generation JHOVE2 architecture for format-aware characterization"===
 
@@ -78,8 +78,8 @@ Paper by Stephen Abrams, Evan Owens, and Tom Cramer at [[http://www.bl.uk/ipres2
 The JHOVE  framework is widely used by international digital library programs and preservation repositories. However, its extensive use over the past four years has revealed a number of limitations imposed by idiosyncrasies of design and implementation. With funding from the Library of Congress under its National Digital Information Infrastructure Preservation Program (NDIIPP), the California Digital Library (CDL), Portico, and Stanford University are collaborating on a two year project to develop and deploy a next-generation architecture providing enhanced performance, streamlined APIs, and significant new features. The JHOVE2 project generalizes the concept of format characterization to include identification, validation, feature extraction, and policy-based assessment. The target of this characterization is not a simple digital
 file, but a (potentially) complex digital object that may be instantiated in multiple files. This presentation will describe the goals, processes, deliverables, and schedule for the JHOVE2  project.
 
-* Download paper as [[http://bitbucket.org/jhove2/main/wiki/documents/Abrams_a70_pdf.pdf|PDF]] (185 KB)
-* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2.ppt|PPT]]  (175 KB)
+* Download paper as [[http://bitbucket.org/jhove2/main/wiki/documents/Abrams_a70_pdf.pdf|PDF]] (185 Kb)
+* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2.ppt|PPT]]  (175 Kb)
 
 ----
 ==November 2007==
@@ -88,4 +88,4 @@ file, but a (potentially) complex digital object that may be instantiated in mul
 
 Presentation by Stephen Abrams, Evan Owens, and Tom Cramer at a Birds-of-Feather session at the [[http://www.diglib.org/forums/fall2007/|DLF Fall Forum]], Philadelphia, November 5-7, 2007.
 
-* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/jhove2-dlf-2007-philadelphia-bof.ppt|PPT]] (127 KB)
+* Download presentation slides as [[http://bitbucket.org/jhove2/main/wiki/documents/jhove2-dlf-2007-philadelphia-bof.ppt|PPT]] (127 Kb)

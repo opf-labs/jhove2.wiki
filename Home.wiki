@@ -20,9 +20,11 @@ of its extensive use over the past four years, however, a number of limitations 
 ===JHOVE2 news===
 * [[JHOVE2 News]]
 
-===JHOVE2 download===
-* [[JHOVE2-0.6.0_Download|Download]] (latest release) v0.6.0 (2010-03-17)
-* [[JHOVE2-0.5.2_Download|Download]] v0.5.2 (2009-08-14)
+===JHOVE2 downloads===
+* [[Source_code_release|Latest source code releases]]
+* Software Distributions
+** [[JHOVE2-0.6.0_Download|Download]] v0.6.0 (2010-03-17)
+** [[JHOVE2-0.5.2_Download|Download]] v0.5.2 (2009-08-14)
 
 ===JHOVE2 documentation===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide.pdf|User's guide]] (pdf)
