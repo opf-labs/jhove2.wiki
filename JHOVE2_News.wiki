@@ -3,7 +3,17 @@
 
 ==2010==
 |=Month |=Progress |
-| December | [[Source_code_release|Latest source code release available]] |
+| December | [[Source_code_release|Latest source code release available]] This beta code release
+supports all the major technical objectives of the project, including a
+more sophisticated, modular architecture; signature-based file
+identification; policy-based assessment of objects; recursive
+characterization of objects comprising aggregate files and files
+arbitrarily nested in containers; and extensive configuration and
+reporting options.  The release also continues to fill out the roster of
+supported formats, with modules for ICC color profiles, SGML, Shapefile,
+TIFF, UTF-8, WAVE, and XML. |
+| September | JHOVE2 workshop at iPRES 2010 in Vienna, Austria |
+| July | Update at the National Digital Information Infrastructure and Preservation Program (NDIIPP) partners meeting in Washington DC |
 | March | [[JHOVE2-0.6.0_Download|Prototype code]] (v. 0.6.0) available to general public for review and comment. \\ |
 | February | Completion of XML module. Support for reportable property units of measure and internationalization of messages. \\ |
 | January | Continued refactoring of core APIs for complete flexibility of module configuration.. \\ |
