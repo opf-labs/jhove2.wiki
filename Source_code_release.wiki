@@ -5,4 +5,5 @@
 {{{
 hg clone http://bitbucket.org/jhove2/main
 }}}
+* If you use the "Get Source" link at the upper right side of each page, please be advised that the downloads in *.gz and *.bz2 formats will work better if renamed *.tar.gz or *.tar.bz2. Uncompressing the files will result in a tarball.
 * For more information on cloning a repository, see the [[http://confluence.atlassian.com/display/BITBUCKET/Cloning+a+Bitbucket+Repository|Bitbucket documentation wiki]].
