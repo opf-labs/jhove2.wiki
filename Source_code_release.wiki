@@ -11,7 +11,7 @@ hg clone http://bitbucket.org/jhove2/main
 
 Two additional notes for using the source code:
 * JHOVE2 utilizes Maven 2.2.1 for its build and project management
-* Building JHOVE2 requires [[http://maven.apache.org/download.html|Maven 2.2.1]]
+* Building JHOVE2 requires [[http://maven.apache.org/download.html|Maven 2.2.1]] using this command:
 {{{
 mvn compile
 }}}
