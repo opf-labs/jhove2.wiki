@@ -1,0 +1,7 @@
+==Memory Management==
+
+JHOVE2 uses Berkeley DB as an option for memory management.
+[[http://bitbucket.org/jhove2/main/wiki/documents/BerkeleyDB_JEandJhove2.pdf|This powerpoint]]
+presentation describes some of the issues that developers should consider
+when developing a format module.
+

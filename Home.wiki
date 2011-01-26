@@ -34,7 +34,7 @@ of its extensive use over the past four years, however, a number of limitations 
 * [[Modules]]
 * [[Background Papers]]
 * [[StyleSheets]]
-
+* [[Memory Management]]
 
 ===JHOVE2 community===
 * [[Mailing lists]]
