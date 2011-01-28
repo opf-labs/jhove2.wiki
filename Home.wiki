@@ -32,7 +32,7 @@ of its extensive use over the past four years, however, a number of limitations 
 * [[Functional requirements|Functional Requirements]]
 * [[Architecture]]
 * [[Modules]]
-* [[Background Papers]]
+* [[Background Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 * [[StyleSheets]]
 * [[Memory Management]]
 
