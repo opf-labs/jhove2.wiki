@@ -1,0 +1,7 @@
+==Developer Templates==
+
+* [http://Property Tables macro
+* JHOVE2 format template (XML)
+* JHOVE2 Module specification template (v0.6)
+
+
