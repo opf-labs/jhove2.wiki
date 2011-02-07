@@ -1,7 +1,6 @@
 ==Developer Templates==
 
-* [http://Property Tables macro
-* JHOVE2 format template (XML)
-* JHOVE2 Module specification template (v0.6)
-
+* [[http://bitbucket.org/jhove2/main/wiki/documents/PropertyTables.docm|Property Tables macro]]
+* [[http://bitbucket.org/jhove2/main/wiki/documents/jhove2-format-template-config.xml|JHOVE2 format template]] (XML)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/jhove2-specs-v0.6.dotx|JHOVE2 Module specification template]] (v0.6)
 
