@@ -28,12 +28,14 @@ of its extensive use over the past four years, however, a number of limitations 
 
 ===JHOVE2 documentation===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide.pdf|User's guide]] (pdf)
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]]
-* [[Functional requirements|Functional Requirements]]
-* [[Architecture]]
 * [[Modules]]
-* [[Background Papers]]
+* [[Developer Templates]]
+* [[Memory Management]]
 * [[StyleSheets]]
+* [[Architecture]]
+* [[Functional requirements|Functional Requirements]]
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]]
+* [[Background Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 
 
 ===JHOVE2 community===

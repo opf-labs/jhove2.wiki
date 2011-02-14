@@ -3,6 +3,8 @@
 
 Abrams, Stephen, "[[http://bitbucket.org/jhove2/main/wiki/documents/PASIG-SF-2008-Characterization.ppt|Preservation Characterization]]," Preservation and Archiving Special Interest Group (PASIG) Spring Meeting, San Francisco, May 27-29, 2008.
 
+Abrams, Stephen, Sheila Morrissey, and Tom Cramer, "[[http://www.ijdc.net/index.php/ijdc/article/view/139/174|'What? So What?': The Next-Generation JHOVE2 Architecture for Format-Aware Characterization,]]" //International Journal of Digital Curation// 4:3 (2009) 123-136.
+
 Blanchi, Christophe, and Jason Petrone, [[http://www.cnri.reston.va.us/software/repository/repo-whitepaper.pdf|//An Architecture for Digital Object Typing//]], Corporation for National Research Initiatives, 2001.
 
 Brown, Adrian , "[[http://www.ijdc.net/index.php/ijdc/article/view/37|Developing Practical Approaches to Active Preservation]]," //International Journal of Digital Curation// 2.1 (2007) pp 3-11.

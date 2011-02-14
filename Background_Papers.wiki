@@ -1,4 +1,4 @@
-===Use of JAVA Reflection and Annotations in JHOVE2==
+===Use of JAVA Reflection and Annotations in JHOVE2===
 Attached to this page is a MS Word document [[http://bitbucket.org/jhove2/main/wiki/documents/ReflectionandJhove.doc|"JHOVE2 and Java Reflection"]]
 (a [[http://bitbucket.org/jhove2/main/wiki/documents/ReflectionandJhove.pdf|PDF version]] of the file is also attached). This document gives an overview of the Java reflection API and of Java annotations, and how we might use them to good effect in JHOVE2.
 
