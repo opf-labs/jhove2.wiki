@@ -1,4 +1,14 @@
 ----
+==February 2011==
+
+==="Code4Lib 2011 Pre-Conference sessions"===
+
+[[http://code4lib.org/conference/2011/schedule#preconf]]
+
+* Creating a new JHOVE2 Format Module 
+
+* Using JHOVE2 for Policy Assessment of Files
+
 ==November 2010==
 
 ==="JHOVE2: Taking Technical Metadata Further"===
