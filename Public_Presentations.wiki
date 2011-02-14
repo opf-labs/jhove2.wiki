@@ -5,9 +5,9 @@
 
 [[http://code4lib.org/conference/2011/schedule#preconf]]
 
-* Creating a new JHOVE2 Format Module 
+* Creating a new JHOVE2 Format Module [[http://bitbucket.org/jhove2/main/wiki/documents/Code4Lib-2011-Format-Module-Development.pptx|PPT]]
 
-* Using JHOVE2 for Policy Assessment of Files
+* Using JHOVE2 for Policy Assessment of Files [[http://bitbucket.org/jhove2/main/wiki/documents/Code4Lib-2011-Policy-Based-Assessment.ppt|PPT]]
 
 ==November 2010==
 
