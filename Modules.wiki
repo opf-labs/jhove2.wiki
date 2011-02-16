@@ -11,13 +11,10 @@
 * Third-party development underway by the [[http://www.awi.de/|Alfred Wegener Institute for Polar and Marine Research]], Bremerhaven, Germany.
 
 === SGML Module ===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/SGML_Module_Specification.pdf|Specification]] (v. 2.0.1 final, 2011-01-05)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-SGML-Module-Spec-2-0-0.20110128.pdf|Specification]] (v. 2.0.0 final, 2011-01-28) 
 
 === [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf|Shapefile]] Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Shapefile-Module-Spec-v02.doc|Specification]] (v. 2.0.0, 2010-09-08)
-
-=== SGML Module ===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-SGML-Module-Spec-2-0-0.20110128.pdf|Specification]] (v. 2.0.0, 2011-01-28) 
 
 === [[http://www.unicode.org/versions/Unicode5.2.0/ch03.pdf|UTF-8]] Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF8-Module-2_0_0.pdf|Specification]] (v. 2.0.0, 2010-09-10)
