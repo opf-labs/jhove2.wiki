@@ -27,7 +27,7 @@ of its extensive use over the past four years, however, a number of limitations 
 ** [[JHOVE2-0.5.2_Download|Download]] v0.5.2 (2009-08-14)
 
 ===JHOVE2 documentation===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] (pdf)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.docx|User's guide]] (pdf)
 * [[Modules]]
 * [[Developer Templates]]
 * [[Memory Management]]
