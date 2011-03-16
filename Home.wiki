@@ -27,16 +27,20 @@ of its extensive use over the past four years, however, a number of limitations 
 ** [[JHOVE2-0.5.2_Download|Download]] v0.5.2 (2009-08-14)
 
 ===JHOVE2 documentation===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] (PDF)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF)
 * [[Modules]]
-* [[Developer Templates]]
-* [[Memory Management]]
 * [[StyleSheets]]
 * [[Architecture]]
 * [[Functional requirements|Functional Requirements]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]]
-* [[Background Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 
+===JHOVE: for developers===
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Programmer_20101222.pdf|Programmer's guide]] v2.0.0 (PDF)
+* [[Developer Templates]]
+* [[Memory Management]]
+* [[Modules]]
+* [[Functional requirements|Functional Requirements]]
+* [[Background Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 
 ===JHOVE2 community===
 * [[Mailing lists]]
@@ -51,4 +55,3 @@ of its extensive use over the past four years, however, a number of limitations 
 ===Related information===
 * [[Bibliography]]
 * [[Links]] to other resources
-
