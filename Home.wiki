@@ -34,7 +34,7 @@ of its extensive use over the past four years, however, a number of limitations 
 * [[Functional requirements|Functional Requirements]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]]
 
-===JHOVE: for developers===
+===JHOVE2: for developers===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Programmer_20101222.pdf|Programmer's guide]] v2.0.0 (PDF)
 * [[Developer Templates]]
 * [[Memory Management]]
