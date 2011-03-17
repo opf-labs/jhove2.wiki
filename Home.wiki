@@ -40,6 +40,7 @@ of its extensive use over the past four years, however, a number of limitations 
 * [[Memory Management]]
 * [[Modules]]
 * [[Functional requirements|Functional Requirements]]
+* [[UML Diagrams]]
 * [[Background Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 
 ===JHOVE2 community===
