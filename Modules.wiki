@@ -17,7 +17,7 @@
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Shapefile-Module-Spec-v02.doc|Specification]] (v. 2.0.0, 2010-09-08)
 
 === TIFF Module ===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-TIFF-module-spec-2-0-0.pdf|Specification]] (v. 2.0.0 final, 2011-03015) 
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-TIFF-module-spec-2.0.0.pdf|Specification]] (v. 2.0.0 final, 2011-03015) 
 
 === [[http://www.unicode.org/versions/Unicode5.2.0/ch03.pdf|UTF-8]] Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF8-Module-2_0_0.pdf|Specification]] (v. 2.0.0, 2010-09-10)
