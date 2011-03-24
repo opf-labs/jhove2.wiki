@@ -83,6 +83,24 @@ Since JHOVE2 uses signature-based identification, it will be able to identify ma
 JHOVE2 is written in [[http://java.sun.com/|Java]] Standard Edition ([[http://java.sun.com/javase/reference/api.jsp|SE]]) [[http://java.sun.com/javase/6/docs/api/|6]]. JHOVE2 should run on any computing platform that has a Java SE 6 Java Runtime Environment ([[http://java.sun.com/javase/downloads/index.jsp|JRE]]).
  
 For more information please see the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF)
+
+----
+= How do I run JHOVE2 and/or unit tests in Eclipse? =
+
+In order to run JHOVE2CommandLine or Junit tests from the eclipse run configurations, you need to modify the classpath to include the config and config/droid directories.
+
+In the **Run Configurations **Dialog Box, select the **Classpath **tab
+
+In the Classpath: window, Click on **User Entries**.
+  # Click **Advanced **to bring up the Advanced Options Dialog Box
+  # Select **Add Folders **and Click **OK**
+  # Choose your project folder and expand the directory.
+  # Select the //config // directory and click **OK**.
+
+Repeat steps 1-3 and select the //config/droid // directory.
+
+Note: JHOVE2 Junit test cases use Junit4 Test Runner.  This is configured in the **Test **tab.
+
 ----
 = Where Can I Learn More About JHOVE2? =
 This public wiki provides additional information about all aspects of the JHOVE2 project and application.
