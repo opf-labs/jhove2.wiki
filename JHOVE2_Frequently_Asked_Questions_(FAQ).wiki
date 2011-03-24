@@ -81,7 +81,8 @@ Since JHOVE2 uses signature-based identification, it will be able to identify ma
 ----
 = What Are the Technical Requirements for Installing/Running JHOVE? =
 JHOVE2 is written in [[http://java.sun.com/|Java]] Standard Edition ([[http://java.sun.com/javase/reference/api.jsp|SE]]) [[http://java.sun.com/javase/6/docs/api/|6]]. JHOVE2 should run on any computing platform that has a Java SE 6 Java Runtime Environment ([[http://java.sun.com/javase/downloads/index.jsp|JRE]]).
-
+ 
+For more information please see the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF)
 ----
 = Where Can I Learn More About JHOVE2? =
 This public wiki provides additional information about all aspects of the JHOVE2 project and application.
