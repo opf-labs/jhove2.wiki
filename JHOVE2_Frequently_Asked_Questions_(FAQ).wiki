@@ -1,10 +1,8 @@
 {{http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Info.jpg|JHOVE2}}
-----
 
-= General FAQ =
 <<toc 4>> 
 ----
-== What is JHOVE2? ==
+= What is JHOVE2? =
 JHOVE2 is an open source next-generation application and framework for format-aware characterization. JHOVE2 is the successor to [[http://hul.harvard.edu/jhove/|JHOVE]], the original characterization system developed by [[http://hul.harvard.edu/ois/|Harvard University]] and JSTOR Electronic Archiving Initiative (now known as [[http://www.portico.org/|Portico]]). The JHOVE2 project aims to build on the success of JHOVE and to offer significant new features.
 
 For more information see the project [[JHOVE Project Scope|objectives and scope]].
@@ -121,19 +119,6 @@ This public wiki provides additional information about all aspects of the JHOVE2
 A good overview of the JHOVE2 is provided by the paper presented by project team members at the 2008 iPRES Conference at the British Library in October 2008. This [[http://bitbucket.org/jhove2/main/wiki/documents/Abrams_a70_pdf.pdf|paper]] is available in PDF form; the PowerPoint presentation [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2.ppt|slides]] are also available. A number of other [[Public Presentations|presentations]] about JHOVE2 are also available.
 
 General information about the JHOVE2 project is distributed via the "JHOVE2-Announcement-L" mailing list. Technical discussion about JHOVE2 takes place via the "JHOVE2-Techtalk-L" list. Subscription information for these lists is available [[Mailing lists|here]].
-
-----
-== Technical FAQs ==
-= How do I increase the heap size in the JUnit JVM in Eclipse? =
-
-The JUnit JVM is separate from the JVM used for normal development within Eclipse.  
-
-To set the heap size for the JUnit JVM
-
-# Open the **JUnit Run Configuration**
-# Select the **Arguments **tab
-# In the **VM Arguments** box, add the following:
--Xms128m -Xmx1024m
 
 ----
 
