@@ -42,8 +42,9 @@ The third phase, which will begin in June 2009 and last through the end of the p
 |= |=Phase |
 | June - November 2008 | Stakeholder engagement, needs assessment, preliminary design  |
 | December 2008 - May 2009 | Prototyping and development of core API and framework  |
-| June 2009 - Aug 2010 | Module development  |
-| Sept 2010 | Release of JHOVE2 |
+| June 2009 - February 2011 | Module development  |
+| March 2011 | Testing |
+| April 2011 | Release of JHOVE2 |
 
 ----
 = What are the Features of JHOVE2? =
