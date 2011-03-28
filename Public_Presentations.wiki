@@ -1,8 +1,7 @@
 ----
 ==May 2011==
 ===IS&T Archiving Conference, Salt Lake City UT===
-JHOVE2 – A Next-Generation Framework and Application for File Characterization
-8:00am-3:15pm, May 16, 2011 [[http://www.imaging.org/ist/Conferences/archiving/index.cfm|IS&T Conference]] (See p.6 of the [[http://www.imaging.org/ist/conferences/archiving/Archiving%202011%20Preliminary%20Program.pdf|Preliminary Program]] for more information.)
+JHOVE2: A Next-Generation Framework and Application for File Characterization, 8:00am-3:15pm, May 16, 2011 [[http://www.imaging.org/ist/Conferences/archiving/index.cfm|IS&T Conference]] (See p.6 of the [[http://www.imaging.org/ist/conferences/archiving/Archiving%202011%20Preliminary%20Program.pdf|Preliminary Program]] for more information.)
 
 
 ==February 2011==
