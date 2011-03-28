@@ -49,10 +49,6 @@ of its extensive use over the past four years, however, a number of limitations 
 ** [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-TECHTALK-L|JHOVE2-Techtalk-L]]: Technical discussion, error reports, and suggestions 
 * [[Community Activities]] (3rd-party module development, etc.)
 
-===JHOVE2 events===
-* 2010 Fall Workshop, September 19, 2010 (before [[http://www.ifs.tuwien.ac.at/dp/ipres2010/index.html|iPRES 2010]]), Vienna, Austria.
-* 2009 Fall [[JHOVE2 Workshop, October 7, 2009|Workshop]], October 7, 2009 (following [[http://www.cdlib.org/services/uc3/iPres/|iPRES 2009]]), Mission Bay Conference Center, San Francisco
-
 ===Related information===
 * [[Bibliography]]
 * [[Links]] to other resources
