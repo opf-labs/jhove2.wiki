@@ -1,0 +1,13 @@
+== JHOVE2-2.0.0  ==
+
+The following downloads are available:
+*    Production Release (v. 2.0.0, 2011-04-11)
+        ** [[http://bitbucket.org/jhove2/main/downloads/jhove2-2.0.0.tar.gz|jhove2-2.0.0.tar.gz]] (27.2 MB)
+        ** [[http://bitbucket.org/jhove2/main/downloads/jhove2-2.0.0.zip|jhove2-2.0.0.zip]]  (29.9 MB) 
+
+The updated JHOVE2 architecture reflected in this prototype is described in the [[Architecture|architectural overview]].
+
+=== Installation | Configuration | Running ===
+Please refer to the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF) for detailed instructions on installing and running JHOVE2.
+
+
