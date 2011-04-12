@@ -14,7 +14,7 @@ This release supports the validation and feature extraction of the following for
 * WAVE 
 * XML 
 
-Work is ongoing on [[additional modules|JHOVE2_Frequently_Asked_Questions_(FAQ)#!what-formats-will-be-supported-by-jhove2]] to be added in a later release.
+Work is ongoing on [[JHOVE2_Frequently_Asked_Questions_(FAQ)#!what-formats-will-be-supported-by-jhove2|addtional modules]] to be added in a later release.
 
 === Installation | Configuration | Running ===
 Please refer to the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF) for detailed instructions on installing and running JHOVE2.
