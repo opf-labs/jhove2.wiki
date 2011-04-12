@@ -23,6 +23,7 @@ of its extensive use over the past four years, however, a number of limitations 
 ===JHOVE2 downloads===
 * [[Source_code_release|Latest source code releases]]
 * Software Distributions
+** [[JHOVE2-2.0.0_Download|Download]] v0.6.0 (2011-04-11)
 ** [[JHOVE2-0.6.0_Download|Download]] v0.6.0 (2010-03-17)
 ** [[JHOVE2-0.5.2_Download|Download]] v0.5.2 (2009-08-14)
 
