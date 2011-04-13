@@ -21,4 +21,5 @@ Please refer to the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Use
 
 The updated JHOVE2 architecture reflected in this prototype is described in the [[Architecture|architectural overview]].
 
-
+=== Known Bugs ===
+See the [[https://bitbucket.org/jhove2/main/issues?status=new&status=open|Issues]] section of the site for a list of known bugs. Please report any bugs you encounter in the Issue tracker.
