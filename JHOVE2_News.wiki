@@ -4,6 +4,7 @@
 ==2011==
 |=Month |=Progress |
 | May | Workshop at [[http://www.imaging.org/ist/Conferences/archiving/index.cfm|IS&T conference]] \\*  JHOVE2: A Next-Generation Framework and Application for File Characterization, May 16 (See p.6 of the [[http://www.imaging.org/ist/conferences/archiving/Archiving%202011%20Preliminary%20Program.pdf|Preliminary Program]] for more information.) |
+| April | [[JHOVE2-2.0.0 Download|First production Release]] (v2.0.0) |
 | February | Two preconference workshops at Code4Lib: \\* [[http://bit.ly/hYfJKw|Creating a new JHOVE2 Format Module]] \\* [[http://bit.ly/fkCXSm|Using JHOVE2 for Policy Assessment of Files]] |
 
 
