@@ -8,18 +8,6 @@
 The original [[http://hul.harvard.edu/jhove/|JHOVE]] characterization framework is widely used by international digital library programs and preservation repositories. During the course
 of its extensive use over the past four years, however, a number of limitations imposed by idiosyncrasies of design and implementation have been identified. With funding from the [[http://www.loc.gov/|Library of Congress]] under its National Digital Information Infrastructure and Preservation Program ([[http://www.digitalpreservation.gov/|NDIIPP]]), the [[http://www.cdlib.org/|California Digital Library]], [[http://www.portico.org/|Portico]], and [[http://library.stanford.edu/depts/dlss/index.htm|Stanford University]] are collaborating on a two year project to develop and deploy a next-generation architecture providing enhanced performance, streamlined APIs, and significant new features. The JHOVE2 project generalizes the concept of format characterization to include identification, validation, feature extraction, and policy-based assessment. The target of this characterization is not a simple digital file, but a (potentially) complex digital object that may be instantiated in multiple files.
 
-===For more information, see:===
-* JHOVE2 [[JHOVE2 Frequently Asked Questions (FAQ)|FAQ]]
-* Project [[JHOVE Project Scope|objectives and scope]]
-* [[Project Participants]] and Advisory Board
-* [[Public Presentations]] on JHOVE2
-* Project [[Background]]
-* [[Glossary]] of JHOVE2 terms and concepts
-* [[User survey]] results
-
-===JHOVE2 news===
-* [[JHOVE2 News]]
-
 ===JHOVE2 downloads===
 * [[Source_code_release|Latest source code releases]]
 * Software Distributions
@@ -44,11 +32,23 @@ of its extensive use over the past four years, however, a number of limitations 
 * [[UML Diagrams]]
 * [[Background Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 
+===JHOVE2 news===
+* [[JHOVE2 News]]
+
 ===JHOVE2 community===
 * [[Mailing lists]]
 ** [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-ANNOUNCE-L|JHOVE2-Announce-L]]:  Public announcements of general interest 
 ** [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-TECHTALK-L|JHOVE2-Techtalk-L]]: Technical discussion, error reports, and suggestions 
 * [[Community Activities]] (3rd-party module development, etc.)
+
+===For more information, see:===
+* JHOVE2 [[JHOVE2 Frequently Asked Questions (FAQ)|FAQ]]
+* Project [[JHOVE Project Scope|objectives and scope]]
+* [[Project Participants]] and Advisory Board
+* [[Public Presentations]] on JHOVE2
+* Project [[Background]]
+* [[Glossary]] of JHOVE2 terms and concepts
+* [[User survey]] results
 
 ===Related information===
 * [[Bibliography]]
