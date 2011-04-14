@@ -4,7 +4,7 @@
 
 Created using [[http://sdedit.sourceforge.net/index.html|Quick Sequence Diagram Editor]]. Available as SDX/XML, PNG and SVG files.
 
-| application_main | [[http://bitbucket.org/jhove2/main/wiki/uml/application_main.sdx|SDX]] | [[http://bitbucket.org/jhove2/main/wiki/uml/application_main.png|PNG]] | [[http://bitbucket.org/jhove2/main/wiki/uml/application_main.svg |
+| application_main | [[http://bitbucket.org/jhove2/main/wiki/uml/application_main.sdx|SDX]] | [[http://bitbucket.org/jhove2/main/wiki/uml/application_main.png|PNG]] | [[http://bitbucket.org/jhove2/main/wiki/uml/application_main.svg|SVG]] |
 | characterize | [[http://bitbucket.org/jhove2/main/wiki/uml/characterize.sdx|SDX]] | [[http://bitbucket.org/jhove2/main/wiki/uml/characterize.png|PNG]] | [[http://bitbucket.org/jhove2/main/wiki/uml/characterize.svg|SVG]] |
 | identify | [[http://bitbucket.org/jhove2/main/wiki/uml/identify.sdx|SDX]] | [[http://bitbucket.org/jhove2/main/wiki/uml/identify.png|PNG]] | [[http://bitbucket.org/jhove2/main/wiki/uml/identify.svg|SVG]] |
 | feature-extract | [[http://bitbucket.org/jhove2/main/wiki/uml/feature-extract.sdx|SDX]] | [[http://bitbucket.org/jhove2/main/wiki/uml/feature-extract.png|PNG]] | [[http://bitbucket.org/jhove2/main/wiki/uml/feature-extract.svg|SVG]] |
