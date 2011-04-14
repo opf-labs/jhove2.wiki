@@ -14,7 +14,7 @@
 * [[StyleSheets]]
 * [[Architecture]]
 * [[Functional requirements|Functional Requirements]]
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]]
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]] 2008-07-16 (MS Word)
 
 ===JHOVE2: for developers===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Programmer2-0-0.pdf|Programmer's guide]] v2.0.0 (PDF)
