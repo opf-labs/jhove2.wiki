@@ -1,5 +1,7 @@
 ==Developer Templates==
 
+These are templates for creating Spring configuration files for a new JHOVE2 module, and for creating the documentation for the module. See the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Programmer2-0-0.pdf|Programmer's guide] for more information.
+
 * [[http://bitbucket.org/jhove2/main/wiki/documents/PropertyTables.docm|Property Tables macro]] (MS Word)
 * [[http://bitbucket.org/jhove2/main/wiki/documents/jhove2-format-template-config.xml|JHOVE2 format template]] (XML)
 * [[http://bitbucket.org/jhove2/main/wiki/documents/jhove2-specs-v0.6.dotx|JHOVE2 Module specification template]] (v0.6) (MS Word)
