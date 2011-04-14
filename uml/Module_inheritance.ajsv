@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="hideAllMembersDiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Manhattan Lines" switchValue=""/>
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Line Types" switchValue="inheritance"/>
+        <switch switchID="howToShowFieldLinesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Signature Length" switchValue="short"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Visibility" switchValue="public, protected, package, private"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Members" switchValue=""/>
+        <class className="org.jhove2.module.Module" project="jhove2" xLocation="627" yLocation="-449"/>
+        <class className="org.jhove2.module.AbstractModule" project="jhove2" xLocation="911" yLocation="-328"/>
+        <class className="org.jhove2.module.digest.Digester" project="jhove2" xLocation="759" yLocation="-21"/>
+        <class className="org.jhove2.module.display.Displayer" project="jhove2" xLocation="1035" yLocation="-75"/>
+        <class className="org.jhove2.module.format.FormatModule" project="jhove2" xLocation="1018" yLocation="87"/>
+        <class className="org.jhove2.module.format.FormatProfile" project="jhove2" xLocation="865" yLocation="20"/>
+        <class className="org.jhove2.module.identify.Identifier" project="jhove2" xLocation="443" yLocation="-129"/>
+        <class className="org.jhove2.app.JHOVE2CommandLine" project="jhove2" xLocation="148" yLocation="133"/>
+        <class className="org.jhove2.module.display.AbstractDisplayer" project="jhove2" xLocation="1101" yLocation="16"/>
+        <class className="org.jhove2.module.identify.GlobPathRecognizer" project="jhove2" xLocation="497" yLocation="182"/>
+        <class className="org.jhove2.module.identify.AggrefierCommand" project="jhove2" xLocation="1373" yLocation="-37"/>
+        <class className="org.jhove2.module.identify.AggrefierModule" project="jhove2" xLocation="492" yLocation="106"/>
+        <class className="org.jhove2.module.identify.IdentifierModule" project="jhove2" xLocation="396" yLocation="52"/>
+        <class className="org.jhove2.module.digest.DigesterModule" project="jhove2" xLocation="728" yLocation="110"/>
+        <class className="org.jhove2.module.format.AbstractFormatProfile" project="jhove2" xLocation="942" yLocation="172"/>
+        <class className="org.jhove2.module.digest.DigesterCommand" project="jhove2" xLocation="1432" yLocation="-129"/>
+        <class className="org.jhove2.module.identify.IdentifierCommand" project="jhove2" xLocation="1201" yLocation="-64"/>
+        <class className="org.jhove2.core.app.Application" project="jhove2" xLocation="274" yLocation="-147"/>
+        <class className="org.jhove2.module.Command" project="jhove2" xLocation="1193" yLocation="-385"/>
+        <class className="org.jhove2.module.identify.Recognizer" project="jhove2" xLocation="570" yLocation="-95"/>
+        <class className="org.jhove2.module.AbstractCommand" project="jhove2" xLocation="1218" yLocation="-242"/>
+        <class className="org.jhove2.core.app.AbstractApplication" project="jhove2" xLocation="206" yLocation="-4"/>
+        <class className="org.jhove2.module.format.DispatcherCommand" project="jhove2" xLocation="1313" yLocation="57"/>
+    </diagram>
+</ajsv>

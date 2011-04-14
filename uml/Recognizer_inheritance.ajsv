@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="hideAllMembersDiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Manhattan Lines" switchValue=""/>
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Line Types" switchValue="field, inheritance"/>
+        <switch switchID="howToShowFieldLinesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Signature Length" switchValue="medium"/>
+        <switch switchID="howToShowInheritanceOptions" switchValue="straight"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Visibility" switchValue="public, protected, package, private"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Members" switchValue="fields, methods"/>
+        <class className="org.jhove2.module.identify.AggrefierModule" project="jhove2" xLocation="139" yLocation="64"/>
+        <class className="org.jhove2.module.identify.GlobPathRecognizer" project="jhove2" xLocation="324" yLocation="-33"/>
+        <class className="org.jhove2.module.identify.Aggrefier" project="jhove2" xLocation="163" yLocation="-69"/>
+        <class className="org.jhove2.module.identify.Recognizer" project="jhove2" xLocation="250" yLocation="-214"/>
+    </diagram>
+</ajsv>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="hideGetSetEnumDiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Manhattan Lines" switchValue=""/>
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Line Types" switchValue="field, inheritance"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Signature Length" switchValue="medium"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Visibility" switchValue="public, protected, package, private"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Members" switchValue="fields, methods"/>
+        <class className="org.jhove2.core.Format" project="jhove2" xLocation="147" yLocation="266"/>
+        <class className="org.jhove2.core.I8R" project="jhove2" xLocation="-333" yLocation="504"/>
+        <class className="org.jhove2.module.format.BaseFormatModule" project="jhove2" xLocation="-345" yLocation="194"/>
+        <class className="org.jhove2.core.Document" project="jhove2" xLocation="202" yLocation="554"/>
+    </diagram>
+</ajsv>

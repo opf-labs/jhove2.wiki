@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="hideGetSetEnumDiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <class className="org.jhove2.module.format.xml.XmlModule" project="jhove2" xLocation="-404" yLocation="-387"/>
+        <class className="org.jhove2.module.format.xml.ValidationResults" project="jhove2" xLocation="175" yLocation="164"/>
+        <class className="org.jhove2.module.format.Validator" project="jhove2" xLocation="77" yLocation="230"/>
+        <class className="org.jhove2.module.format.xml.XmlDeclaration" project="jhove2" xLocation="133" yLocation="-633"/>
+        <class className="org.jhove2.module.format.xml.NumericCharacterReferences" project="jhove2" xLocation="689" yLocation="-113"/>
+        <class className="org.jhove2.module.format.xml.NamespaceInformation" project="jhove2" xLocation="791" yLocation="-650"/>
+        <class className="org.jhove2.module.format.xml.RootElement" project="jhove2" xLocation="432" yLocation="-572"/>
+        <class className="org.jhove2.module.format.xml.SaxParser" project="jhove2" xLocation="-254" yLocation="-661"/>
+        <class className="org.jhove2.module.format.xml.Notation" project="jhove2" xLocation="844" yLocation="-460"/>
+        <class className="org.jhove2.module.format.xml.DTD" project="jhove2" xLocation="622" yLocation="-571"/>
+        <class className="org.jhove2.module.format.xml.EntityReferences" project="jhove2" xLocation="765" yLocation="-256"/>
+        <class className="org.jhove2.module.format.xml.CommentInformation" project="jhove2" xLocation="624" yLocation="118"/>
+        <class className="org.jhove2.module.format.xml.ProcessingInstruction" project="jhove2" xLocation="944" yLocation="33"/>
+        <class className="org.jhove2.module.format.xml.Entity" project="jhove2" xLocation="1041" yLocation="-449"/>
+    </diagram>
+</ajsv>

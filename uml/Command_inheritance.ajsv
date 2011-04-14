@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="hideGetSetEnumDiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Manhattan Lines" switchValue=""/>
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Line Types" switchValue="field, inheritance"/>
+        <switch switchID="howToShowFieldLinesOptions" switchValue="straight"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Signature Length" switchValue="medium"/>
+        <switch switchID="howToShowInheritanceOptions" switchValue="straight"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Visibility" switchValue="public, protected, package, private"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Members" switchValue="fields, methods"/>
+        <class className="org.jhove2.module.digest.DigesterCommand" project="jhove2" xLocation="1449" yLocation="191"/>
+        <class className="org.jhove2.module.format.DispatcherCommand" project="jhove2" xLocation="936" yLocation="333"/>
+        <class className="org.jhove2.module.identify.AggrefierCommand" project="jhove2" xLocation="1332" yLocation="335"/>
+        <class className="org.jhove2.module.identify.IdentifierCommand" project="jhove2" xLocation="864" yLocation="205"/>
+        <class className="org.jhove2.core.JHOVE2" project="jhove2" xLocation="862" yLocation="-79"/>
+        <class className="org.jhove2.module.AbstractCommand" project="jhove2" xLocation="1161" yLocation="140"/>
+        <class className="org.jhove2.module.Command" project="jhove2" xLocation="1246" yLocation="15"/>
+    </diagram>
+</ajsv>

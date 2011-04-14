@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="hideAllMembersDiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <switch switchID="howToShowFieldLinesOptions" switchValue="hidden"/>
+        <switch switchID="howToShowInheritanceOptions" switchValue="straight"/>
+        <class className="org.jhove2.core.reportable.Reportable" project="jhove2" xLocation="450" yLocation="-242"/>
+        <class className="org.jhove2.core.reportable.AbstractReportable" project="jhove2" xLocation="322" yLocation="-79"/>
+        <class className="org.jhove2.module.digest.DigesterAlgorithm" project="jhove2" xLocation="602" yLocation="23"/>
+        <class className="org.jhove2.module.Module" project="jhove2" xLocation="827" yLocation="-92"/>
+        <class className="org.jhove2.core.source.Source" project="jhove2" xLocation="725" yLocation="-50"/>
+        <class className="org.jhove2.module.digest.ArrayDigester" project="jhove2" xLocation="628" yLocation="193"/>
+        <class className="org.jhove2.module.digest.BufferDigester" project="jhove2" xLocation="782" yLocation="151"/>
+        <class className="org.jhove2.module.digest.AbstractArrayDigester" project="jhove2" xLocation="584" yLocation="335"/>
+        <class className="org.jhove2.module.digest.AbstractBufferDigester" project="jhove2" xLocation="731" yLocation="277"/>
+        <class className="org.jhove2.core.Agent" project="jhove2" xLocation="30" yLocation="11"/>
+        <class className="org.jhove2.core.Document" project="jhove2" xLocation="32" yLocation="-72"/>
+        <class className="org.jhove2.core.Format" project="jhove2" xLocation="176" yLocation="253"/>
+        <class className="org.jhove2.core.FormatIdentification" project="jhove2" xLocation="377" yLocation="327"/>
+        <class className="org.jhove2.core.Installation" project="jhove2" xLocation="83" yLocation="-175"/>
+        <class className="org.jhove2.core.Invocation" project="jhove2" xLocation="84" yLocation="208"/>
+        <class className="org.jhove2.core.source.SourceCounter" project="jhove2" xLocation="435" yLocation="214"/>
+        <class className="org.jhove2.core.TimerInfo" project="jhove2" xLocation="71" yLocation="67"/>
+        <class className="org.jhove2.module.format.utf8.UTF8Character" project="jhove2" xLocation="221" yLocation="305"/>
+        <class className="org.jhove2.core.WrappedProduct" project="jhove2" xLocation="7" yLocation="151"/>
+    </diagram>
+</ajsv>

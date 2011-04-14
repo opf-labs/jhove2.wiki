@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="hideAllMembersDiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Manhattan Lines" switchValue=""/>
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Line Types" switchValue="inheritance"/>
+        <switch switchID="howToShowFieldLinesOptions" switchValue="hidden"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Signature Length" switchValue="short"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Visibility" switchValue="public, protected, package, private"/>
+        <switch switchID="standardDiagramStyles.styleEnumSwitch.Members" switchValue=""/>
+        <class className="org.jhove2.core.source.Source" project="jhove2" xLocation="275" yLocation="-8"/>
+        <class className="org.jhove2.core.source.AbstractSource" project="jhove2" xLocation="248" yLocation="132"/>
+        <class className="org.jhove2.core.source.AggregateSource" project="jhove2" xLocation="-2" yLocation="127"/>
+        <class className="org.jhove2.core.source.NamedSource" project="jhove2" xLocation="494" yLocation="116"/>
+        <class className="org.jhove2.core.source.DirectorySource" project="jhove2" xLocation="163" yLocation="439"/>
+        <class className="org.jhove2.core.source.FileSource" project="jhove2" xLocation="515" yLocation="374"/>
+        <class className="org.jhove2.core.source.ZipDirectorySource" project="jhove2" xLocation="322" yLocation="439"/>
+        <class className="org.jhove2.core.source.ZipFileSource" project="jhove2" xLocation="673" yLocation="371"/>
+        <class className="org.jhove2.core.source.FileSetSource" project="jhove2" xLocation="-7" yLocation="349"/>
+        <class className="org.jhove2.core.source.ClumpSource" project="jhove2" xLocation="15" yLocation="500"/>
+        <class className="org.jhove2.core.source.URLSource" project="jhove2" xLocation="551" yLocation="515"/>
+    </diagram>
+</ajsv>

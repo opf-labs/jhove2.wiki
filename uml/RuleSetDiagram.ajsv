@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--AgileJ Ltd. (http://www.agilej.com)-->
+<ajsv>
+    <diagram style="jhove2DiagramStyle" version="1.6.0.v20091015-0609">
+        <switch switchID="howToShowDependenciesOptions" switchValue="hidden"/>
+        <switch switchID="howToShowFieldLinesOptions" switchValue="manhattan"/>
+        <class className="org.jhove2.module.assess.RuleSet" project="jhove2" xLocation="3547" yLocation="861"/>
+        <class className="org.jhove2.module.assess.Rule" project="jhove2" xLocation="3555" yLocation="1086"/>
+    </diagram>
+</ajsv>
