@@ -1,6 +1,29 @@
 ==UML Diagrams==
 
-Coming soon
+===Sequence Diagrams===
 
-* Sequence Diagrams
-* Class Diagrams
+Created using [[http://sdedit.sourceforge.net/index.html|Quick Sequence Diagram Editor]]. Available as SDX/XML, PNG and SVG files.
+
+| application_main | http://bitbucket.org/jhove2/main/wiki/uml/application_main.sdx|SDX | http://bitbucket.org/jhove2/main/wiki/uml/application_main.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/application_main.svg |
+| characterize | http://bitbucket.org/jhove2/main/wiki/uml/characterize.sdx|SDX | http://bitbucket.org/jhove2/main/wiki/uml/characterize.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/characterize.svg|SVG |
+| identify | http://bitbucket.org/jhove2/main/wiki/uml/identify.sdx|SDX | http://bitbucket.org/jhove2/main/wiki/uml/identify.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/identify.svg|SVG |
+| feature-extract | http://bitbucket.org/jhove2/main/wiki/uml/feature-extract.sdx|SDX | http://bitbucket.org/jhove2/main/wiki/uml/feature-extract.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/feature-extract.svg|SVG |
+| assessment | http://bitbucket.org/jhove2/main/wiki/uml/assessment.sdx|SDX | http://bitbucket.org/jhove2/main/wiki/uml/assessment.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/assessment.svg|SVG |
+| aggregate | http://bitbucket.org/jhove2/main/wiki/uml/aggregate.sdx|SDX | http://bitbucket.org/jhove2/main/wiki/uml/aggregate.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/aggregate.svg|SVG |
+
+===Class Diagrams===
+
+Created using [[http://www.agilej.com/|AgileJ]]. Available as ASJV/XML, PNG and SVG files.
+
+| Reportable_inheritance | http://bitbucket.org/jhove2/main/wiki/uml/Reportable_inheritance.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/Reportable_inheritance.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/Reportable_inheritance.svg|SVG |
+| Module_inheritance | http://bitbucket.org/jhove2/main/wiki/uml/Module_inheritance.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/Module_inheritance.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/Module_inheritance.svg|SVG |
+| Source_inheritance | http://bitbucket.org/jhove2/main/wiki/uml/Source_inheritance.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/Source_inheritance.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/Source_inheritance.svg|SVG |
+| Command_inheritance | http://bitbucket.org/jhove2/main/wiki/uml/Command_inheritance.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/Command_inheritance.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/Command_inheritance.svg|SVG |
+| Installation_invocation | http://bitbucket.org/jhove2/main/wiki/uml/Installation_invocation.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/Installation_invocation.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/Installation_invocation.svg|SVG |
+| Recognizer_inheritance | http://bitbucket.org/jhove2/main/wiki/uml/Recognizer_inheritance.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/Recognizer_inheritance.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/Recognizer_inheritance.svg|SVG |
+| Format_Formatmodule | http://bitbucket.org/jhove2/main/wiki/uml/Format_Formatmodule.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/Format_Formatmodule.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/Format_Formatmodule.svg|SVG |
+| XmlModule_dependence | http://bitbucket.org/jhove2/main/wiki/uml/XmlModule_dependence.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/XmlModule_dependence.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/XmlModule_dependence.svg|SVG |
+| RuleSetDiagram | http://bitbucket.org/jhove2/main/wiki/uml/RuleSetDiagram.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/RuleSetDiagram.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/RuleSetDiagram.svg|SVG |
+| AssessmentResultSetDiagram | http://bitbucket.org/jhove2/main/wiki/uml/AssessmentResultSetDiagram.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/AssessmentResultSetDiagram.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/AssessmentResultSetDiagram.svg|SVG |
+| AssessmentModuleClassDiagram | http://bitbucket.org/jhove2/main/wiki/uml/AssessmentModuleClassDiagram.ajsv|AJSV | http://bitbucket.org/jhove2/main/wiki/uml/AssessmentModuleClassDiagram.png|PNG | http://bitbucket.org/jhove2/main/wiki/uml/AssessmentModuleClassDiagram.svg|SVG |
+
