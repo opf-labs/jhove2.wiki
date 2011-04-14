@@ -5,6 +5,7 @@ JHOVE2 is open source software for format-aware characterization of digital obje
 * What about it? (Feature extraction)
 * What is it, really? (Validation)
 * So what? (Assessment)
+
 See our [[JHOVE2 Frequently Asked Questions (FAQ)|FAQ]] for more information. 
 
 
