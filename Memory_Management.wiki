@@ -1,6 +1,6 @@
 ==Memory Management==
 
-JHOVE2 uses Berkeley DB as an option for memory management.
+JHOVE2 uses Berkeley DB as an option for memory management. See the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Programmer2-0-0.pdf|Programmer's Guide]] for more information, particularly the section entitled "Enforce Persistence Requirements."
 [[http://bitbucket.org/jhove2/main/wiki/documents/BerkeleyDB_JEandJhove2.pdf|This powerpoint]]
 presentation describes some of the issues that developers should consider
 when developing a format module.
