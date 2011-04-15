@@ -2,7 +2,7 @@
 
 **Note**: These stylesheets are scheduled for version 2.1.0.
 
-The JHOVE2 distribution includes XSL stylesheets to transform the JHOVE2 XML output to METS. This MS Word document gives an overview of these stylesheets:
+The JHOVE2 distribution includes XSL stylesheets to transform the JHOVE2 XML output to METS. This  document gives an overview of these stylesheets:
 * [[http://bitbucket.org/jhove2/main/wiki/documents/NotesregardingDesignofJHOVE2toMETSandPREMISTransformation.doc|Notes regarding Design of JHOVE2 to METS and PREMIS Transformation]] (MS Word)
 
 This document also gives guidance on extending the transform to use PREMIS in METS.
