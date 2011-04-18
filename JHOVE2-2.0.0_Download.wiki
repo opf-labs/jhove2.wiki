@@ -6,7 +6,8 @@ The following downloads are available:
 ** [[http://bitbucket.org/jhove2/main/downloads/jhove2-2.0.0.zip|jhove2-2.0.0.zip]] (29.9 MB) 
 
 This release supports the validation and feature extraction of the following format families:
-* ICC Color Profile 
+* ICC Color Profile
+* RIFF 
 * SGML 
 * Shapefile 
 * TIFF 
