@@ -122,5 +122,10 @@ A good overview of the JHOVE2 is provided by the paper presented by project team
 General information about the JHOVE2 project is distributed via the "JHOVE2-Announcement-L" mailing list. Technical discussion about JHOVE2 takes place via the "JHOVE2-Techtalk-L" list. Subscription information for these lists is available [[Mailing lists|here]].
 
 ----
+= Why is it taking so long for my SGML validation to complete? =
 
+The SGML validation shells out to a separate SGML process which can add to processing time.  Also, the catalog file may not be referencing a local copy of the DTD and the code is resolving the SystemID to the w3c website, which adds to this.  A workaround to the latter issue is to update the SGML catalog file referred to in the config\spring\module\format\sgml\jhove2-sgml-config.xml file to point to the directory with the dtds and catalog file for the appropriate html version (ex: html4.0.1).  
+
+The dtd files and sample catalog files which you can copy are located in the src\test\resources\examples\sgml directory.
+----
 <<toc 4>>
