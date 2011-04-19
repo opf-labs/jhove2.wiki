@@ -10,6 +10,7 @@
 ===JHOVE2 documentation===
 * [[About|About JHOVE2]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF)
+* JHOVE2 [[JHOVE2 Frequently Asked Questions (FAQ)|FAQ]]
 * [[Modules]]
 * [[StyleSheets]]
 * [[Architecture]]
@@ -35,7 +36,6 @@
 * [[Community Activities]] (3rd-party module development, etc.)
 
 ===For more information, see:===
-* JHOVE2 [[JHOVE2 Frequently Asked Questions (FAQ)|FAQ]]
 * Project [[JHOVE Project Scope|objectives and scope]]
 * [[Project Participants]] and Advisory Board
 * [[Public Presentations]] on JHOVE2
