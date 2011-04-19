@@ -7,7 +7,6 @@ The following downloads are available:
 
 This release supports the validation and feature extraction of the following format families:
 * ICC Color Profile
-* RIFF 
 * SGML 
 * Shapefile 
 * TIFF 
