@@ -124,9 +124,12 @@ General information about the JHOVE2 project is distributed via the "JHOVE2-Anno
 ----
 = Why is it taking so long for my SGML validation to complete? =
 
-The SGML validation shells out to a separate SGML process which can add to processing time.  Also, the catalog file may not be referencing a local copy of the DTD and the code is resolving the SystemID to the w3c website, which adds to this.  A workaround to the latter issue is to update the SGML catalog file referred to in the config\spring\module\format\sgml\jhove2-sgml-config.xml file to point to the directory with the dtds and catalog file for the appropriate html version (ex: html4.0.1).  
+The SGML validation shells out to a separate SGML process which can add to processing time.  Also, when processing HTML files, the catalog file may not be referencing a local copy of the DTD and the code is resolving the SystemID to the w3c website, which adds to latency.  A workaround to the latter issue is to update the SGML catalog file to point to the directory where local dtds are stores for the appropriate html version (ex: html4.0.1).  This catalog file is referred to in the config\spring\module\format\sgml\jhove2-sgml-config.xml file.  
 
-The dtd files and sample catalog files which you can copy are located in the src\test\resources\examples\sgml directory.
+DTD and sample catalog files which you can copy to your local area are located in the src\test\resources\examples\sgml directory.
+
+Note: you must put in the fullpathname in the catalog file, for example:
+CATALOG "/cygdrive/c/jhove2_hg_smm/src/test/resources/examples/sgml/dtds/html32/HTML32.cat"
 
 More info on this topic can be found in <<issue 123>>
 ----
