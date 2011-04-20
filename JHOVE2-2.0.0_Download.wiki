@@ -1,7 +1,7 @@
 == JHOVE2-2.0.0  ==
 
 The following downloads are available:
-* Production Release (v. 2.0.0, 2011-04-11)
+* Production Release (v. 2.0.0, 2011-04-19)
 ** [[http://bitbucket.org/jhove2/main/downloads/jhove2-2.0.0.zip|jhove2-2.0.0.zip]] (30 MB; md5: 895830c4aa821410a247093eb74495a5)
 ** [[http://bitbucket.org/jhove2/main/downloads/jhove2-2.0.0.tar.gz|jhove2-2.0.0.tar.gz]] (27.2 MB; md5 8ed525482fac086c837bdd06b2377f89)
  
