@@ -71,32 +71,9 @@ A good overview of the JHOVE2 is provided by the paper presented by project team
 General information about the JHOVE2 project is distributed via the "JHOVE2-Announcement-L" mailing list. Technical discussion about JHOVE2 takes place via the "JHOVE2-Techtalk-L" list. Subscription information for these lists is available [[Mailing lists|here]].
 
 ----
+== Where do I go to report bugs or ask questions? ==
+JHOVE2, as an open source software project, has a community of users to rely on for help and advice. The [Mailing lists|jhove2-techtalk-l listserv] is the main venue for asking for assistance and for reporting bugs. Also, the [Issue tracker|https://bitbucket.org/jhove2/main/issues?status=new&status=open] contains all reported bugs and feature enhancement requests. 
 
-= About the JHOVE2 Project =
-== How is the JHOVE2 Project Organized? ==
-JHOVE2 is a collaborative project of the California Digital Library ([[http://www.cdlib.org/|CDL]]), [[http://www.portico.org/|Portico]], and [[http://library.stanford.edu/depts/dlss/index.htm|Stanford University]]. A distinguished [[Project Participants|advisory board]] with members drawn from international memory institutions, programs, and vendors, provides guidance.
-
-The JHOVE2 project is funded for two years by the [[http://www.loc.gov/|Library of Congress]] under its National Digital Information Infrastructure Preservation Program ([[http://www.digitalpreservation.gov/|NDIIPP]]).
-
-JHOVE2 is an [[http://www.opensource.org/docs/osd|open source]] project. All software products newly developed as part of the project will be made freely available under the terms of the [[http://www.opensource.org/licenses/bsd-license.php|BSD]] license. However, some pre-existing software products incorporated into JHOVE2 may require separate licensing.
-
-----
-
-== What is the Project Schedule? ==
-The two year project is divided into three main phases. The first phase, which began in May 2008, was a six-month period of stakeholder engagement, needs assessment, and design. This phase led to the development of a set of appropriate [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|use cases]] and [[Functional requirements]].
-
-The second phase, which began in December 2008, is a six month period of rapid prototyping and refactoring of the core JHOVE2 API and architectural framework.
-
-The third phase, which will begin in June 2009 and last through the end of the project will be a period of module development.
-
-|= |=Phase |
-| June - November 2008 | Stakeholder engagement, needs assessment, preliminary design  |
-| December 2008 - May 2009 | Prototyping and development of core API and framework  |
-| June 2009 - February 2011 | Module development  |
-| March 2011 | Testing |
-| April 2011 | Release of JHOVE2 |
-
-----
 = JHOVE2 Advanced Questions =
 
 == How do I run JHOVE2 and/or unit tests in Eclipse? ==
@@ -139,4 +116,31 @@ CATALOG "/cygdrive/c/jhove2_hg_smm/src/test/resources/examples/sgml/dtds/html32/
 
 More info on this topic can be found in <<issue 123>>
 ----
+
+= About the JHOVE2 Project =
+== How is the JHOVE2 Project Organized? ==
+JHOVE2 is a collaborative project of the California Digital Library ([[http://www.cdlib.org/|CDL]]), [[http://www.portico.org/|Portico]], and [[http://library.stanford.edu/depts/dlss/index.htm|Stanford University]]. A distinguished [[Project Participants|advisory board]] with members drawn from international memory institutions, programs, and vendors, provides guidance.
+
+The JHOVE2 project is funded for two years by the [[http://www.loc.gov/|Library of Congress]] under its National Digital Information Infrastructure Preservation Program ([[http://www.digitalpreservation.gov/|NDIIPP]]).
+
+JHOVE2 is an [[http://www.opensource.org/docs/osd|open source]] project. All software products newly developed as part of the project will be made freely available under the terms of the [[http://www.opensource.org/licenses/bsd-license.php|BSD]] license. However, some pre-existing software products incorporated into JHOVE2 may require separate licensing.
+
+----
+
+== What is the Project Schedule? ==
+The two year project is divided into three main phases. The first phase, which began in May 2008, was a six-month period of stakeholder engagement, needs assessment, and design. This phase led to the development of a set of appropriate [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|use cases]] and [[Functional requirements]].
+
+The second phase, which began in December 2008, is a six month period of rapid prototyping and refactoring of the core JHOVE2 API and architectural framework.
+
+The third phase, which will begin in June 2009 and last through the end of the project will be a period of module development.
+
+|= |=Phase |
+| June - November 2008 | Stakeholder engagement, needs assessment, preliminary design  |
+| December 2008 - May 2009 | Prototyping and development of core API and framework  |
+| June 2009 - February 2011 | Module development  |
+| March 2011 | Testing |
+| April 2011 | Release of JHOVE2 |
+
+
+
 <<toc 4>>
