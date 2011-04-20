@@ -116,7 +116,7 @@ DTD and sample catalog files which you can copy to your local area are located i
 Note: you must put in the fullpathname in the catalog file, for example:
 CATALOG "/cygdrive/c/jhove2_hg_smm/src/test/resources/examples/sgml/dtds/html32/HTML32.cat"
 
-More info on this topic can be found in <<issue 123>>
+More info on this topic can be found in <<issue 123>> and on [[SGML and XML catalog files|this page]].
 
 ----
 
