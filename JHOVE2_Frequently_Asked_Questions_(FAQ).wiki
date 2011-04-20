@@ -72,7 +72,7 @@ General information about the JHOVE2 project is distributed via the "JHOVE2-Anno
 
 ----
 == Where do I go to report bugs or ask questions? ==
-JHOVE2, as an open source software project, has a community of users to rely on for help and advice. The [[Mailing lists|jhove2-techtalk-l listserv]] is the main venue for asking for assistance and for reporting bugs. Also, the [[Issue tracker|https://bitbucket.org/jhove2/main/issues?status=new&status=open]] contains all reported bugs and feature enhancement requests. 
+JHOVE2, as an open source software project, has a community of users to rely on for help and advice. The [[Mailing lists|jhove2-techtalk-l listserv]] is the main venue for asking for assistance and for reporting bugs. Also, the [[https://bitbucket.org/jhove2/main/issues?status=new&status=open|Issue tracker]] contains all reported bugs and feature enhancement requests. 
 
 ----
 
