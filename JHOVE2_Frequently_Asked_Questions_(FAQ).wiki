@@ -9,7 +9,7 @@ JHOVE2 is an open source next-generation application and framework for format-aw
 For more information see the project [[JHOVE Project Scope|objectives and scope]].
 
 ----
-== What is Characterization? ==
+== What is characterization? ==
 Characterization can be thought about in two ways. First, it is information //about// a digital object that describes that object's character or significant nature and that can function as a //surrogate// for the object itself for purposes of much preservation analysis and decision making. Second, characterization is the //process// of deriving this information. This process has four important aspects: identification, validation, feature extraction, and assessment.
 * Identification is the process of determining the //presumptive// format of a digital object on the basis of suggestive extrinsic hints and intrinsic signatures, both internal (e.g. magic number) and external (e.g. file extension).
 * Validation is the process of determining the level of //conformance// of a digital object to the normative syntactic and semantic rules defined by the authoritative specification of the object's format.
@@ -25,7 +25,7 @@ In general, these capabilities can be thought of as answering four questions abo
 For more information see the [[Glossary]] of JHOVE2 terms and concepts.
 
 ----
-== What are the Features of JHOVE2? ==
+== What are the features of JHOVE2? ==
 The JHOVE2 application uses a modular plug-in architecture. The JHOVE2 project will develop modules for format identification, validation, feature extraction, and assessment. JHOVE2 will be able to process hierarchically-organized digital objects, both at the macro level of files within directory structures, and at a micro level of nested bit streams within container files. The JHOVE2 application will support extensive customization through local configuration.
 
 The JHOVE2 identification operation is quite different from that offered by [[http://hul.harvard.edu/jhove/|JHOVE]]. JHOVE identified an object by iteratively trying to validate it against all of the formats it knows about. This has benefit that a successful identification has a high level of assurance. Unfortunately, it also has the detriment that any trivial validation error will cause JHOVE to not identify an object with its true format. JHOVE2 uses signature-based identification, that is, it looks for well-known byte sequences (often called "[[http://en.wikipedia.org/wiki/Magic_number_(programming)|magic numbers]]") that are indicative of a format. Since JHOVE2 doesn't have to fully validate an object to identify its format, identification can be performed much more quickly. Also, since magic numbers can be stored easily in a compact fashion, JHOVE2 will be able to identify a much larger number of formats than it has full validation modules for.
@@ -33,7 +33,7 @@ The JHOVE2 identification operation is quite different from that offered by [[ht
 For more information see the JHOVE2 [[Functional requirements]].
 
 ----
-== What Formats Will Be Supported by JHOVE2? ==
+== What formats will be supported by JHOVE2? ==
 JHOVE2 will support the validation and feature extraction of the following format families and specific format subtypes:
 
 * ICC color profile
@@ -57,13 +57,13 @@ ICC, SGML, Shapefile, and Zip are newly supported in JHOVE2. Unfortunately, due 
 Since JHOVE2 uses signature-based identification, it will be able to identify many more formats than those for which it has full validation modules.
 
 ----
-== What Are the Technical Requirements for Installing/Running JHOVE2? ==
+== What are the technical requirements for installing/running JHOVE2? ==
 JHOVE2 is written in [[http://java.sun.com/|Java]] Standard Edition ([[http://java.sun.com/javase/reference/api.jsp|SE]]) [[http://java.sun.com/javase/6/docs/api/|6]]. JHOVE2 should run on any computing platform that has a Java SE 6 Java Runtime Environment ([[http://java.sun.com/javase/downloads/index.jsp|JRE]]).
  
 For more information please see the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF)
 
 ----
-== Where Can I Learn More About JHOVE2? ==
+== Where can I learn more about JHOVE2? ==
 This public wiki provides additional information about all aspects of the JHOVE2 project and application.
 
 A good overview of the JHOVE2 is provided by the paper presented by project team members at the 2008 iPRES Conference at the British Library in October 2008. This [[http://bitbucket.org/jhove2/main/wiki/documents/Abrams_a70_pdf.pdf|paper]] is available in PDF form; the PowerPoint presentation [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2.ppt|slides]] are also available. A number of other [[Public Presentations|presentations]] about JHOVE2 are also available.
@@ -121,7 +121,7 @@ More info on this topic can be found in <<issue 123>>
 ----
 
 = About the JHOVE2 Project =
-== How is the JHOVE2 Project Organized? ==
+== How is the JHOVE2 project organized? ==
 JHOVE2 is a collaborative project of the California Digital Library ([[http://www.cdlib.org/|CDL]]), [[http://www.portico.org/|Portico]], and [[http://library.stanford.edu/depts/dlss/index.htm|Stanford University]]. A distinguished [[Project Participants|advisory board]] with members drawn from international memory institutions, programs, and vendors, provides guidance.
 
 The JHOVE2 project is funded for two years by the [[http://www.loc.gov/|Library of Congress]] under its National Digital Information Infrastructure Preservation Program ([[http://www.digitalpreservation.gov/|NDIIPP]]).
@@ -130,7 +130,7 @@ JHOVE2 is an [[http://www.opensource.org/docs/osd|open source]] project. All sof
 
 ----
 
-== What is the Project Schedule? ==
+== What is the project schedule? ==
 The two year project is divided into three main phases. The first phase, which began in May 2008, was a six-month period of stakeholder engagement, needs assessment, and design. This phase led to the development of a set of appropriate [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|use cases]] and [[Functional requirements]].
 
 The second phase, which began in December 2008, is a six month period of rapid prototyping and refactoring of the core JHOVE2 API and architectural framework.
