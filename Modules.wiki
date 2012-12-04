@@ -1,6 +1,9 @@
 ----
 == JHOVE2 Modules ==
 
+=== ARC Module ===
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-ARC-module-spec-2.1.0RC3.pdf|Specification]] (Draft, v. 2.1.0,  2012-12-04)
+
 === Assessment Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Assessment-Module-Spec-v02.doc|Specification]] (v. 2.0.0, 2010-08-04)
 
@@ -23,7 +26,7 @@
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF8-Module-2_0_0.pdf|Specification]] (v. 2.0.0, 2010-09-10)
 
 === WARC Module ===
-* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-WARC-module-spec-2_1_0RC2.pdf|Specification]] (Draft, v. 2.1.0,  2012-12-03)
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-WARC-module-spec-2_1_0RC3.pdf|Specification]] (Draft, v. 2.1.0,  2012-12-04)
 
 === WAVE Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-WAVE-module-spec-2_0_0.pdf|Specification]] (v. 2.0.0, 2010-08-31)
