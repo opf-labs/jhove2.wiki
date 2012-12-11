@@ -7,6 +7,9 @@
 === Assessment Module ===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Assessment-Module-Spec-v02.doc|Specification]] (v. 2.0.0, 2010-08-04)
 
+=== Identification with File Module ===
+* [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-File-module-spec-2.1.0RC2.pdf|Specification and Installation/Configuration Guide]] (v. 2.1.0,  2012-12-11)
+
 === [[http://color.org/v4spec.xalter|ICC Color Profile]] Module
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-ICC-module-spec-2_0_0.pdf|Specification]] (v. 2.0.0, 2010-09-10)
 
