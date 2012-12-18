@@ -46,7 +46,7 @@
 * [[Public_Presentations|Public Presentations]] on JHOVE2
 * Project [[Background]]
 * [[Glossary]] of JHOVE2 terms and concepts
-* [[User_survey]] results
+* [[User_survey|User survey]] results
 
 ===Related information===
 * [[Bibliography]]

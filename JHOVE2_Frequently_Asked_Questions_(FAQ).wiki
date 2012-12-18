@@ -6,7 +6,7 @@
 == What is JHOVE2? ==
 JHOVE2 is an open source next-generation application and framework for format-aware characterization. JHOVE2 is the successor to [[http://hul.harvard.edu/jhove/|JHOVE]], the original characterization system developed by [[http://hul.harvard.edu/ois/|Harvard University]] and JSTOR Electronic Archiving Initiative (now known as [[http://www.portico.org/|Portico]]). The JHOVE2 project aims to build on the success of JHOVE and to offer significant new features.
 
-For more information see the project [[JHOVE Project Scope|objectives and scope]].
+For more information see the project [[JHOVE_Project_Scope|objectives and scope]].
 
 ----
 == What is characterization? ==
@@ -30,7 +30,7 @@ The JHOVE2 application uses a modular plug-in architecture. The JHOVE2 project w
 
 The JHOVE2 identification operation is quite different from that offered by [[http://hul.harvard.edu/jhove/|JHOVE]]. JHOVE identified an object by iteratively trying to validate it against all of the formats it knows about. This has benefit that a successful identification has a high level of assurance. Unfortunately, it also has the detriment that any trivial validation error will cause JHOVE to not identify an object with its true format. JHOVE2 uses signature-based identification, that is, it looks for well-known byte sequences (often called "[[http://en.wikipedia.org/wiki/Magic_number_(programming)|magic numbers]]") that are indicative of a format. Since JHOVE2 doesn't have to fully validate an object to identify its format, identification can be performed much more quickly. Also, since magic numbers can be stored easily in a compact fashion, JHOVE2 will be able to identify a much larger number of formats than it has full validation modules for.
 
-For more information see the JHOVE2 [[Functional requirements]].
+For more information see the JHOVE2 [[Functional_requirements|Functional requirements]].
 
 ----
 == What formats will be supported by JHOVE2? ==
@@ -66,13 +66,13 @@ For more information please see the [[http://bitbucket.org/jhove2/main/wiki/docu
 == Where can I learn more about JHOVE2? ==
 This public wiki provides additional information about all aspects of the JHOVE2 project and application.
 
-A good overview of the JHOVE2 is provided by the paper presented by project team members at the 2008 iPRES Conference at the British Library in October 2008. This [[http://bitbucket.org/jhove2/main/wiki/documents/Abrams_a70_pdf.pdf|paper]] is available in PDF form; the PowerPoint presentation [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2.ppt|slides]] are also available. A number of other [[Public Presentations|presentations]] about JHOVE2 are also available.
+A good overview of the JHOVE2 is provided by the paper presented by project team members at the 2008 iPRES Conference at the British Library in October 2008. This [[http://bitbucket.org/jhove2/main/wiki/documents/Abrams_a70_pdf.pdf|paper]] is available in PDF form; the PowerPoint presentation [[http://bitbucket.org/jhove2/main/wiki/documents/iPRES-2008-JHOVE2.ppt|slides]] are also available. A number of other [[Public_Presentations|presentations]] about JHOVE2 are also available.
 
-General information about the JHOVE2 project is distributed via the "JHOVE2-Announcement-L" mailing list. Technical discussion about JHOVE2 takes place via the "JHOVE2-Techtalk-L" list. Subscription information for these lists is available [[Mailing lists|here]].
+General information about the JHOVE2 project is distributed via the "JHOVE2-Announcement-L" mailing list. Technical discussion about JHOVE2 takes place via the "JHOVE2-Techtalk-L" list. Subscription information for these lists is available [[Mailing_lists|here]].
 
 ----
 == Where do I go to report bugs or ask questions? ==
-JHOVE2, as an open source software project, has a community of users to rely on for help and advice. The [[Mailing lists|jhove2-techtalk-l listserv]] is the main venue for asking for assistance and for reporting bugs. Also, the [[https://bitbucket.org/jhove2/main/issues?status=new&status=open|Issue tracker]] contains all reported bugs and feature enhancement requests. 
+JHOVE2, as an open source software project, has a community of users to rely on for help and advice. The [[Mailing_lists|jhove2-techtalk-l listserv]] is the main venue for asking for assistance and for reporting bugs. Also, the [[https://bitbucket.org/jhove2/main/issues?status=new&status=open|Issue tracker]] contains all reported bugs and feature enhancement requests. 
 
 ----
 
@@ -116,13 +116,13 @@ DTD and sample catalog files which you can copy to your local area are located i
 Note: you must put in the fullpathname in the catalog file, for example:
 CATALOG "/cygdrive/c/jhove2_hg_smm/src/test/resources/examples/sgml/dtds/html32/HTML32.cat"
 
-More info on this topic can be found in <<issue 123>> and on [[SGML and XML catalog files|this page]].
+More info on this topic can be found in <<issue 123>> and on [[SGML_and_XML_catalog_files|this page]].
 
 ----
 
 = About the JHOVE2 Project =
 == How is the JHOVE2 project organized? ==
-JHOVE2 is a collaborative project of the California Digital Library ([[http://www.cdlib.org/|CDL]]), [[http://www.portico.org/|Portico]], and [[http://library.stanford.edu/depts/dlss/index.htm|Stanford University]]. A distinguished [[Project Participants|advisory board]] with members drawn from international memory institutions, programs, and vendors, provides guidance.
+JHOVE2 is a collaborative project of the California Digital Library ([[http://www.cdlib.org/|CDL]]), [[http://www.portico.org/|Portico]], and [[http://library.stanford.edu/depts/dlss/index.htm|Stanford University]]. A distinguished [[Project_Participants|advisory board]] with members drawn from international memory institutions, programs, and vendors, provides guidance.
 
 The JHOVE2 project is funded for two years by the [[http://www.loc.gov/|Library of Congress]] under its National Digital Information Infrastructure Preservation Program ([[http://www.digitalpreservation.gov/|NDIIPP]]).
 
@@ -131,7 +131,7 @@ JHOVE2 is an [[http://www.opensource.org/docs/osd|open source]] project. All sof
 ----
 
 == What is the project schedule? ==
-The two year project is divided into three main phases. The first phase, which began in May 2008, was a six-month period of stakeholder engagement, needs assessment, and design. This phase led to the development of a set of appropriate [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|use cases]] and [[Functional requirements]].
+The two year project is divided into three main phases. The first phase, which began in May 2008, was a six-month period of stakeholder engagement, needs assessment, and design. This phase led to the development of a set of appropriate [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|use cases]] and [[Functional_requirements|Functional requirements]].
 
 The second phase, which began in December 2008, is a six month period of rapid prototyping and refactoring of the core JHOVE2 API and architectural framework.
 
