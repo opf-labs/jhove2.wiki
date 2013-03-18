@@ -4,7 +4,7 @@
 ==The Next-Generation Architecture for Format-Aware Characterization==
 
 ===JHOVE2 downloads===
-* [[JHOVE2-2.0.0_Download|Latest Software Distribution]] v2.0.0 (2011-04-19)
+* [[JHOVE2-2.0.0_Download|Latest Software Distribution]] v2.1.0 (2013-03-18)
 * [[Source_code_release|Latest source code releases]]
 
 ===JHOVE2 documentation===
