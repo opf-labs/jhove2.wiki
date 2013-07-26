@@ -27,6 +27,7 @@
 * [[UML_Diagrams|UML Diagrams]]
 * [[Background_Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/Setting-up-JHOVE2-in-Eclipse-1_01.pdf|Setting up a JHOVE2 Eclipse Project on Windows]] v1.01 (PDF)
+* Handbook for JHOVE2 Code Project Collaboration and Release Builds [[http://bitbucket.org/jhove2/main/wiki/documents/Jhove2-Developer-Handbook.html|HTML]]  [[http://bitbucket.org/jhove2/main/wiki/documents/Jhove2-Developer-Handbook.md|MARKDOWN]] 
 
 ===JHOVE2 Governance===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Governance-v1-0.pdf|JHOVE2 Governance Framework]] v1.0 (PDF)
