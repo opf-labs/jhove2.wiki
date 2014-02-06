@@ -16,7 +16,7 @@
 * [[Architecture]]
 * [[Functional Requirements|Functional Requirements]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]] (MS Word)
-* [[SGML_and_XML_catalog_files|SGML and XML catalog files]]
+* [[SGML & XML Catalog Files|SGML & XML catalog files]]
 
 ===JHOVE2: for developers===
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2Programmer2-0-0.pdf|Programmer's guide]] v2.0.0 (PDF)
