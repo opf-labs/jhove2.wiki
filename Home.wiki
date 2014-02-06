@@ -14,7 +14,7 @@
 * [[Modules]]
 * [[StyleSheets]]
 * [[Architecture]]
-* [[Functional_requirements|Functional Requirements]]
+* [[Functional Requirements|Functional Requirements]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2UseCases.doc|Use cases]] (MS Word)
 * [[SGML_and_XML_catalog_files|SGML and XML catalog files]]
 
@@ -23,7 +23,7 @@
 * [[Developer_Templates|Developer Templates]]
 * [[Memory_Management|Memory Management]]
 * [[Modules]]
-* [[Functional_requirements|Functional Requirements]]
+* [[Functional Requirements|Functional Requirements]]
 * [[UML_Diagrams|UML Diagrams]]
 * [[Background_Papers|Use of JAVA Reflection and Annotations in JHOVE2]]
 * [[http://bitbucket.org/jhove2/main/wiki/documents/Setting-up-JHOVE2-in-Eclipse-1_01.pdf|Setting up a JHOVE2 Eclipse Project on Windows]] v1.01 (PDF)
