@@ -6,6 +6,6 @@ JHOVE2 is open source software for format-aware characterization of digital obje
 * What is it, really? (Validation)
 * So what? (Assessment)
 
-See our [[Frequently-Asked-Questions-\(FAQ\)|FAQ]] for more information. 
+See our [[Frequently Asked Questions]] for more information. 
 
 The original <a href="http://hul.harvard.edu/jhove/">JHOVE</a> characterization framework is widely used by international digital library programs and preservation repositories. During the course of its extensive use over the past four years, however, a number of limitations imposed by idiosyncrasies of design and implementation have been identified. With funding from the <a href="http://www.loc.gov/">Library of Congress</a> under its National Digital Information Infrastructure and Preservation Program (<a href="http://www.digitalpreservation.gov">NDIIPP</a>), the <a href="http://www.cdlib.org">California Digital Library</a>, <a href="http://www.portico.org">Portico</a>, and <a href="http://library.stanford.edu/depts/dlss/index.htm">Stanford University</a> are collaborating on a two year project to develop and deploy a next-generation architecture providing enhanced performance, streamlined APIs, and significant new features. The JHOVE2 project generalizes the concept of format characterization to include identification, validation, feature extraction, and policy-based assessment. The target of this characterization is not a simple digital file, but a (potentially) complex digital object that may be instantiated in multiple files.
