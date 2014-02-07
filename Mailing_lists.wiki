@@ -5,7 +5,7 @@ The project team has established two public mailing lists to foster communicatio
 * **jhove2-announce-l** is intended for general announcements.
 * **jhove2-techtalk-l** is intended for more in-depth discussion of technical topics, bug reports, feature requests, etc.
 
-To subscribe, please email to [[mailto:listserv@ucop.edu]] with an empty subject line and the message:
+To subscribe, please email to http://mailto:listserv@ucop.edu with an empty subject line and the message:
 
 {{{
 SUB JHOVE2-ANNOUNCE-L <your-name>
