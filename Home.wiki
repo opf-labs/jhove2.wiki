@@ -37,9 +37,8 @@
 
 ===JHOVE2 community===
 * [[Mailing_lists|Mailing lists]]
-** [JHOVE2-Announce-L](http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-ANNOUNCE-L) : Public announcements of general interest 
-** [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-ANNOUNCE-L|JHOVE2-Announce-L]]: Public announcements of general interest 
-** [[http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-TECHTALK-L|JHOVE2-Techtalk-L]]: Technical discussion, error reports, and suggestions 
+** <a href="http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-ANNOUNCE-L">JHOVE2-Announce-L</a>: Public announcements of general interest 
+** <a href="http://listserv.ucop.edu/cgi-bin/wa.exe?A0=JHOVE2-TECHTALK-L">JHOVE2-Techtalk-L</a>: Technical discussion, error reports, and suggestions 
 * [[Community_Activities|Community Activities]] (3rd-party module development, etc.)
 
 ===For more information, see:===
