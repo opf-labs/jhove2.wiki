@@ -10,7 +10,7 @@
 ===JHOVE2 documentation===
 * [[About|About JHOVE2]]
 * [[documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF)
-* [[Frequently Asked Questions (FAQ)|Frequently Asked Questions (FAQ)]]
+* [[Frequently Asked Questions]]
 * [[Modules]]
 * [[StyleSheets]]
 * [[Architecture]]
