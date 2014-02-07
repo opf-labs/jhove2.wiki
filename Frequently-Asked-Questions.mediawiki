@@ -4,7 +4,7 @@
 ----
 = About JHOVE2 =
 == What is JHOVE2? ==
-JHOVE2 is an open source next-generation application and framework for format-aware characterization. JHOVE2 is the successor to [[http://hul.harvard.edu/jhove/|JHOVE]], the original characterization system developed by [[http://hul.harvard.edu/ois/|Harvard University]] and JSTOR Electronic Archiving Initiative (now known as [[http://www.portico.org/|Portico]]). The JHOVE2 project aims to build on the success of JHOVE and to offer significant new features.
+JHOVE2 is an open source next-generation application and framework for format-aware characterization. JHOVE2 is the successor to <a href="http://hul.harvard.edu/jhove">JHOVE</a>, the original characterization system developed by <a href="http://hul.harvard.edu/ois">Harvard University</a> and JSTOR Electronic Archiving Initiative (now known as <a href="http://www.portico.org">Portico</a>). The JHOVE2 project aims to build on the success of JHOVE and to offer significant new features.
 
 For more information see the project [[JHOVE_Project_Scope|objectives and scope]].
 
@@ -28,7 +28,7 @@ For more information see the [[Glossary]] of JHOVE2 terms and concepts.
 == What are the features of JHOVE2? ==
 The JHOVE2 application uses a modular plug-in architecture. The JHOVE2 project will develop modules for format identification, validation, feature extraction, and assessment. JHOVE2 will be able to process hierarchically-organized digital objects, both at the macro level of files within directory structures, and at a micro level of nested bit streams within container files. The JHOVE2 application will support extensive customization through local configuration.
 
-The JHOVE2 identification operation is quite different from that offered by [[http://hul.harvard.edu/jhove/|JHOVE]]. JHOVE identified an object by iteratively trying to validate it against all of the formats it knows about. This has benefit that a successful identification has a high level of assurance. Unfortunately, it also has the detriment that any trivial validation error will cause JHOVE to not identify an object with its true format. JHOVE2 uses signature-based identification, that is, it looks for well-known byte sequences (often called "[[http://en.wikipedia.org/wiki/Magic_number_(programming)|magic numbers]]") that are indicative of a format. Since JHOVE2 doesn't have to fully validate an object to identify its format, identification can be performed much more quickly. Also, since magic numbers can be stored easily in a compact fashion, JHOVE2 will be able to identify a much larger number of formats than it has full validation modules for.
+The JHOVE2 identification operation is quite different from that offered by <a href="http://hul.harvard.edu/jhove">JHOVE</a>. JHOVE identified an object by iteratively trying to validate it against all of the formats it knows about. This has benefit that a successful identification has a high level of assurance. Unfortunately, it also has the detriment that any trivial validation error will cause JHOVE to not identify an object with its true format. JHOVE2 uses signature-based identification, that is, it looks for well-known byte sequences (often called "<a href="http://en.wikipedia.org/wiki/Magic_number_(programming)">magic numbers</a>") that are indicative of a format. Since JHOVE2 doesn't have to fully validate an object to identify its format, identification can be performed much more quickly. Also, since magic numbers can be stored easily in a compact fashion, JHOVE2 will be able to identify a much larger number of formats than it has full validation modules for.
 
 For more information see the JHOVE2 [[Functional_requirements|Functional requirements]].
 
@@ -52,13 +52,13 @@ JHOVE2 will support the validation and feature extraction of the following forma
 * XML
 * Zip
 
-ICC, SGML, Shapefile, and Zip are newly supported in JHOVE2. Unfortunately, due to project funding constraints several formats available formerly available for analysis by the original [[http://hul.harvard.edu/jhove/|JHOVE]] system will not be supported by JHOVE2, including AIFF, GIF, HTML, and JPEG.
+ICC, SGML, Shapefile, and Zip are newly supported in JHOVE2. Unfortunately, due to project funding constraints several formats available formerly available for analysis by the original <a href="http://hul.harvard.edu/jhove">JHOVE</a> system will not be supported by JHOVE2, including AIFF, GIF, HTML, and JPEG.
 
 Since JHOVE2 uses signature-based identification, it will be able to identify many more formats than those for which it has full validation modules.
 
 ----
 == What are the technical requirements for installing/running JHOVE2? ==
-JHOVE2 is written in [[http://java.sun.com/|Java]] Standard Edition ([[http://java.sun.com/javase/reference/api.jsp|SE]]) [[http://java.sun.com/javase/6/docs/api/|6]]. JHOVE2 should run on any computing platform that has a Java SE 6 Java Runtime Environment ([[http://java.sun.com/javase/downloads/index.jsp|JRE]]).
+JHOVE2 is written in <a href="http://www.java.com/">Java</a> Standard Edition ([[http://java.sun.com/javase/reference/api.jsp|SE]]) [[http://java.sun.com/javase/6/docs/api/|6]]. JHOVE2 should run on any computing platform that has a Java SE 6 Java Runtime Environment ([[http://java.sun.com/javase/downloads/index.jsp|JRE]]).
  
 For more information please see the [[http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Users-Guide_20110222.pdf|User's guide]] v2.0.0 (PDF)
 
