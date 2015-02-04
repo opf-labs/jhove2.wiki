@@ -1,0 +1,41 @@
+----
+== JHOVE2 Modules ==
+
+=== ARC Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-ARC-module-spec-2.1.0RC3.pdf Specification] (Draft, v. 2.1.0,  2012-12-04)
+
+=== Assessment Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Assessment-Module-Spec-v02.doc Specification] (v. 2.0.0, 2010-08-04)
+
+=== Identification with File Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-File-module-spec-2.1.0RC2.pdf Specification and Installation/Configuration Guide] (v. 2.1.0,  2012-12-11)
+
+=== GZIP Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-GZip-module-spec-2.1.0RC3.pdf Specification] (v. 2.1.0, 2013-02-10) 
+
+=== [http://color.org/v4spec.xalter ICC Color Profile] Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-ICC-module-spec-2_0_0.pdf Specification] (v. 2.0.0, 2010-09-10)
+
+=== [http://www.unidata.ucar.edu/software/netcdf/ NetCDF] Module ===
+* Third-party development underway by the [http://aforge.awi.de/gf/project/jhove2/ Alfred Wegener Institute for Polar and Marine Research], Bremerhaven, Germany.
+
+=== SGML Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-SGML-Module-Spec-2-0-0.20110128.pdf Specification] (v. 2.0.0 final, 2011-01-28) 
+
+=== [http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf Shapefile] Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-Shapefile-Module-Spec-v02.doc Specification] (v. 2.0.0, 2010-09-08)
+
+=== TIFF Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-TIFF-module-spec-2-0-0.pdf Specification] (v. 2.0.0 final, 2011-03-15) 
+
+=== [http://www.unicode.org/versions/Unicode5.2.0/ch03.pdf UTF-8] Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-UTF8-Module-2_0_0.pdf Specification] (v. 2.0.0, 2010-09-10)
+
+=== WARC Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-WARC-module-spec-2_1_0RC3.pdf Specification] (Draft, v. 2.1.0,  2012-12-04)
+
+=== WAVE Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-WAVE-module-spec-2_0_0.pdf Specification] (v. 2.0.0, 2010-08-31)
+
+=== [http://www.w3.org/XML/ XML] Module ===
+* [http://bitbucket.org/jhove2/main/wiki/documents/JHOVE2-XML-module-specs-v04.pdf Specification] (v. 0.4, 2010-02-21)
